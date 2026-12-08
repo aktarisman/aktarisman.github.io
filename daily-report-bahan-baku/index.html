@@ -3,116 +3,484 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Input Daily Report Bahan Baku — QC</title>
+<title>Tambah Pengecekan — Daily Report Bahan Baku</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--green:#0b6e4f;--bg:#f4f7f5;--card:#fff;--line:#d8e2dc;--text:#17251f;--muted:#5b6f66}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
-header{background:var(--green);color:#fff;padding:16px}header h1{font-size:19px;margin:0}header p{margin:4px 0 0;font-size:13px;opacity:.9}
-main{max-width:760px;margin:0 auto;padding:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
-label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
-input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
-.spek{font-size:12px;color:var(--green);margin-top:3px;min-height:14px}
-button{width:100%;padding:14px;border:0;border-radius:12px;background:var(--green);color:#fff;font-size:16px;font-weight:700;margin-top:16px}
-button:disabled{opacity:.55}
-.note{font-size:13px;color:var(--muted)}
-#msg{white-space:pre-wrap;font-size:14px;margin-top:12px}
-.ok{color:var(--green);font-weight:600}.err{color:#b3261e;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:#fff;font-size:14px;cursor:pointer}
-.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+:root{
+  --bg:#f4f6f5;--surface:#ffffff;--surface-alt:#e9efec;--text:#16211f;--dim:#5c6b68;
+  --border:#d7dfdb;--accent:#0d4f4a;--on-accent:#ffffff;
+  --pass:#1e7d46;--pass-bg:#e2f2e7;--fail:#b3261e;--fail-bg:#fbe7e5;
+  --warn:#96690c;--warn-bg:#f7ecd2;--radius:12px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#101715;--surface:#1a2321;--surface-alt:#232e2b;--text:#eef3f1;--dim:#9db0ab;
+    --border:#33413d;--accent:#2fbf9f;--on-accent:#06231c;
+    --pass:#4cc07c;--pass-bg:#173526;--fail:#f08379;--fail-bg:#3d1f1c;
+    --warn:#e0aa3e;--warn-bg:#3a2f14;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.5}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+.wrap{max-width:768px;margin:0 auto;padding-left:16px;padding-right:16px}
+
+/* Header formulir (sticky, seperti overlay Tambah Pengecekan di aplikasi) */
+.formhead{position:sticky;top:0;z-index:40;background:var(--surface);border-bottom:1px solid var(--border)}
+.formhead .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.formhead h1{font-size:18px;line-height:28px;font-weight:600;margin:0}
+.iconbtn{flex:none;width:40px;height:40px;border:0;border-radius:999px;background:var(--surface-alt);
+  color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.iconbtn svg{width:20px;height:20px}
+
+main.wrap{padding-top:20px;padding-bottom:128px}
+.eyebrow{font-size:12px;line-height:16px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin:0}
+.subtitle{font-size:14px;line-height:20px;color:var(--dim);margin:4px 0 0}
+section{margin-top:24px}
+section>h2{font-size:16px;line-height:24px;font-weight:600;margin:0}
+section>.desc{font-size:14px;line-height:20px;color:var(--dim);margin:2px 0 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.span2{grid-column:span 2}
+.field{min-width:0}
+label{display:block;font-size:14px;line-height:20px;font-weight:500;margin-bottom:4px}
+label .req{color:var(--fail)}
+input,select,textarea{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--border);
+  border-radius:8px;background:var(--surface);color:var(--text);font:inherit;font-size:16px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+textarea{min-height:0;resize:vertical}
+.hint{font-size:12px;line-height:16px;color:var(--dim);margin-top:4px}
+.spek{font-size:12px;line-height:16px;color:var(--dim);margin-top:4px;min-height:16px}
+.spek .mono{color:var(--text)}
+.err{font-size:14px;color:var(--fail);margin-top:4px}
+
+/* Segmented shift */
+.seg{display:flex;border:1px solid var(--border);border-radius:8px;padding:4px;gap:4px;background:var(--surface)}
+.seg button{flex:1;min-height:36px;border:0;border-radius:6px;background:transparent;color:var(--dim);
+  font:inherit;font-size:14px;font-weight:500;cursor:pointer;padding:4px 2px}
+.seg button.on{background:var(--accent);color:var(--on-accent)}
+
+/* Chip tester */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--border);border-radius:999px;padding:5px 13px;min-height:36px;
+  background:var(--surface);color:var(--dim);font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+
+/* Dropdown kode */
+.combo{position:relative}
+.combo .search-ico{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--dim);pointer-events:none}
+.combo input{padding-left:36px}
+.listbox{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:30;max-height:288px;overflow:auto;
+  background:var(--surface);border:1px solid var(--border);border-radius:8px;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);display:none}
+.listbox.open{display:block}
+.opt{display:flex;align-items:baseline;gap:8px;width:100%;text-align:left;border:0;background:transparent;
+  color:var(--text);font:inherit;padding:10px 12px;cursor:pointer}
+.opt:hover,.opt.active{background:var(--surface-alt)}
+.opt .code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px;font-weight:600;flex:none}
+.opt .name{font-size:14px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.opt .n{font-size:12px;color:var(--dim);flex:none}
+.listfoot{font-size:12px;color:var(--dim);padding:8px 12px;border-top:1px solid var(--border)}
+.linkbtn{border:0;background:none;padding:0;color:var(--accent);font:inherit;font-size:14px;
+  text-decoration:underline;cursor:pointer;margin-top:4px}
+
+/* Grid parameter */
+.params{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media(min-width:640px){.params{grid-template-columns:1fr 1fr 1fr}}
+.params label{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px}
+.params label .long{font-family:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;font-weight:400;color:var(--dim)}
+
+/* Parameter tambahan */
+.extra-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px;margin-top:12px}
+.extra-tag{font-size:12px;font-weight:500;color:var(--accent);margin-bottom:8px}
+.extra-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.delbtn{width:44px;min-height:44px;border:0;border-radius:8px;background:var(--surface-alt);color:var(--fail);
+  display:flex;align-items:center;justify-content:center;cursor:pointer}
+.delbtn svg{width:18px;height:18px}
+.addbtn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;background:var(--surface-alt);
+  color:var(--accent);font:inherit;font-size:14px;font-weight:500;padding:8px 16px;min-height:40px;cursor:pointer;margin-top:12px}
+.addbtn svg{width:16px;height:16px}
+
+/* Status akhir */
+.statusrow{display:flex;gap:12px;margin-top:4px}
+.statusrow button{flex:1;min-height:44px;border-radius:8px;border:1px solid var(--border);background:transparent;
+  color:var(--dim);font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.statusrow button.on-pass{color:var(--pass);background:var(--pass-bg);border-color:var(--pass)}
+.statusrow button.on-fail{color:var(--fail);background:var(--fail-bg);border-color:var(--fail)}
+
+/* COA */
+.coa-btn{display:inline-flex;align-items:center;gap:8px;border:1px dashed var(--border);border-radius:8px;
+  background:var(--surface);color:var(--accent);font:inherit;font-size:14px;font-weight:500;
+  padding:8px 16px;min-height:44px;cursor:pointer;margin-top:12px}
+.coa-btn svg{width:17px;height:17px}
+.coa-card{display:none;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);
+  border-radius:8px;padding:12px;margin-top:12px}
+.coa-card.show{display:flex}
+.coa-card .fico{color:var(--accent);flex:none;display:flex}
+.coa-card .fico svg{width:20px;height:20px}
+.coa-name{flex:1;min-width:0;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;font-size:12px;font-weight:500;color:var(--warn);background:var(--warn-bg);
+  border-radius:999px;padding:2px 10px}
+.pillbtn{flex:none;border:0;border-radius:999px;background:var(--surface-alt);color:var(--text);
+  font:inherit;font-size:14px;padding:6px 14px;min-height:36px;cursor:pointer}
+.pillbtn.danger{color:var(--fail)}
+
+.note{font-size:14px;line-height:20px;color:var(--dim);margin-top:24px}
+#msg{font-size:14px;margin-top:12px;white-space:pre-wrap}
+#msg .ok{color:var(--pass);font-weight:600}
+#msg .bad{color:var(--fail);font-weight:600}
+
+/* Bilah bawah tetap */
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--border)}
+.bottombar .wrap{display:flex;gap:8px;padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.btn-cancel{flex:1;min-height:48px;border:0;border-radius:8px;background:var(--surface-alt);color:var(--text);
+  font:inherit;font-size:16px;font-weight:500;cursor:pointer}
+.btn-submit{flex:2;min-height:48px;border:0;border-radius:8px;background:var(--accent);color:var(--on-accent);
+  font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.btn-submit:disabled{opacity:.6;cursor:default}
 </style>
 </head>
 <body>
-<header><h1>Input Daily Report Bahan Baku</h1><p>Quality Control — Daily Report of Raw Materials Testing (FORM/QC-BB/01)</p></header>
-<main>
-<form id="f" class="card">
-  <div class="grid">
-    <div><label>Tanggal</label><input type="date" id="tanggal" required></div>
-    <div><label>Shift</label><select id="shift"><option>Pagi</option><option>Siang</option><option>Non Shift</option></select></div>
+
+<header class="formhead">
+  <div class="wrap">
+    <h1>Tambah Pengecekan</h1>
+    <button type="button" class="iconbtn" id="closeBtn" aria-label="Bersihkan formulir" title="Bersihkan formulir">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
   </div>
-  <label>Kode Bahan Baku</label>
-  <input id="kodeSearch" list="kodeList" placeholder="Ketik untuk mencari kode, mis. E - 302" autocomplete="off" required>
-  <datalist id="kodeList"></datalist>
-  <label>Nama Bahan</label>
-  <select id="nama"></select>
-  <div class="grid">
-    <div><label>Lot No.</label><input id="lot"></div>
-    <div><label>Supplier</label><input id="supplier"></div>
-  </div>
-  <label>Tester</label>
-  <div class="chips" id="testerChips"></div>
-  <input id="tester" placeholder="Nama tester" style="margin-top:8px">
-  <div id="params"></div>
-  <div id="extra"></div>
-  <div class="grid">
-    <div><label>Quantity</label><input id="quantity"></div>
-    <div><label>Status</label><select id="status"><option>Lolos</option><option>Tidak Lolos</option></select></div>
-  </div>
-  <label>Remarks</label><textarea id="remarks" rows="2"></textarea>
-  <label>Dokumen COA (PDF/foto, maks 8 MB)</label>
-  <input type="file" id="coa" accept=".pdf,image/*">
-  <button id="submit" type="submit">Kirim ke Sheets &amp; Drive</button>
-  <div id="msg"></div>
-  <p class="note">Data terkirim ke spreadsheet Daily Report Bahan Baku dan file COA tersimpan di folder Drive "COA Bahan Baku".</p>
-</form>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Daily Report of Raw Materials Testing</p>
+  <p class="subtitle">Formulir FORM/QC-BB/01 · Quality Control Department</p>
+
+  <form id="f" novalidate>
+    <section aria-label="Data bahan">
+      <h2>Data Bahan</h2>
+      <div class="grid2">
+        <div class="field">
+          <label for="tanggal">Tanggal</label>
+          <input type="date" id="tanggal" class="mono" required>
+        </div>
+        <div class="field">
+          <label>Shift</label>
+          <div class="seg" id="shiftSeg" role="group" aria-label="Shift">
+            <button type="button" data-shift="Pagi" class="on">Pagi</button>
+            <button type="button" data-shift="Siang">Siang</button>
+            <button type="button" data-shift="Non Shift">Non Shift</button>
+          </div>
+        </div>
+        <div class="field span2">
+          <label for="kodeSearch">Kode bahan <span class="req">*</span></label>
+          <div class="combo">
+            <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="kodeSearch" class="mono" placeholder="Cari kode atau nama bahan…" autocomplete="off"
+                   role="combobox" aria-expanded="false" aria-controls="kodeList" required>
+            <div class="listbox" id="kodeList" role="listbox"></div>
+          </div>
+          <div class="hint" id="kodeHint">Memuat daftar spek bahan baku…</div>
+        </div>
+        <div class="field span2" id="namaField">
+          <label for="nama">Nama bahan <span class="req">*</span></label>
+          <div id="namaWrap">
+            <input id="nama" placeholder="cth. Styrene Monomer" autocomplete="off" required>
+          </div>
+          <div class="hint" id="namaHint"></div>
+        </div>
+        <div class="field">
+          <label for="lot">Lot No.</label>
+          <input id="lot" class="mono" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="supplier">Supplier</label>
+          <input id="supplier" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="tester">Tester <span class="req">*</span></label>
+          <input id="tester" placeholder="Nama penguji" autocomplete="off" required>
+          <div class="chips" id="testerChips"></div>
+        </div>
+        <div class="field">
+          <label for="quantity">Quantity</label>
+          <input id="quantity" class="mono" placeholder="cth. 19.080 kg" autocomplete="off">
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Hasil pengujian">
+      <h2>Hasil Pengujian</h2>
+      <p class="desc">Isi hanya parameter yang diuji, sesuai kolom formulir QC-BB/01. Hasil dicatat apa adanya (Report).</p>
+      <div class="params" id="params"></div>
+
+      <h2 style="margin-top:24px">Parameter Tambahan</h2>
+      <div id="extra"></div>
+      <button type="button" class="addbtn" id="addExtra">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        Tambah parameter
+      </button>
+    </section>
+
+    <section aria-label="Kesimpulan">
+      <h2>Kesimpulan</h2>
+      <div style="margin-top:12px">
+        <label>Status akhir</label>
+        <div class="statusrow" id="statusRow" role="group" aria-label="Status akhir">
+          <button type="button" data-status="Lolos" class="on-pass">Lolos</button>
+          <button type="button" data-status="Tidak Lolos">Tidak Lolos</button>
+        </div>
+      </div>
+      <div style="margin-top:12px">
+        <label for="remarks">Remarks</label>
+        <textarea id="remarks" rows="2" placeholder="cth. kode penerimaan, tindak lanjut, dsb."></textarea>
+      </div>
+    </section>
+
+    <section aria-label="Dokumen COA">
+      <h2>Dokumen COA</h2>
+      <p class="desc">Lampirkan Certificate of Analysis dari supplier (PDF atau foto, maks 8 MB). Setelah disimpan, file juga dikirim ke folder “COA Bahan Baku” di Google Drive.</p>
+      <input type="file" id="coa" accept=".pdf,image/*" hidden>
+      <button type="button" class="coa-btn" id="coaBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+        Lampirkan COA (PDF / foto)
+      </button>
+      <div class="coa-card" id="coaCard">
+        <span class="fico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></svg>
+        </span>
+        <span class="coa-name" id="coaName"></span>
+        <span class="badge">Belum tersimpan</span>
+        <button type="button" class="pillbtn" id="coaChange">Ganti</button>
+        <button type="button" class="pillbtn danger" id="coaRemove">Batal</button>
+      </div>
+      <div class="err" id="coaErr"></div>
+    </section>
+
+    <p class="note">Pengecekan ini juga tercatat di spreadsheet Google Sheets “Daily Report Bahan Baku”, dan file COA tersimpan di folder Drive “COA Bahan Baku”.</p>
+    <div id="msg" role="status"></div>
+  </form>
 </main>
+
+<div class="bottombar">
+  <div class="wrap">
+    <button type="button" class="btn-cancel" id="cancelBtn">Batal</button>
+    <button type="submit" form="f" class="btn-submit" id="submit">Kirim ke Sheets &amp; Drive</button>
+  </div>
+</div>
+
 <script>
 const CONFIG = { APPS_SCRIPT_URL: "TEMPEL_URL_WEB_APP_DI_SINI" };
-const PARAMS = ["App.","AV","IV","SpGr","R.I.","Color","MP/AP","IC/CP","OH Ct.","pH","NV/VC","Vis","Hydr","Purity","AO","Others"];
+const PARAMS = [
+  ["App.","Appearance"],["AV","Acid Value"],["IV","Iodine Value"],["SpGr","Specific Gravity"],
+  ["R.I.","Refractive Index"],["Color",""],["MP/AP","Melting Point / AP"],["IC/CP","IC / Cloud Point"],
+  ["OH Ct.","OH Content"],["pH",""],["NV/VC","Non Volatile / VC"],["Vis","Viscosity"],
+  ["Hydr","Hydroxyl / Hydr"],["Purity",""],["AO",""],["Others","Lain-lain"]
+];
 const SPEC_MAP = [
-  [/appearance/i,"App."],[/acid/i,"AV"],[/^(sg|sp\.? ?gr)/i,"SpGr"],[/^ri$/i,"R.I."],
+  [/appearance/i,"App."],[/acid/i,"AV"],[/iodine/i,"IV"],[/^(sg|sp\.? ?gr)/i,"SpGr"],[/^ri$/i,"R.I."],
   [/color/i,"Color"],[/^mp/i,"MP/AP"],[/^ic/i,"IC/CP"],[/oh/i,"OH Ct."],[/ph/i,"pH"],
   [/solid|nv/i,"NV/VC"],[/visc/i,"Vis"],[/purity/i,"Purity"],[/^ao$/i,"AO"]
 ];
-let MATERIALS = [], current = null;
+const TESTERS = ["Angga","Muflihun","Eko","Risman","Afif","Yusuf","Mulyadi"];
+let MATERIALS = [], CODES = [], current = null, shift = "Pagi", status = "Lolos";
 const $ = id => document.getElementById(id);
-$("tanggal").value = new Date().toISOString().slice(0,10);
-["Angga","Muflihun","Eko","Risman","Afif","Yusuf","Mulyadi"].forEach(n=>{
-  const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=n;
-  b.onclick=()=>{$("tester").value=n;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s).replace(/\s+/g,"").toLowerCase();
+const todayJakarta = () => new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta"}).format(new Date());
+
+$("tanggal").value = todayJakarta();
+
+/* Grid parameter */
+$("params").innerHTML = PARAMS.map(([p,long]) =>
+  `<div class="field"><label for="param-${esc(p)}">${esc(p)}${long?` <span class="long">· ${esc(long)}</span>`:""}</label>` +
+  `<input id="param-${esc(p)}" data-param="${esc(p)}" class="mono" autocomplete="off">` +
+  `<div class="spek" data-spek="${esc(p)}"></div></div>`).join("");
+
+/* Chip tester */
+TESTERS.forEach(n=>{
+  const b=document.createElement("button");
+  b.type="button"; b.className="chip"; b.textContent=n;
+  b.onclick=()=>{ $("tester").value=n; syncTesterChips(); };
   $("testerChips").appendChild(b);
 });
-$("params").innerHTML = '<div class="grid">' + PARAMS.map(p =>
-  `<div><label>${p}</label><input data-param="${p}"><div class="spek" data-spek="${p}"></div></div>`).join("") + "</div>";
+function syncTesterChips(){
+  document.querySelectorAll("#testerChips .chip").forEach(c=>
+    c.classList.toggle("on", c.textContent === $("tester").value.trim()));
+}
+$("tester").addEventListener("input", syncTesterChips);
 
+/* Segmented shift */
+document.querySelectorAll("#shiftSeg button").forEach(b=>{
+  b.onclick=()=>{
+    shift=b.dataset.shift;
+    document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x===b));
+  };
+});
+
+/* Status akhir */
+document.querySelectorAll("#statusRow button").forEach(b=>{
+  b.onclick=()=>{
+    status=b.dataset.status;
+    document.querySelectorAll("#statusRow button").forEach(x=>{
+      x.className = x===b ? (status==="Lolos" ? "on-pass" : "on-fail") : "";
+    });
+  };
+});
+
+/* Master bahan */
 fetch("materials.json").then(r=>r.json()).then(data=>{
   MATERIALS = data;
-  const codes = [...new Set(data.map(m=>m.code))].sort((a,b)=>a.localeCompare(b,"id",{numeric:true}));
-  $("kodeList").innerHTML = codes.map(c=>{
-    const names = data.filter(m=>m.code===c);
-    return `<option value="${c}" label="${names.length>1?names.length+" nama":names[0].name}">`;
-  }).join("");
-}).catch(()=>{ $("msg").innerHTML = '<span class="err">materials.json tidak termuat.</span>'; });
+  const byCode = new Map();
+  data.forEach(m=>{
+    if(!byCode.has(m.code)) byCode.set(m.code, []);
+    byCode.get(m.code).push(m);
+  });
+  CODES = [...byCode.entries()]
+    .map(([code,items])=>({code, items}))
+    .sort((a,b)=>a.code.localeCompare(b.code,"id",{numeric:true}));
+  $("kodeHint").textContent =
+    CODES.length + " kode dari daftar spek bahan baku. Pilih kode untuk mengisi speknya otomatis; kode di luar daftar tetap bisa diketik.";
+}).catch(()=>{
+  $("kodeHint").textContent = "materials.json tidak termuat.";
+});
 
-function norm(s){return s.replace(/\s+/g,"").toLowerCase();}
-$("kodeSearch").addEventListener("change", ()=>{
-  const code = $("kodeSearch").value.trim();
-  const matches = MATERIALS.filter(m=>norm(m.code)===norm(code));
-  $("nama").innerHTML = matches.map((m,i)=>`<option value="${i}">${m.name}</option>`).join("");
-  if(matches.length) selectMaterial(matches[0]);
+/* Dropdown kode dengan pencarian */
+const kodeInput = $("kodeSearch"), kodeList = $("kodeList");
+function renderKodeList(){
+  const q = norm(kodeInput.value);
+  const hits = CODES.filter(c =>
+    !q || norm(c.code).includes(q) || c.items.some(m=>norm(m.name).includes(q)));
+  const shown = hits.slice(0,80);
+  kodeList.innerHTML = shown.map(c =>
+    `<button type="button" class="opt" role="option" data-code="${esc(c.code)}">` +
+    `<span class="code">${esc(c.code)}</span>` +
+    `<span class="name">${esc(c.items[0].name)}</span>` +
+    (c.items.length>1 ? `<span class="n">${c.items.length} nama</span>` : "") +
+    `</button>`).join("")
+    + (hits.length>80 ? `<div class="listfoot">Menampilkan 80 dari ${hits.length} kode — ketik untuk mempersempit.</div>` : "")
+    + (hits.length===0 ? `<div class="listfoot">Tidak ada kode yang cocok — kode tetap bisa diketik sendiri.</div>` : "");
+  kodeList.classList.add("open");
+  kodeInput.setAttribute("aria-expanded","true");
+  kodeList.querySelectorAll(".opt").forEach(o=>{
+    o.addEventListener("mousedown", e=>{ e.preventDefault(); pickCode(o.dataset.code); });
+  });
+}
+function closeKodeList(){
+  kodeList.classList.remove("open");
+  kodeInput.setAttribute("aria-expanded","false");
+}
+kodeInput.addEventListener("focus", renderKodeList);
+kodeInput.addEventListener("input", ()=>{ current=null; renderKodeList(); });
+kodeInput.addEventListener("blur", ()=>setTimeout(closeKodeList,120));
+kodeInput.addEventListener("change", ()=>{
+  const hit = CODES.find(c=>norm(c.code)===norm(kodeInput.value));
+  if(hit) pickCode(hit.code);
 });
-$("nama").addEventListener("change", ()=>{
-  const code = $("kodeSearch").value.trim();
-  const matches = MATERIALS.filter(m=>norm(m.code)===norm(code));
-  selectMaterial(matches[Number($("nama").value)] || matches[0]);
-});
+
+function pickCode(code){
+  kodeInput.value = code;
+  closeKodeList();
+  const entry = CODES.find(c=>c.code===code);
+  if(!entry) return;
+  if(entry.items.length>1){
+    $("namaWrap").innerHTML =
+      `<select id="nama" required><option value="">— Pilih nama bahan —</option>` +
+      entry.items.map((m,i)=>`<option value="${i}">${esc(m.name)}</option>`).join("") +
+      `<option value="lainnya">Lainnya (ketik sendiri)…</option></select>`;
+    $("namaHint").textContent =
+      "Kode ini punya " + entry.items.length + " nama pada daftar spek — pilih nama yang sesuai; speknya terisi otomatis.";
+    $("nama").addEventListener("change", ()=>{
+      const v = $("nama").value;
+      if(v==="lainnya"){
+        $("namaWrap").innerHTML =
+          `<input id="nama" placeholder="cth. Styrene Monomer" autocomplete="off" required>` +
+          `<button type="button" class="linkbtn" id="namaBack">Pilih dari daftar nama untuk kode ini</button>`;
+        $("namaBack").onclick = ()=>pickCode(code);
+        current = null; clearSpek();
+      } else if(v!==""){
+        selectMaterial(entry.items[Number(v)]);
+      }
+    });
+    current = null; clearSpek();
+  } else {
+    $("namaWrap").innerHTML =
+      `<input id="nama" placeholder="cth. Styrene Monomer" autocomplete="off" required>`;
+    $("namaHint").textContent = "";
+    $("nama").value = entry.items[0].name;
+    selectMaterial(entry.items[0]);
+  }
+}
+
+function clearSpek(){
+  document.querySelectorAll("[data-spek]").forEach(el=>el.textContent="");
+  document.querySelectorAll(".extra-card[data-auto]").forEach(el=>el.remove());
+}
 function selectMaterial(m){
   current = m;
-  document.querySelectorAll("[data-spek]").forEach(el=>el.textContent="");
-  const extra = [];
+  clearSpek();
   Object.entries(m.specs||{}).forEach(([k,v])=>{
     const hit = SPEC_MAP.find(([re])=>re.test(k.trim()));
     if(hit){
       const el = document.querySelector(`[data-spek="${hit[1]}"]`);
-      el.textContent = (el.textContent ? el.textContent+" · " : "Spek: ") + k+": "+v;
-    } else extra.push(k+": "+v);
+      el.innerHTML = (el.textContent ? esc(el.textContent)+" · " : "Spek: ") +
+        `<span class="mono">${esc(k)}: ${esc(v)}</span>`;
+    } else {
+      addExtraCard(k, v, true);
+    }
   });
-  $("extra").innerHTML = extra.length
-    ? '<label>Parameter tambahan (spek)</label><div class="note">'+extra.map(e=>"• "+e).join("<br>")+'</div>'
-      + '<label>Parameter Lain (hasil)</label><input id="paramLain" placeholder="Tulis hasil parameter tambahan">'
-    : '<input type="hidden" id="paramLain">';
 }
+
+/* Parameter tambahan */
+function addExtraCard(param="", spek="", auto=false){
+  const card = document.createElement("div");
+  card.className = "extra-card";
+  if(auto) card.dataset.auto = "1";
+  card.innerHTML =
+    (auto ? `<div class="extra-tag">Dari daftar spek bahan baku</div>` : "") +
+    `<div class="extra-grid">
+       <div class="field"><label>Parameter</label><input data-x="param" value="${esc(param)}" autocomplete="off"></div>
+       <div class="field"><label>Spesifikasi</label><input data-x="spek" class="mono" value="${esc(spek)}" autocomplete="off"></div>
+       <div class="field"><label>Hasil</label><input data-x="hasil" class="mono" autocomplete="off"></div>
+       <div class="field"><label>Penilaian</label>
+         <div style="display:flex;gap:8px">
+           <select data-x="nilai" style="flex:1">
+             <option>Lolos</option><option>Tidak Lolos</option><option>Report</option>
+           </select>
+           <button type="button" class="delbtn" aria-label="Hapus parameter">
+             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+           </button>
+         </div>
+       </div>
+     </div>`;
+  card.querySelector(".delbtn").onclick = ()=>card.remove();
+  $("extra").appendChild(card);
+}
+$("addExtra").onclick = ()=>addExtraCard();
+
+/* COA */
+const coaInput = $("coa");
+$("coaBtn").onclick = ()=>coaInput.click();
+$("coaChange").onclick = ()=>coaInput.click();
+$("coaRemove").onclick = ()=>{
+  coaInput.value=""; $("coaCard").classList.remove("show");
+  $("coaBtn").style.display=""; $("coaErr").textContent="";
+};
+coaInput.addEventListener("change", ()=>{
+  const f = coaInput.files[0];
+  $("coaErr").textContent = "";
+  if(!f) return;
+  if(f.size > 8*1024*1024){
+    $("coaErr").textContent = "File COA lebih dari 8 MB.";
+    coaInput.value=""; return;
+  }
+  $("coaName").textContent = f.name;
+  $("coaCard").classList.add("show");
+  $("coaBtn").style.display = "none";
+});
 function fileToBase64(file){
   return new Promise((res,rej)=>{
     const r=new FileReader();
@@ -120,27 +488,66 @@ function fileToBase64(file){
     r.onerror=rej; r.readAsDataURL(file);
   });
 }
+
+/* Bersihkan / Batal */
+function resetForm(){
+  $("f").reset();
+  $("tanggal").value = todayJakarta();
+  shift="Pagi"; status="Lolos"; current=null;
+  document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x.dataset.shift==="Pagi"));
+  document.querySelectorAll("#statusRow button").forEach(x=>{
+    x.className = x.dataset.status==="Lolos" ? "on-pass" : "";
+  });
+  $("namaWrap").innerHTML =
+    `<input id="nama" placeholder="cth. Styrene Monomer" autocomplete="off" required>`;
+  $("namaHint").textContent = "";
+  clearSpek();
+  document.querySelectorAll(".extra-card").forEach(el=>el.remove());
+  coaInput.value=""; $("coaCard").classList.remove("show");
+  $("coaBtn").style.display=""; $("coaErr").textContent="";
+  syncTesterChips();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("cancelBtn").onclick = resetForm;
+$("closeBtn").onclick = resetForm;
+
+/* Kirim */
 $("f").addEventListener("submit", async e=>{
   e.preventDefault();
   const msg=$("msg"), btn=$("submit");
-  if(!current){ msg.innerHTML='<span class="err">Pilih kode bahan dulu.</span>'; return; }
-  if(CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL")){
-    msg.innerHTML='<span class="err">URL Apps Script belum dipasang di CONFIG index.html (lihat README).</span>'; return;
+  const kode = kodeInput.value.trim();
+  const namaEl = $("nama");
+  const nama = namaEl ? namaEl.value.trim() : "";
+  const tester = $("tester").value.trim();
+  if(!kode || !nama || !tester){
+    msg.innerHTML = '<span class="bad">Kode bahan, nama bahan, dan tester wajib diisi.</span>';
+    return;
   }
-  const coaFile = $("coa").files[0];
-  if(coaFile && coaFile.size > 8*1024*1024){ msg.innerHTML='<span class="err">File COA lebih dari 8 MB.</span>'; return; }
+  if(CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL")){
+    msg.innerHTML = '<span class="bad">URL Apps Script belum dipasang di CONFIG index.html (lihat README).</span>';
+    return;
+  }
+  const coaFile = coaInput.files[0];
+  if(coaFile && coaFile.size > 8*1024*1024){
+    msg.innerHTML = '<span class="bad">File COA lebih dari 8 MB.</span>'; return;
+  }
   const p = {};
   document.querySelectorAll("[data-param]").forEach(el=>p[el.dataset.param]=el.value.trim());
+  const extraText = [...document.querySelectorAll(".extra-card")].map(card=>{
+    const g = k => card.querySelector(`[data-x="${k}"]`).value.trim();
+    if(!g("param") && !g("hasil")) return "";
+    return g("param") + ": " + g("hasil") + (g("spek") ? " (Spek: "+g("spek")+")" : "") + " ["+g("nilai")+"]";
+  }).filter(Boolean).join("; ");
   const row = [
-    $("tanggal").value, $("shift").value, current.code, current.name,
-    $("lot").value.trim(), $("supplier").value.trim(), $("tester").value.trim(),
+    $("tanggal").value, shift, current ? current.code : kode, nama,
+    $("lot").value.trim(), $("supplier").value.trim(), tester,
     p["App."],p["AV"],p["IV"],p["SpGr"],p["R.I."],p["Color"],p["MP/AP"],p["IC/CP"],
     p["OH Ct."],p["pH"],p["NV/VC"],p["Vis"],p["Hydr"],p["Purity"],p["AO"],p["Others"],
-    ($("paramLain")?$("paramLain").value.trim():""),
-    $("quantity").value.trim(), $("status").value, $("remarks").value.trim(),
-    coaFile?coaFile.name:"", ""
+    extraText,
+    $("quantity").value.trim(), status, $("remarks").value.trim(),
+    coaFile ? coaFile.name : "", ""
   ];
-  btn.disabled=true; msg.textContent="Mengirim…";
+  btn.disabled = true; btn.textContent = "Menyimpan…"; msg.textContent = "";
   try{
     const payload = { row };
     if(coaFile) payload.coa = { name: coaFile.name, mimeType: coaFile.type, base64: await fileToBase64(coaFile) };
@@ -149,15 +556,16 @@ $("f").addEventListener("submit", async e=>{
       body: JSON.stringify(payload)
     });
     const out = await resp.json();
-    if(!out.ok) throw new Error(out.error||"Gagal mengirim");
-    msg.innerHTML = '<span class="ok">Pengecekan tercatat — '+current.code+" "+current.name+"</span>"
-      + (out.coaUrl ? '\nCOA: '+out.coaUrl : "");
-    e.target.reset(); $("tanggal").value=new Date().toISOString().slice(0,10);
-    document.querySelectorAll("[data-spek]").forEach(el=>el.textContent="");
-    $("extra").innerHTML=""; current=null;
+    if(!out.ok) throw new Error(out.error || "Gagal mengirim");
+    const label = (current ? current.code : kode) + " " + nama;
+    resetForm();
+    msg.innerHTML = '<span class="ok">Pengecekan tercatat — ' + esc(label) + "</span>"
+      + (out.coaUrl ? "\nCOA: " + esc(out.coaUrl) : "");
   }catch(err){
-    msg.innerHTML = '<span class="err">Gagal: '+err.message+"</span>";
-  }finally{ btn.disabled=false; }
+    msg.innerHTML = '<span class="bad">Gagal: ' + esc(err.message) + "</span>";
+  }finally{
+    btn.disabled = false; btn.textContent = "Kirim ke Sheets & Drive";
+  }
 });
 </script>
 </body>
