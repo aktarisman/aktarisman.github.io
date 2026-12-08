@@ -152,6 +152,11 @@ textarea{min-height:0;resize:vertical}
   font:inherit;font-size:14px;font-weight:700;padding:9px 16px;min-height:42px;cursor:pointer;
   display:inline-flex;align-items:center;gap:6px}
 .addfab svg{width:17px;height:17px}
+.headbtns{flex:none;display:flex;align-items:center;gap:8px}
+.gearbtn{flex:none;width:42px;height:42px;border:0;border-radius:999px;background:rgba(255,255,255,.16);
+  color:var(--on-accent);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.gearbtn svg{width:20px;height:20px}
+.gearbtn[aria-expanded="true"]{background:var(--surface);color:var(--accent)}
 .tabbar{position:sticky;top:71px;z-index:44;background:var(--surface);border-bottom:1px solid var(--border)}
 .tabbar .wrap{display:flex;gap:4px;padding-top:8px;padding-bottom:8px}
 .tabbar button{flex:1;border:0;border-radius:999px;background:transparent;color:var(--dim);
@@ -232,10 +237,15 @@ table.rekap tr:last-child td{border-bottom:0}
       <h1>Daily Report Bahan Baku</h1>
       <p class="sub">Daily Report of Raw Materials Testing · FORM/QC-BB/01</p>
     </div>
-    <button type="button" class="addfab" id="addBtn">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-      Tambah
-    </button>
+    <div class="headbtns">
+      <button type="button" class="addfab" id="addBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        Tambah
+      </button>
+      <button type="button" class="gearbtn" id="gearBtn" aria-label="Pengaturan koneksi" title="Pengaturan koneksi" aria-expanded="false" aria-controls="setupNotice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 <nav class="tabbar" aria-label="Menu utama">
@@ -246,7 +256,7 @@ table.rekap tr:last-child td{border-bottom:0}
   </div>
 </nav>
 <main class="wrap">
-  <div id="setupNotice"></div>
+  <div id="setupNotice" style="display:none"></div>
 
   <section class="view on" id="view-daily" aria-label="Daily Report">
     <div class="toolbar">
@@ -417,7 +427,7 @@ table.rekap tr:last-child td{border-bottom:0}
 <div class="bottombar">
   <div class="wrap">
     <button type="button" class="btn-cancel" id="cancelBtn">Batal</button>
-    <button type="submit" form="f" class="btn-submit" id="submit">Kirim ke Sheets &amp; Drive</button>
+    <button type="submit" form="f" class="btn-submit" id="submit">Simpan</button>
   </div>
 </div>
 </div>
@@ -730,7 +740,7 @@ $("f").addEventListener("submit", async e=>{
   }catch(err){
     msg.innerHTML = '<span class="bad">Gagal: ' + esc(err.message) + "</span>";
   }finally{
-    btn.disabled = false; btn.textContent = "Kirim ke Sheets & Drive";
+    btn.disabled = false; btn.textContent = "Simpan";
   }
 });
 
@@ -789,6 +799,12 @@ resetForm = function(){ _resetForm(); };
 $("cancelBtn").onclick = ()=>{ _resetForm(); showTab("daily"); };
 $("closeBtn").onclick = ()=>{ _resetForm(); showTab("daily"); };
 
+$("gearBtn").onclick = ()=>{
+  const box = $("setupNotice");
+  const show = box.style.display === "none";
+  box.style.display = show ? "" : "none";
+  $("gearBtn").setAttribute("aria-expanded", show ? "true" : "false");
+};
 function renderSetupNotice(){
   const box = $("setupNotice");
   if(appsScriptUrl()){
@@ -888,7 +904,7 @@ function reportCard(r){
     detail += `<div class="detail-wide"><div class="k" style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)">Remarks</div><div class="v" style="font-size:14px">${esc(cell(r,COL.remarks))}</div></div>`;
   const coaUrl = cell(r,COL.coaUrl);
   if(/^https?:\/\//.test(coaUrl))
-    detail += `<a class="coalink" href="${esc(coaUrl)}" target="_blank" rel="noopener">Buka COA di Google Drive${cell(r,COL.coa)?" · "+esc(cell(r,COL.coa)):""}</a>`;
+    detail += `<a class="coalink" href="${esc(coaUrl)}" target="_blank" rel="noopener">Buka COA</a>`;
   else if(cell(r,COL.coa))
     detail += `<div class="detail-wide" style="font-size:14px">COA: ${esc(cell(r,COL.coa))}</div>`;
   return `<article class="report">
@@ -1009,6 +1025,8 @@ async function loadReports(){
     reportsLoaded = true;
   }catch(err){
     reportsLoaded = false;
+    $("setupNotice").style.display = "";
+    $("gearBtn").setAttribute("aria-expanded","true");
     $("setupNotice").innerHTML =
       `<div class="notice"><h2>Gagal memuat laporan</h2><p>${esc(err.message)}.
        Pastikan Apps Script sudah di-deploy sebagai Web App (Execute as Me, akses Anyone)
