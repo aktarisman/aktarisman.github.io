@@ -93,6 +93,30 @@ textarea{min-height:0;resize:vertical}
 @media(min-width:640px){.params{grid-template-columns:1fr 1fr 1fr}}
 .params label{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px}
 .params label .long{font-family:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;font-weight:400;color:var(--dim)}
+/* Checkbox penilaian di samping kolom hasil: dicentang = Lolos (hijau),
+   tidak dicentang = Tidak Lolos (merah), kosong = netral */
+.param-row{display:flex;gap:6px;align-items:stretch}
+.param-row input{flex:1;min-width:0}
+.judge{flex:none;display:inline-flex;align-items:center;gap:5px;margin:0;padding:4px 8px;
+  border:1px solid var(--border);border-radius:8px;background:var(--surface);
+  font-size:12px;font-weight:600;line-height:16px;color:var(--dim);cursor:pointer;
+  white-space:nowrap;user-select:none}
+.judge input[type=checkbox]{width:18px;height:18px;min-height:0;margin:0;padding:0;flex:none;cursor:pointer}
+.judge .jtxt:empty{display:none}
+.field.j-pass input[data-param],.field.j-pass input[data-x="hasil"]{border-color:var(--pass);background:var(--pass-bg)}
+.field.j-fail input[data-param],.field.j-fail input[data-x="hasil"]{border-color:var(--fail);background:var(--fail-bg)}
+.field.j-report input[data-param],.field.j-report input[data-x="hasil"]{border-color:var(--warn);background:var(--warn-bg)}
+.judge.j-pass{border-color:var(--pass);background:var(--pass-bg);color:var(--pass)}
+.judge.j-pass input[type=checkbox]{accent-color:var(--pass)}
+.judge.j-fail{border-color:var(--fail);background:var(--fail-bg);color:var(--fail)}
+.judge.j-fail input[type=checkbox]{accent-color:var(--fail)}
+.judge.j-report{border-color:var(--warn);background:var(--warn-bg);color:var(--warn)}
+.judge.j-none{opacity:.45}
+.report-check{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:14px;font-weight:500;color:var(--dim);cursor:pointer;user-select:none}
+.report-check input[type=checkbox]{width:18px;height:18px;min-height:0;margin:0;padding:0;accent-color:var(--warn);cursor:pointer}
+td.nilai-pass{color:var(--pass);font-weight:600;background:var(--pass-bg)}
+td.nilai-fail{color:var(--fail);font-weight:600;background:var(--fail-bg)}
+td.nilai-report{color:var(--warn);font-weight:600;background:var(--warn-bg)}
 
 /* Parameter tambahan */
 .extra-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px;margin-top:12px}
@@ -385,7 +409,7 @@ table.rekap tr:last-child td{border-bottom:0}
 
     <section aria-label="Hasil pengujian">
       <h2>Hasil Pengujian</h2>
-      <p class="desc">Isi hanya parameter yang diuji, sesuai kolom formulir QC-BB/01. Hasil dicatat apa adanya (Report).</p>
+      <p class="desc">Isi hanya parameter yang diuji, sesuai kolom formulir QC-BB/01. Centang kotak di samping hasil bila parameter <strong style="color:var(--pass)">Lolos</strong> (hijau); bila tidak dicentang, hasilnya <strong style="color:var(--fail)">Tidak Lolos</strong> (merah).</p>
       <div class="params" id="params"></div>
 
       <h2 style="margin-top:24px">Parameter Tambahan</h2>
@@ -466,11 +490,68 @@ const todayJakarta = () => new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakar
 
 $("tanggal").value = todayJakarta();
 
-/* Grid parameter */
+/* Grid parameter: tiap kolom hasil punya checkbox penilaian di sampingnya.
+   Dicentang = Lolos (hijau), tidak dicentang = Tidak Lolos (merah).
+   Hasil kosong = netral tanpa penilaian. Keadaan disimpan di data-judge
+   pada .field: "" | "Lolos" | "Tidak Lolos" | "Report" (Report hanya dari
+   laporan lama saat edit, agar penilaian lama tidak berubah sendiri). */
 $("params").innerHTML = PARAMS.map(([p,long]) =>
-  `<div class="field"><label for="param-${esc(p)}">${esc(p)}${long?` <span class="long">· ${esc(long)}</span>`:""}</label>` +
-  `<input id="param-${esc(p)}" data-param="${esc(p)}" class="mono" autocomplete="off">` +
+  `<div class="field" data-judge=""><label for="param-${esc(p)}">${esc(p)}${long?` <span class="long">· ${esc(long)}</span>`:""}</label>` +
+  `<div class="param-row"><input id="param-${esc(p)}" data-param="${esc(p)}" class="mono" autocomplete="off">` +
+  `<label class="judge j-none" title="Centang bila parameter ini Lolos">` +
+  `<input type="checkbox" data-judge-box="${esc(p)}" aria-label="Lolos untuk ${esc(p)}" disabled>` +
+  `<span class="jtxt"></span></label></div>` +
   `<div class="spek" data-spek="${esc(p)}"></div></div>`).join("");
+
+function syncJudge(field, hasilInput, box, reportBox){
+  const hasil = hasilInput.value.trim();
+  let judge = field.dataset.judge || "";
+  if(reportBox && reportBox.checked) judge = "Report";
+  else if(!hasil && judge !== "Lolos" && judge !== "Tidak Lolos") judge = judge === "Report" && reportBox ? "Report" : "";
+  else if(hasil && !judge) judge = "Tidak Lolos";
+  field.dataset.judge = judge;
+  const shown = hasil ? judge : "";
+  field.classList.toggle("j-pass", shown === "Lolos");
+  field.classList.toggle("j-fail", shown === "Tidak Lolos");
+  field.classList.toggle("j-report", shown === "Report");
+  const lbl = box.closest(".judge");
+  lbl.className = "judge " + (shown === "Lolos" ? "j-pass" : shown === "Tidak Lolos" ? "j-fail"
+    : shown === "Report" ? "j-report" : "j-none");
+  box.checked = judge === "Lolos";
+  box.indeterminate = shown === "Report";
+  box.disabled = !hasil || shown === "Report" && !!reportBox;
+  lbl.querySelector(".jtxt").textContent = shown;
+}
+function bindJudge(field, hasilInput, box, reportBox){
+  hasilInput.addEventListener("input", ()=>syncJudge(field, hasilInput, box, reportBox));
+  box.addEventListener("change", ()=>{
+    field.dataset.judge = box.checked ? "Lolos" : "Tidak Lolos";
+    syncJudge(field, hasilInput, box, reportBox);
+  });
+  if(reportBox) reportBox.addEventListener("change", ()=>{
+    if(!reportBox.checked && field.dataset.judge === "Report")
+      field.dataset.judge = box.checked ? "Lolos" : "Tidak Lolos";
+    syncJudge(field, hasilInput, box, reportBox);
+  });
+  syncJudge(field, hasilInput, box, reportBox);
+}
+document.querySelectorAll("[data-param]").forEach(el=>{
+  const field = el.closest(".field");
+  bindJudge(field, el, field.querySelector("[data-judge-box]"), null);
+});
+function setParamJudge(param, nilai){
+  const el = document.querySelector(`[data-param="${param}"]`);
+  if(!el) return;
+  const field = el.closest(".field");
+  field.dataset.judge = ["Lolos","Tidak Lolos","Report"].includes(nilai) ? nilai : "";
+  syncJudge(field, el, field.querySelector("[data-judge-box]"), null);
+}
+function paramNilai(el){
+  const field = el.closest(".field");
+  if(!el.value.trim()) return "Report";
+  return field.dataset.judge === "Report" ? "Report"
+    : field.querySelector("[data-judge-box]").checked ? "Lolos" : "Tidak Lolos";
+}
 
 /* Chip tester */
 TESTERS.forEach(n=>{
@@ -616,23 +697,40 @@ function addExtraCard(param="", spek="", auto=false, hasil="", nilai=""){
     `<div class="extra-grid">
        <div class="field"><label>Parameter</label><input data-x="param" value="${esc(param)}" autocomplete="off"></div>
        <div class="field"><label>Spesifikasi</label><input data-x="spek" class="mono" value="${esc(spek)}" autocomplete="off"></div>
-       <div class="field"><label>Hasil</label><input data-x="hasil" class="mono" value="${esc(hasil)}" autocomplete="off"></div>
+       <div class="field" data-judge=""><label>Hasil</label>
+         <div class="param-row"><input data-x="hasil" class="mono" value="${esc(hasil)}" autocomplete="off">
+         <label class="judge j-none" title="Centang bila parameter ini Lolos">
+           <input type="checkbox" data-x="judgebox" aria-label="Lolos untuk parameter tambahan ini" disabled>
+           <span class="jtxt"></span></label></div>
+       </div>
        <div class="field"><label>Penilaian</label>
-         <div style="display:flex;gap:8px">
-           <select data-x="nilai" style="flex:1">
-             <option>Lolos</option><option>Tidak Lolos</option><option>Report</option>
-           </select>
+         <div style="display:flex;gap:8px;align-items:center;min-height:44px">
+           <label class="report-check" title="Hasil dicatat apa adanya tanpa penilaian Lolos/Tidak Lolos">
+             <input type="checkbox" data-x="report">Report</label>
+           <span style="flex:1"></span>
            <button type="button" class="delbtn" aria-label="Hapus parameter">
              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
            </button>
          </div>
        </div>
      </div>`;
-  if(nilai) card.querySelector('[data-x="nilai"]').value = nilai;
+  const hasilField = card.querySelector('[data-x="hasil"]').closest(".field");
+  if(["Lolos","Tidak Lolos","Report"].includes(nilai)) hasilField.dataset.judge = nilai;
+  if(nilai === "Report") card.querySelector('[data-x="report"]').checked = true;
+  bindJudge(hasilField, card.querySelector('[data-x="hasil"]'),
+            card.querySelector('[data-x="judgebox"]'), card.querySelector('[data-x="report"]'));
   card.querySelector(".delbtn").onclick = ()=>card.remove();
   $("extra").appendChild(card);
 }
 $("addExtra").onclick = ()=>addExtraCard();
+function extraNilai(card){
+  const hasil = card.querySelector('[data-x="hasil"]').value.trim();
+  const field = card.querySelector('[data-x="hasil"]').closest(".field");
+  if(card.querySelector('[data-x="report"]').checked) return "Report";
+  if(hasil) return card.querySelector('[data-x="judgebox"]').checked ? "Lolos" : "Tidak Lolos";
+  /* Hasil kosong: pertahankan penilaian tersimpan saat edit, selain itu Report */
+  return ["Lolos","Tidak Lolos"].includes(field.dataset.judge) ? field.dataset.judge : "Report";
+}
 
 /* COA */
 const coaInput = $("coa");
@@ -702,6 +800,7 @@ function resetForm(){
   $("namaWrap").innerHTML =
     `<input id="nama" placeholder="cth. Styrene Monomer" autocomplete="off" required>`;
   $("namaHint").textContent = "";
+  document.querySelectorAll("[data-param]").forEach(el=>setParamJudge(el.dataset.param, ""));
   clearSpek();
   document.querySelectorAll(".extra-card").forEach(el=>el.remove());
   coaInput.value=""; hideCoaCard(); $("coaErr").textContent="";
@@ -741,7 +840,7 @@ $("f").addEventListener("submit", async e=>{
     if(!g("param") && !g("hasil")) return "";
     /* Teks parameter lain lama tanpa hasil/spek dipertahankan apa adanya */
     if(g("param") && !g("hasil") && !g("spek")) return g("param");
-    return g("param") + ": " + g("hasil") + (g("spek") ? " (Spek: "+g("spek")+")" : "") + " ["+g("nilai")+"]";
+    return g("param") + ": " + g("hasil") + (g("spek") ? " (Spek: "+g("spek")+")" : "") + " ["+extraNilai(card)+"]";
   }).filter(Boolean).join("; ");
   const row = [
     $("tanggal").value, shift, current ? current.code : kode, nama,
@@ -761,12 +860,12 @@ $("f").addEventListener("submit", async e=>{
       const spekEl = document.querySelector(`[data-spek="${el.dataset.param}"]`);
       if(el.value.trim() || (spekEl && spekEl.textContent.trim()))
         detail.push({parameter: el.dataset.param, spek: spekEl ? spekEl.textContent.replace(/^Spek:\s*/,"").trim() : "",
-                     hasil: el.value.trim(), nilai: "Report"});
+                     hasil: el.value.trim(), nilai: paramNilai(el)});
     });
     document.querySelectorAll(".extra-card").forEach(card=>{
       const g = k => card.querySelector(`[data-x="${k}"]`).value.trim();
       if(g("param") || g("hasil"))
-        detail.push({parameter: g("param"), spek: g("spek"), hasil: g("hasil"), nilai: g("nilai")});
+        detail.push({parameter: g("param"), spek: g("spek"), hasil: g("hasil"), nilai: extraNilai(card)});
     });
     const payload = { action: editingRef ? "update" : "create", row, detail };
     if(editingRef){
@@ -968,7 +1067,7 @@ function reportCard(r){
   if(Array.isArray(detailRows) && detailRows.length){
     detail += `<div class="detail-wide"><div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);margin-bottom:6px">Detail Parameter</div>`
       + `<table class="rekap" style="margin-top:0"><thead><tr><th>Parameter</th><th>Hasil</th><th>Spesifikasi</th><th>Penilaian</th></tr></thead><tbody>`
-      + detailRows.map(d=>`<tr><td>${esc(d.parameter||"")}</td><td>${esc(d.hasil||"")}</td><td>${esc(d.spek||"")}</td><td>${esc(d.nilai||"")}</td></tr>`).join("")
+      + detailRows.map(d=>`<tr><td>${esc(d.parameter||"")}</td><td>${esc(d.hasil||"")}</td><td>${esc(d.spek||"")}</td><td class="${d.nilai==="Lolos"?"nilai-pass":d.nilai==="Tidak Lolos"?"nilai-fail":d.nilai==="Report"?"nilai-report":""}">${esc(d.nilai||"")}</td></tr>`).join("")
       + `</tbody></table></div>`;
   }
   if(cell(r,COL.extra))
@@ -1070,7 +1169,12 @@ function openEdit(r){
   $("quantity").value = cell(r,COL.quantity);
   PARAMS.forEach(([p],i)=>{
     const el = document.querySelector(`[data-param="${p}"]`);
-    if(el) el.value = cell(r, COL.paramStart+i);
+    if(el){
+      el.value = cell(r, COL.paramStart+i);
+      /* Laporan lama tanpa penilaian per parameter: netral (Report),
+         jangan dikarang jadi Tidak Lolos */
+      setParamJudge(p, el.value.trim() ? "Report" : "");
+    }
   });
   let detailRows = [];
   try{ detailRows = JSON.parse(cell(r,COL.detail) || "[]"); }catch(e){ detailRows = []; }
@@ -1078,6 +1182,7 @@ function openEdit(r){
     detailRows.forEach(d=>{
       const param = String(d.parameter || "");
       if(PARAMS.some(([p])=>p===param)){
+        setParamJudge(param, d.nilai || "");
         /* Spek lama ditampilkan lagi bila daftar spek tidak mengisinya */
         const spekEl = document.querySelector(`[data-spek="${param}"]`);
         if(spekEl && !spekEl.textContent.trim() && d.spek)

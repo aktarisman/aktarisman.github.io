@@ -13,7 +13,13 @@ of Raw Materials Testing", seperti aplikasi Daily Report Bahan Baku:
   terurut abjad dengan pencarian (daftar spek di `materials.json`), kode
   dengan beberapa nama menampilkan opsi nama, spek tampil otomatis sebagai
   acuan "Spek:", parameter FORM/QC-BB/01, status Lolos/Tidak Lolos, dan
-  lampiran COA (PDF/foto, maks 8 MB).
+  lampiran COA (PDF/foto, maks 8 MB). Di samping tiap kolom hasil pengujian
+  ada checkbox penilaian: dicentang berarti parameter itu **Lolos**
+  (hijau), tidak dicentang berarti **Tidak Lolos** (merah); hasil kosong
+  tidak dinilai. Penilaian per parameter tersimpan di kolom
+  "Detail Parameter (JSON)" dan tampil berwarna di detail laporan.
+  Parameter tambahan juga punya checkbox yang sama, plus opsi **Report**
+  untuk hasil yang dicatat apa adanya tanpa penilaian.
 
 Setiap kartu laporan bisa diketuk untuk **membuka seluruh isinya**: semua
 parameter, detail parameter (hasil, spesifikasi, penilaian), parameter lain,
