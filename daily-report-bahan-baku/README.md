@@ -9,6 +9,12 @@ of Raw Materials Testing", seperti aplikasi Daily Report Bahan Baku:
   tester) dan disaring per status, dikelompokkan per tanggal.
 - **Rekap** — rekap bulanan: total, lolos, tidak lolos, tingkat lolos,
   per bahan, dan per hari.
+- **Spesifikasi** — menu spesifikasi bahan baku: cari kode atau nama bahan,
+  lalu ketuk bahan untuk melihat tabel spesifikasinya (parameter dan nilai
+  spek persis dari `materials.json`). Kode dengan beberapa nama menampilkan
+  pilihan nama, dan ada tombol **Input pengecekan bahan ini** yang membuka
+  formulir Tambah sudah terisi kode/nama bahan itu. Menu ini murni membaca
+  `materials.json`, jadi tidak perlu redeploy Apps Script.
 - **Tambah** — formulir input pengecekan: kode bahan dipilih dari dropdown
   terurut abjad dengan pencarian (daftar spek di `materials.json`), kode
   dengan beberapa nama menampilkan opsi nama, spek tampil otomatis sebagai
@@ -47,7 +53,7 @@ tanpa kolom itu tetap tampil apa adanya.
 
 | File | Isi |
 |---|---|
-| `index.html` | Aplikasi (tab Daily Report/Riwayat/Rekap + formulir Tambah) |
+| `index.html` | Aplikasi (tab Daily Report/Riwayat/Rekap/Spesifikasi + formulir Tambah) |
 | `materials.json` | Master kode/nama/spek bahan baku |
 | `Code.gs` | Jembatan Google Apps Script (baca `doGet` + tulis `doPost`) |
 
