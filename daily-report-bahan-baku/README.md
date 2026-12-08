@@ -37,11 +37,30 @@ dibiarkan). Setelah terhubung, menu **Buka Spreadsheet** (ikon tabel di
 header, juga di panel gear ⚙) membuka spreadsheet-nya di tab baru.
 
 Data dibaca dan ditulis lewat jembatan Google Apps Script (`Code.gs`) ke
-spreadsheet **"Daily Report Bahan Baku"** (tab "Daily Report") dan folder
-Drive **"COA Bahan Baku"**. Kiriman baru juga menyimpan detail parameter
-sebagai JSON di kolom tambahan "Detail Parameter (JSON)" setelah kolom yang
-ada, agar spesifikasi/penilaian tidak hilang saat dibaca kembali; baris lama
-tanpa kolom itu tetap tampil apa adanya.
+spreadsheet **"Daily Report Bahan Baku"** dan folder Drive
+**"COA Bahan Baku"**.
+
+**Spreadsheet terpisah per tanggal, seperti formulir kertas.** Setiap
+tanggal punya tab sendiri bernama ISO, mis. `2026-12-08` (nama ISO dipilih
+agar tab urut kronologis dan tidak ambigu; di dalam tab tertulis
+"Date: 8 Des 2026"). Ganti hari berarti input baru otomatis masuk tab baru.
+Tab tanggal dibuat otomatis dengan template formulir **FORM/QC-BB/01**:
+judul "DAILY REPORT OF RAW MATERIALS TESTING", "QUALITY CONTROL
+DEPARTMENT", Date, "No. FORM/QC-BB/01 · Tgl Terbit: 20 Juni 1996 ·
+Revisi: 0", lalu kolom persis formulir kertas — No (nomor urut otomatis),
+Code/Name, Lot No., Supplier, Tester, App., AV, IV, SpGr, R.I., Color,
+MP/AP, IC/CP, OH Ct., pH, NV/VC, Vis, Hydr, Purity, AO, Others, Quantity,
+Remarks. Kolom kebutuhan aplikasi (Shift, Status, Parameter Lain, COA,
+tautan COA) berada setelah Remarks; kolom teknis Detail Parameter (JSON),
+ID, Tanggal, Kode, Nama disembunyikan (tetap ada, bisa ditampilkan kembali
+di Sheets) agar tab terlihat seperti formulir kertas.
+
+Tab lama **"Daily Report"** tetap dibaca, termasuk baris yang disinkronkan
+aplikasi Muse ke tab itu, dan barisnya tetap tampil di aplikasi ini serta
+bisa di-Edit/Hapus. Input baru dari aplikasi ini masuk ke tab tanggalnya.
+Bila Edit mengubah tanggal laporan, barisnya dipindahkan ke tab tanggal
+baru (dibuat bertemplate bila belum ada) dan dihapus dari tab lama.
+Daily Report/Riwayat/Rekap membaca gabungan semua tab tanggal + tab lama.
 
 > **Peringatan privasi:** halaman ini publik (GitHub Pages) dan Apps Script
 > di-deploy dengan akses "Anyone", jadi **siapa pun yang memiliki tautan
@@ -72,9 +91,11 @@ tanpa kolom itu tetap tampil apa adanya.
 
 **Sudah pernah deploy versi lama?** Tempel `Code.gs` terbaru menimpa yang
 lama, lalu **Deploy → Manage deployments → Edit (pensil) → Version: New
-version → Deploy**. Langkah ini **wajib** agar fitur Edit, Hapus, dan menu
-Buka Spreadsheet berfungsi (versi lama hanya bisa tambah dan baca). URL
-`/exec` tetap sama, jadi tidak perlu memasang ulang URL di halaman.
+version → Deploy**. Langkah ini **wajib** agar template per tanggal
+(tab baru tiap ganti hari), Edit, Hapus, dan menu Buka Spreadsheet
+berfungsi. URL `/exec` tetap sama, jadi tidak perlu memasang ulang URL di
+halaman. Sebelum redeploy, input masih masuk ke tab lama "Daily Report"
+seperti sebelumnya; data lama tidak dipindahkan otomatis.
 
 ### B. Pasang URL ke halaman
 
@@ -101,8 +122,9 @@ Halaman ini live di
 2. Ketuk satu kartu laporan: seluruh parameter, remarks, dan tautan COA
    harus tampil dan bisa dibuka.
 3. Lewat **Tambah**, isi satu pengecekan contoh (mis. kode `E - 302`),
-   lampirkan file COA kecil, lalu **Simpan**. Pastikan baris baru muncul di
-   spreadsheet, file COA ada di folder Drive "COA Bahan Baku", dan
+   lampirkan file COA kecil, lalu **Simpan**. Pastikan tab tanggal hari ini
+   (mis. `2026-12-08`) muncul di spreadsheet bertemplate formulir dengan
+   baris pengecekan itu, file COA ada di folder Drive "COA Bahan Baku", dan
    pengecekan itu tampil di tab Daily Report.
 4. Buka detail pengecekan contoh itu, coba **Edit** (ubah satu nilai, lalu
    **Simpan** — baris yang sama di spreadsheet harus berubah, bukan baris

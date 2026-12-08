@@ -952,7 +952,7 @@ function appsScriptUrl(){
 }
 let REPORTS = [], reportsLoaded = false, riwayatFilter = "", SPREADSHEET_URL = "";
 const COL = {tanggal:0,shift:1,kode:2,nama:3,lot:4,supplier:5,tester:6,paramStart:7,
-  extra:23,quantity:24,status:25,remarks:26,coa:27,coaUrl:28,detail:29,id:30,rowNumber:31};
+  extra:23,quantity:24,status:25,remarks:26,coa:27,coaUrl:28,detail:29,id:30,rowNumber:31,sheetName:32};
 const MONTHS_ID = {jan:1,feb:2,mar:3,apr:4,mei:5,jun:6,jul:7,agu:8,ags:8,sep:9,okt:10,nov:11,des:12};
 function normDate(v){
   if(v===null||v===undefined) return "";
@@ -1054,7 +1054,7 @@ function renderSetupNotice(){
 }
 
 
-function normalizeRows(headers, rows, rowNumbers){
+function normalizeRows(headers, rows, rowNumbers, sheetNames){
   const H = headers.map(h=>String(h||"").trim().toLowerCase());
   const find = (...names)=>{ for(const n of names){ const i=H.indexOf(n); if(i>=0) return i; } return -1; };
   const map = [];
@@ -1071,11 +1071,12 @@ function normalizeRows(headers, rows, rowNumbers){
   map[COL.id]=find("id");
   const hasHeaders = map[COL.tanggal]>=0 && map[COL.kode]>=0;
   return rows
-    .map((r,i)=>({r, rn: rowNumbers ? rowNumbers[i] : ""}))
+    .map((r,i)=>({r, rn: rowNumbers ? rowNumbers[i] : "", sn: sheetNames ? sheetNames[i] : ""}))
     .filter(({r})=>r.some(v=>String(v??"").trim()!==""))
-    .map(({r,rn})=>{
-      const out = new Array(32).fill("");
+    .map(({r,rn,sn})=>{
+      const out = new Array(33).fill("");
       out[COL.rowNumber] = rn ?? "";
+      out[COL.sheetName] = sn ?? "";
       if(!hasHeaders){
         r.forEach((v,i)=>{ if(i<30) out[i]=v??""; });
         return out;
@@ -1166,6 +1167,7 @@ function bindCards(container){
 function refOf(r){
   return {
     id: cell(r,COL.id),
+    sheetName: cell(r,COL.sheetName),
     rowNumber: Number(r[COL.rowNumber]) || "",
     key: {
       tanggal: normDate(cell(r,COL.tanggal)),
@@ -1373,7 +1375,7 @@ async function loadReports(){
     const resp = await fetch(appsScriptUrl());
     const out = await resp.json();
     if(!out.ok) throw new Error(out.error || "Gagal memuat laporan");
-    REPORTS = normalizeRows(out.headers || [], out.rows || [], out.rowNumbers || []);
+    REPORTS = normalizeRows(out.headers || [], out.rows || [], out.rowNumbers || [], out.sheetNames || []);
     SPREADSHEET_URL = out.spreadsheetUrl || "";
     reportsLoaded = true;
     renderSetupNotice();
