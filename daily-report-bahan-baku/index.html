@@ -203,6 +203,15 @@ main.wrap.formview{padding-bottom:128px}
 .coalink{display:inline-flex;align-items:center;gap:7px;margin-top:12px;color:var(--accent);
   font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--border);
   border-radius:999px;padding:8px 15px;background:var(--surface-alt)}
+.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;border-top:1px solid var(--border);padding-top:12px}
+.actbtn{flex:none;border:1px solid var(--border);border-radius:999px;background:var(--surface-alt);
+  color:var(--accent);font:inherit;font-size:14px;font-weight:600;padding:8px 18px;min-height:40px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px}
+.actbtn svg{width:15px;height:15px}
+.actbtn.danger{color:var(--fail)}
+.actbtn:disabled{opacity:.6;cursor:default}
+.notice .row a.btnlink{flex:none;display:inline-flex;align-items:center;border-radius:8px;background:var(--accent);
+  color:var(--on-accent);font-weight:600;font-size:14px;padding:0 18px;min-height:44px;text-decoration:none}
 .empty,.notice{background:var(--surface);border:1px dashed var(--border);border-radius:var(--radius);
   padding:20px 16px;text-align:center;color:var(--dim);font-size:14px;margin-top:16px}
 .notice{text-align:left;border-style:solid;border-color:var(--warn);background:var(--warn-bg);color:var(--text)}
@@ -242,6 +251,9 @@ table.rekap tr:last-child td{border-bottom:0}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
         Tambah
       </button>
+      <a class="gearbtn" id="sheetBtn" href="#" target="_blank" rel="noopener" aria-label="Buka Spreadsheet" title="Buka Spreadsheet" style="display:none;text-decoration:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+      </a>
       <button type="button" class="gearbtn" id="gearBtn" aria-label="Pengaturan koneksi" title="Pengaturan koneksi" aria-expanded="false" aria-controls="setupNotice">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
       </button>
@@ -307,7 +319,7 @@ table.rekap tr:last-child td{border-bottom:0}
 <div id="formShell" style="display:none">
 <header class="formhead">
   <div class="wrap">
-    <h1>Tambah Pengecekan</h1>
+    <h1 id="formTitle">Tambah Pengecekan</h1>
     <button type="button" class="iconbtn" id="closeBtn" aria-label="Bersihkan formulir" title="Bersihkan formulir">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
     </button>
@@ -412,7 +424,7 @@ table.rekap tr:last-child td{border-bottom:0}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></svg>
         </span>
         <span class="coa-name" id="coaName"></span>
-        <span class="badge">Belum tersimpan</span>
+        <span class="badge" id="coaBadge">Belum tersimpan</span>
         <button type="button" class="pillbtn" id="coaChange">Ganti</button>
         <button type="button" class="pillbtn danger" id="coaRemove">Batal</button>
       </div>
@@ -595,7 +607,7 @@ function selectMaterial(m){
 }
 
 /* Parameter tambahan */
-function addExtraCard(param="", spek="", auto=false){
+function addExtraCard(param="", spek="", auto=false, hasil="", nilai=""){
   const card = document.createElement("div");
   card.className = "extra-card";
   if(auto) card.dataset.auto = "1";
@@ -604,7 +616,7 @@ function addExtraCard(param="", spek="", auto=false){
     `<div class="extra-grid">
        <div class="field"><label>Parameter</label><input data-x="param" value="${esc(param)}" autocomplete="off"></div>
        <div class="field"><label>Spesifikasi</label><input data-x="spek" class="mono" value="${esc(spek)}" autocomplete="off"></div>
-       <div class="field"><label>Hasil</label><input data-x="hasil" class="mono" autocomplete="off"></div>
+       <div class="field"><label>Hasil</label><input data-x="hasil" class="mono" value="${esc(hasil)}" autocomplete="off"></div>
        <div class="field"><label>Penilaian</label>
          <div style="display:flex;gap:8px">
            <select data-x="nilai" style="flex:1">
@@ -616,6 +628,7 @@ function addExtraCard(param="", spek="", auto=false){
          </div>
        </div>
      </div>`;
+  if(nilai) card.querySelector('[data-x="nilai"]').value = nilai;
   card.querySelector(".delbtn").onclick = ()=>card.remove();
   $("extra").appendChild(card);
 }
@@ -623,11 +636,38 @@ $("addExtra").onclick = ()=>addExtraCard();
 
 /* COA */
 const coaInput = $("coa");
+/* Keadaan edit: laporan yang sedang diubah, COA lamanya, dan apakah
+   COA lama diminta dihapus dari baris (file di Drive tidak ikut dihapus). */
+let editingRef = null, editingCoa = null, coaRemoved = false;
+function showCoaCard(name, badge){
+  $("coaName").textContent = name;
+  $("coaBadge").textContent = badge;
+  $("coaCard").classList.add("show");
+  $("coaBtn").style.display = "none";
+}
+function hideCoaCard(){
+  $("coaCard").classList.remove("show");
+  $("coaBtn").style.display = "";
+}
 $("coaBtn").onclick = ()=>coaInput.click();
 $("coaChange").onclick = ()=>coaInput.click();
 $("coaRemove").onclick = ()=>{
-  coaInput.value=""; $("coaCard").classList.remove("show");
-  $("coaBtn").style.display=""; $("coaErr").textContent="";
+  $("coaErr").textContent = "";
+  if(coaInput.files[0]){
+    /* Batalkan file pengganti; COA lama (bila edit) tampil lagi */
+    coaInput.value = "";
+    if(editingRef && editingCoa && !coaRemoved) showCoaCard(editingCoa.name, "Tersimpan");
+    else hideCoaCard();
+    return;
+  }
+  if(editingRef && editingCoa && !coaRemoved){
+    /* Hapus lampiran COA dari laporan ini */
+    coaRemoved = true;
+    hideCoaCard();
+    return;
+  }
+  coaInput.value = "";
+  hideCoaCard();
 };
 coaInput.addEventListener("change", ()=>{
   const f = coaInput.files[0];
@@ -637,9 +677,8 @@ coaInput.addEventListener("change", ()=>{
     $("coaErr").textContent = "File COA lebih dari 8 MB.";
     coaInput.value=""; return;
   }
-  $("coaName").textContent = f.name;
-  $("coaCard").classList.add("show");
-  $("coaBtn").style.display = "none";
+  coaRemoved = false;
+  showCoaCard(f.name, "Belum tersimpan");
 });
 function fileToBase64(file){
   return new Promise((res,rej)=>{
@@ -654,6 +693,8 @@ function resetForm(){
   $("f").reset();
   $("tanggal").value = todayJakarta();
   shift="Pagi"; status="Lolos"; current=null;
+  editingRef = null; editingCoa = null; coaRemoved = false;
+  $("formTitle").textContent = "Tambah Pengecekan";
   document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x.dataset.shift==="Pagi"));
   document.querySelectorAll("#statusRow button").forEach(x=>{
     x.className = x.dataset.status==="Lolos" ? "on-pass" : "";
@@ -663,8 +704,7 @@ function resetForm(){
   $("namaHint").textContent = "";
   clearSpek();
   document.querySelectorAll(".extra-card").forEach(el=>el.remove());
-  coaInput.value=""; $("coaCard").classList.remove("show");
-  $("coaBtn").style.display=""; $("coaErr").textContent="";
+  coaInput.value=""; hideCoaCard(); $("coaErr").textContent="";
   syncTesterChips();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -677,7 +717,10 @@ $("f").addEventListener("submit", async e=>{
   const msg=$("msg"), btn=$("submit");
   const kode = kodeInput.value.trim();
   const namaEl = $("nama");
-  const nama = namaEl ? namaEl.value.trim() : "";
+  /* Pada dropdown nama, value berisi indeks — ambil teks namanya */
+  const nama = !namaEl ? "" : namaEl.tagName === "SELECT"
+    ? (namaEl.selectedIndex > 0 ? namaEl.options[namaEl.selectedIndex].textContent.trim() : "")
+    : namaEl.value.trim();
   const tester = $("tester").value.trim();
   if(!kode || !nama || !tester){
     msg.innerHTML = '<span class="bad">Kode bahan, nama bahan, dan tester wajib diisi.</span>';
@@ -696,6 +739,8 @@ $("f").addEventListener("submit", async e=>{
   const extraText = [...document.querySelectorAll(".extra-card")].map(card=>{
     const g = k => card.querySelector(`[data-x="${k}"]`).value.trim();
     if(!g("param") && !g("hasil")) return "";
+    /* Teks parameter lain lama tanpa hasil/spek dipertahankan apa adanya */
+    if(g("param") && !g("hasil") && !g("spek")) return g("param");
     return g("param") + ": " + g("hasil") + (g("spek") ? " (Spek: "+g("spek")+")" : "") + " ["+g("nilai")+"]";
   }).filter(Boolean).join("; ");
   const row = [
@@ -705,7 +750,9 @@ $("f").addEventListener("submit", async e=>{
     p["OH Ct."],p["pH"],p["NV/VC"],p["Vis"],p["Hydr"],p["Purity"],p["AO"],p["Others"],
     extraText,
     $("quantity").value.trim(), status, $("remarks").value.trim(),
-    coaFile ? coaFile.name : "", ""
+    coaFile ? coaFile.name
+      : (editingRef && editingCoa && !coaRemoved ? editingCoa.name : ""),
+    editingRef && editingCoa && !coaRemoved && !coaFile ? editingCoa.url : ""
   ];
   btn.disabled = true; btn.textContent = "Menyimpan…"; msg.textContent = "";
   try{
@@ -721,7 +768,12 @@ $("f").addEventListener("submit", async e=>{
       if(g("param") || g("hasil"))
         detail.push({parameter: g("param"), spek: g("spek"), hasil: g("hasil"), nilai: g("nilai")});
     });
-    const payload = { row, detail };
+    const payload = { action: editingRef ? "update" : "create", row, detail };
+    if(editingRef){
+      payload.ref = editingRef;
+      payload.keepCoa = !coaFile && !coaRemoved;
+      payload.removeCoa = !coaFile && coaRemoved;
+    }
     if(coaFile) payload.coa = { name: coaFile.name, mimeType: coaFile.type, base64: await fileToBase64(coaFile) };
     const resp = await fetch(appsScriptUrl(), {
       method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
@@ -731,11 +783,12 @@ $("f").addEventListener("submit", async e=>{
     if(!out.ok) throw new Error(out.error || "Gagal mengirim");
     const label = (current ? current.code : kode) + " " + nama;
     const submittedDate = $("tanggal").value;
+    const wasEdit = !!editingRef;
     resetForm();
     $("dailyDate").value = submittedDate;
     showTab("daily");
     loadReports();
-    msg.innerHTML = '<span class="ok">Pengecekan tercatat — ' + esc(label) + "</span>"
+    msg.innerHTML = '<span class="ok">' + (wasEdit ? "Perubahan tersimpan — " : "Pengecekan tercatat — ") + esc(label) + "</span>"
       + (out.coaUrl ? "\nCOA: " + esc(out.coaUrl) : "");
   }catch(err){
     msg.innerHTML = '<span class="bad">Gagal: ' + esc(err.message) + "</span>";
@@ -751,9 +804,9 @@ function appsScriptUrl(){
   if(saved) return saved;
   return CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL") ? "" : CONFIG.APPS_SCRIPT_URL.trim();
 }
-let REPORTS = [], reportsLoaded = false, riwayatFilter = "";
+let REPORTS = [], reportsLoaded = false, riwayatFilter = "", SPREADSHEET_URL = "";
 const COL = {tanggal:0,shift:1,kode:2,nama:3,lot:4,supplier:5,tester:6,paramStart:7,
-  extra:23,quantity:24,status:25,remarks:26,coa:27,coaUrl:28,detail:29};
+  extra:23,quantity:24,status:25,remarks:26,coa:27,coaUrl:28,detail:29,id:30,rowNumber:31};
 const MONTHS_ID = {jan:1,feb:2,mar:3,apr:4,mei:5,jun:6,jul:7,agu:8,ags:8,sep:9,okt:10,nov:11,des:12};
 function normDate(v){
   if(v===null||v===undefined) return "";
@@ -789,6 +842,7 @@ function showTab(name){
 }
 document.querySelectorAll(".tabbar button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 $("addBtn").onclick = ()=>{
+  _resetForm();
   $("appShell").style.display = "none";
   $("formShell").style.display = "";
   window.scrollTo({top:0});
@@ -805,17 +859,28 @@ $("gearBtn").onclick = ()=>{
   box.style.display = show ? "" : "none";
   $("gearBtn").setAttribute("aria-expanded", show ? "true" : "false");
 };
+function syncSheetBtn(){
+  const b = $("sheetBtn");
+  if(SPREADSHEET_URL){ b.href = SPREADSHEET_URL; b.style.display = ""; }
+  else { b.removeAttribute("href"); b.style.display = "none"; }
+}
 function renderSetupNotice(){
   const box = $("setupNotice");
+  syncSheetBtn();
   if(appsScriptUrl()){
     const saved = (localStorage.getItem(LS_URL_KEY)||"").trim();
-    box.innerHTML = saved ?
+    box.innerHTML =
       `<div class="notice"><h2>Terhubung ke spreadsheet</h2>
-       <p>URL Apps Script tersimpan di perangkat ini. Laporan dibaca dari spreadsheet “Daily Report Bahan Baku”.</p>
-       <div class="row"><button type="button" class="ghost" id="clearUrl">Hapus URL tersimpan</button></div></div>` : "";
+       <p>Laporan dibaca dari spreadsheet “Daily Report Bahan Baku”${saved ? "; URL Apps Script tersimpan di perangkat ini" : ""}.</p>
+       <div class="row">` +
+       (SPREADSHEET_URL
+         ? `<a class="btnlink" href="${esc(SPREADSHEET_URL)}" target="_blank" rel="noopener">Buka Spreadsheet</a>`
+         : `<span>Menu Buka Spreadsheet muncul setelah Code.gs terbaru di-deploy ulang sebagai versi baru (lihat README).</span>`) +
+       (saved ? `<button type="button" class="ghost" id="clearUrl">Hapus URL tersimpan</button>` : "") +
+       `</div></div>`;
     const c = $("clearUrl");
     if(c) c.onclick = ()=>{ localStorage.removeItem(LS_URL_KEY); REPORTS=[]; reportsLoaded=false;
-      renderSetupNotice(); renderAll(); };
+      SPREADSHEET_URL=""; renderSetupNotice(); renderAll(); };
     return;
   }
   box.innerHTML =
@@ -823,7 +888,8 @@ function renderSetupNotice(){
      <p>Tab Daily Report, Riwayat, dan Rekap membaca seluruh laporan dari spreadsheet
      “Daily Report Bahan Baku” lewat jembatan Apps Script. Setelah Apps Script di-deploy
      (lihat README), tempel URL Web App yang berakhiran <span class="mono">/exec</span> di sini —
-     tersimpan di perangkat ini, tanpa perlu mengubah kode. Formulir Tambah tetap bisa dibuka.</p>
+     tersimpan di perangkat ini, tanpa perlu mengubah kode. Menu Buka Spreadsheet juga
+     muncul setelah terhubung. Formulir Tambah tetap bisa dibuka.</p>
      <div class="row">
        <input id="setupUrl" class="mono" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off">
        <button type="button" id="saveUrl">Simpan &amp; Muat Laporan</button>
@@ -842,7 +908,7 @@ function renderSetupNotice(){
 }
 
 
-function normalizeRows(headers, rows){
+function normalizeRows(headers, rows, rowNumbers){
   const H = headers.map(h=>String(h||"").trim().toLowerCase());
   const find = (...names)=>{ for(const n of names){ const i=H.indexOf(n); if(i>=0) return i; } return -1; };
   const map = [];
@@ -856,12 +922,18 @@ function normalizeRows(headers, rows){
   map[COL.detail]=find("detail parameter (json)","detail parameter");
   const coaName=find("coa"), coaDrive=find("coa (google drive)","coa drive");
   map[COL.coa]=coaName; map[COL.coaUrl]=coaDrive;
+  map[COL.id]=find("id");
   const hasHeaders = map[COL.tanggal]>=0 && map[COL.kode]>=0;
   return rows
-    .filter(r=>r.some(v=>String(v??"").trim()!==""))
-    .map(r=>{
-      if(!hasHeaders) return r;
-      const out = new Array(30).fill("");
+    .map((r,i)=>({r, rn: rowNumbers ? rowNumbers[i] : ""}))
+    .filter(({r})=>r.some(v=>String(v??"").trim()!==""))
+    .map(({r,rn})=>{
+      const out = new Array(32).fill("");
+      out[COL.rowNumber] = rn ?? "";
+      if(!hasHeaders){
+        r.forEach((v,i)=>{ if(i<30) out[i]=v??""; });
+        return out;
+      }
       map.forEach((src,dst)=>{ if(src>=0) out[dst]=r[src]??""; });
       /* Baris dari aplikasi Muse: kolom COA (Google Drive) berisi tautan;
          bila kolom COA nama kosong tetapi tautan ada, tampilkan sebagai tautan. */
@@ -873,6 +945,7 @@ function normalizeRows(headers, rows){
 }
 
 function reportCard(r){
+  const idx = REPORTS.indexOf(r);
   const status = cell(r,COL.status);
   const badge = status ? `<span class="statusbadge ${isFail(r)?"fail":"pass"}">${esc(status)}</span>` : "";
   const meta = [fmtDate(normDate(cell(r,COL.tanggal))), cell(r,COL.shift),
@@ -907,6 +980,14 @@ function reportCard(r){
     detail += `<a class="coalink" href="${esc(coaUrl)}" target="_blank" rel="noopener">Buka COA</a>`;
   else if(cell(r,COL.coa))
     detail += `<div class="detail-wide" style="font-size:14px">COA: ${esc(cell(r,COL.coa))}</div>`;
+  detail += `<div class="report-actions">
+      <button type="button" class="actbtn" data-edit="${idx}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        Edit</button>
+      <button type="button" class="actbtn danger" data-delete="${idx}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        Hapus</button>
+    </div>`;
   return `<article class="report">
     <button type="button" class="report-head" aria-expanded="false">
       <span class="report-main">
@@ -927,6 +1008,125 @@ function bindCards(container){
       h.setAttribute("aria-expanded", card.classList.contains("open"));
     };
   });
+  container.querySelectorAll("[data-edit]").forEach(b=>{
+    b.onclick = ()=>openEdit(REPORTS[Number(b.dataset.edit)]);
+  });
+  container.querySelectorAll("[data-delete]").forEach(b=>{
+    b.onclick = ()=>deleteReport(REPORTS[Number(b.dataset.delete)], b);
+  });
+}
+/* Referensi baris untuk edit/hapus: ID bila ada, nomor baris dari doGet,
+   dan kolom kunci untuk verifikasi di Apps Script. */
+function refOf(r){
+  return {
+    id: cell(r,COL.id),
+    rowNumber: Number(r[COL.rowNumber]) || "",
+    key: {
+      tanggal: normDate(cell(r,COL.tanggal)),
+      shift: cell(r,COL.shift),
+      kode: cell(r,COL.kode),
+      nama: cell(r,COL.nama),
+      lot: cell(r,COL.lot),
+      supplier: cell(r,COL.supplier),
+      tester: cell(r,COL.tester)
+    }
+  };
+}
+function openEdit(r){
+  if(!r) return;
+  _resetForm();
+  editingRef = refOf(r);
+  $("formTitle").textContent = "Edit Pengecekan";
+  $("tanggal").value = normDate(cell(r,COL.tanggal)) || todayJakarta();
+  shift = ["Pagi","Siang","Non Shift"].includes(cell(r,COL.shift)) ? cell(r,COL.shift) : "Pagi";
+  document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x.dataset.shift===shift));
+  const kode = cell(r,COL.kode), nama = cell(r,COL.nama);
+  const entry = CODES.find(c=>norm(c.code)===norm(kode));
+  if(entry){
+    pickCode(entry.code);
+    const namaEl = $("nama");
+    if(namaEl && namaEl.tagName === "SELECT"){
+      const opt = [...namaEl.options].find(o=>o.textContent.trim()===nama);
+      if(opt){ namaEl.value = opt.value; namaEl.dispatchEvent(new Event("change")); }
+      else{
+        namaEl.value = "lainnya";
+        namaEl.dispatchEvent(new Event("change"));
+        if($("nama")) $("nama").value = nama;
+      }
+    } else if(namaEl){
+      namaEl.value = nama;
+    }
+  } else {
+    kodeInput.value = kode;
+    if($("nama")) $("nama").value = nama;
+  }
+  /* Kartu parameter tambahan otomatis dari daftar spek digantikan isi
+     laporan yang sebenarnya di bawah, agar tidak dobel saat disimpan. */
+  document.querySelectorAll(".extra-card[data-auto]").forEach(el=>el.remove());
+  $("lot").value = cell(r,COL.lot);
+  $("supplier").value = cell(r,COL.supplier);
+  $("tester").value = cell(r,COL.tester);
+  syncTesterChips();
+  $("quantity").value = cell(r,COL.quantity);
+  PARAMS.forEach(([p],i)=>{
+    const el = document.querySelector(`[data-param="${p}"]`);
+    if(el) el.value = cell(r, COL.paramStart+i);
+  });
+  let detailRows = [];
+  try{ detailRows = JSON.parse(cell(r,COL.detail) || "[]"); }catch(e){ detailRows = []; }
+  if(Array.isArray(detailRows)){
+    detailRows.forEach(d=>{
+      const param = String(d.parameter || "");
+      if(PARAMS.some(([p])=>p===param)){
+        /* Spek lama ditampilkan lagi bila daftar spek tidak mengisinya */
+        const spekEl = document.querySelector(`[data-spek="${param}"]`);
+        if(spekEl && !spekEl.textContent.trim() && d.spek)
+          spekEl.innerHTML = `Spek: <span class="mono">${esc(d.spek)}</span>`;
+      } else if(param || d.hasil){
+        addExtraCard(param, d.spek || "", false, d.hasil || "", d.nilai || "");
+      }
+    });
+  }
+  if(!(Array.isArray(detailRows) && detailRows.length) && cell(r,COL.extra))
+    addExtraCard(cell(r,COL.extra));
+  status = isFail(r) ? "Tidak Lolos" : "Lolos";
+  document.querySelectorAll("#statusRow button").forEach(x=>{
+    x.className = x.dataset.status===status ? (status==="Lolos" ? "on-pass" : "on-fail") : "";
+  });
+  $("remarks").value = cell(r,COL.remarks);
+  const coaUrl = cell(r,COL.coaUrl), coaName = cell(r,COL.coa);
+  if(coaUrl || coaName){
+    editingCoa = { name: coaName || "COA tersimpan", url: coaUrl };
+    coaRemoved = false;
+    showCoaCard(editingCoa.name, "Tersimpan");
+  }
+  $("msg").textContent = "";
+  $("appShell").style.display = "none";
+  $("formShell").style.display = "";
+  window.scrollTo({top:0});
+}
+async function deleteReport(r, btn){
+  if(!r) return;
+  const label = [cell(r,COL.kode), cell(r,COL.nama)].filter(Boolean).join(" ");
+  const when = fmtDate(normDate(cell(r,COL.tanggal)));
+  if(!confirm(`Hapus laporan pengecekan ${label} (${when})?\n\nLaporan akan dihapus dari spreadsheet. File COA di Google Drive tidak ikut dihapus.`))
+    return;
+  btn.disabled = true;
+  const old = btn.innerHTML;
+  btn.textContent = "Menghapus…";
+  try{
+    const resp = await fetch(appsScriptUrl(), {
+      method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body: JSON.stringify({ action:"delete", ref: refOf(r) })
+    });
+    const out = await resp.json();
+    if(!out.ok) throw new Error(out.error || "Gagal menghapus");
+    await loadReports();
+  }catch(err){
+    btn.disabled = false;
+    btn.innerHTML = old;
+    alert("Gagal menghapus laporan: " + err.message);
+  }
 }
 const notConnectedMsg = `<div class="empty">Laporan akan tampil di sini setelah URL Apps Script dipasang (lihat kotak di atas).</div>`;
 
@@ -1021,8 +1221,10 @@ async function loadReports(){
     const resp = await fetch(appsScriptUrl());
     const out = await resp.json();
     if(!out.ok) throw new Error(out.error || "Gagal memuat laporan");
-    REPORTS = normalizeRows(out.headers || [], out.rows || []);
+    REPORTS = normalizeRows(out.headers || [], out.rows || [], out.rowNumbers || []);
+    SPREADSHEET_URL = out.spreadsheetUrl || "";
     reportsLoaded = true;
+    renderSetupNotice();
   }catch(err){
     reportsLoaded = false;
     $("setupNotice").style.display = "";

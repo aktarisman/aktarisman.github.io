@@ -17,7 +17,12 @@ of Raw Materials Testing", seperti aplikasi Daily Report Bahan Baku:
 
 Setiap kartu laporan bisa diketuk untuk **membuka seluruh isinya**: semua
 parameter, detail parameter (hasil, spesifikasi, penilaian), parameter lain,
-quantity, remarks, status, dan tautan COA di Google Drive.
+quantity, remarks, status, dan tautan COA di Google Drive. Di detail laporan
+juga ada tombol **Edit** (formulir terisi data laporan itu; COA lama bisa
+dipertahankan, diganti, atau dihapus lampirannya) dan **Hapus** (dengan
+konfirmasi; barisnya dihapus dari spreadsheet, file COA di Drive sengaja
+dibiarkan). Setelah terhubung, menu **Buka Spreadsheet** (ikon tabel di
+header, juga di panel gear ⚙) membuka spreadsheet-nya di tab baru.
 
 Data dibaca dan ditulis lewat jembatan Google Apps Script (`Code.gs`) ke
 spreadsheet **"Daily Report Bahan Baku"** (tab "Daily Report") dan folder
@@ -28,9 +33,9 @@ tanpa kolom itu tetap tampil apa adanya.
 
 > **Peringatan privasi:** halaman ini publik (GitHub Pages) dan Apps Script
 > di-deploy dengan akses "Anyone", jadi **siapa pun yang memiliki tautan
-> halaman/URL Web App dapat membaca seluruh laporan QC beserta tautan
-> COA-nya**, bukan hanya menginput. Daftar spek di `materials.json` juga
-> publik. Jangan sebarkan tautannya ke luar tim.
+> halaman/URL Web App dapat membaca, mengubah (Edit), dan menghapus seluruh
+> laporan QC beserta tautan COA-nya**, bukan hanya menginput. Daftar spek di
+> `materials.json` juga publik. Jangan sebarkan tautannya ke luar tim.
 
 ## Isi repo
 
@@ -55,8 +60,9 @@ tanpa kolom itu tetap tampil apa adanya.
 
 **Sudah pernah deploy versi lama?** Tempel `Code.gs` terbaru menimpa yang
 lama, lalu **Deploy → Manage deployments → Edit (pensil) → Version: New
-version → Deploy**, agar jalur baca `doGet` dan kolom detail aktif. URL
-`/exec` tetap sama.
+version → Deploy**. Langkah ini **wajib** agar fitur Edit, Hapus, dan menu
+Buka Spreadsheet berfungsi (versi lama hanya bisa tambah dan baca). URL
+`/exec` tetap sama, jadi tidak perlu memasang ulang URL di halaman.
 
 ### B. Pasang URL ke halaman
 
@@ -88,9 +94,13 @@ Halaman ini live di
 2. Ketuk satu kartu laporan: seluruh parameter, remarks, dan tautan COA
    harus tampil dan bisa dibuka.
 3. Lewat **Tambah**, isi satu pengecekan contoh (mis. kode `E - 302`),
-   lampirkan file COA kecil, lalu **Kirim ke Sheets & Drive**. Pastikan
-   baris baru muncul di spreadsheet, file COA ada di folder Drive
-   "COA Bahan Baku", dan pengecekan itu tampil di tab Daily Report.
+   lampirkan file COA kecil, lalu **Simpan**. Pastikan baris baru muncul di
+   spreadsheet, file COA ada di folder Drive "COA Bahan Baku", dan
+   pengecekan itu tampil di tab Daily Report.
+4. Buka detail pengecekan contoh itu, coba **Edit** (ubah satu nilai, lalu
+   **Simpan** — baris yang sama di spreadsheet harus berubah, bukan baris
+   baru), menu **Buka Spreadsheet** di header, dan terakhir **Hapus**
+   pengecekan contohnya.
 
 ## Catatan
 
@@ -98,6 +108,9 @@ Halaman ini live di
   `materials.json` bisa dilihat siapa saja yang membuka repo.
 - COA yang di-upload dibagikan sebagai "siapa saja yang punya tautan bisa
   melihat" agar tautannya bisa dibuka dari spreadsheet dan aplikasi.
+- Menghapus laporan hanya menghapus barisnya di spreadsheet; file COA di
+  folder Drive "COA Bahan Baku" tidak ikut dihapus. Mengganti COA saat Edit
+  juga membiarkan file lama di Drive.
 - Batas ukuran file COA di halaman: 8 MB.
 - Sebelum URL Apps Script dipasang, tab laporan menampilkan pemberitahuan
   bahwa laporan akan tampil setelah URL dipasang — tidak ada data contoh.
