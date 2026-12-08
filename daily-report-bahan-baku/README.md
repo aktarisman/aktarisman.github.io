@@ -78,19 +78,14 @@ Buka Spreadsheet berfungsi (versi lama hanya bisa tambah dan baca). URL
 
 ### B. Pasang URL ke halaman
 
-Cara cepat (tanpa mengubah kode): buka halaman aplikasinya, tempel URL
-`/exec` pada kotak "Laporan belum terhubung", lalu **Simpan & Muat Laporan**.
-URL tersimpan di perangkat itu saja (localStorage), jadi tiap perangkat tim
-perlu memasangnya sekali.
+URL `/exec` sudah tertanam permanen di `index.html` pada baris CONFIG
+(`APPS_SCRIPT_URL`), jadi semua perangkat langsung terhubung tanpa perlu
+menempel URL. Bila suatu saat URL berubah, ganti nilai CONFIG itu lalu
+commit perubahan tersebut.
 
-Cara permanen untuk semua perangkat: di `index.html`, ganti placeholder pada
-baris CONFIG:
-
-```js
-const CONFIG = { APPS_SCRIPT_URL: "TEMPEL_URL_WEB_APP_DI_SINI" };
-```
-
-menjadi URL `/exec` dari langkah A, lalu commit perubahan itu.
+Sebagai cadangan, URL juga bisa diganti per perangkat lewat tombol gear ⚙
+di halaman aplikasi; URL yang ditempel di sana tersimpan di perangkat itu
+saja (localStorage) dan menimpa URL CONFIG.
 
 ### C. GitHub Pages
 
