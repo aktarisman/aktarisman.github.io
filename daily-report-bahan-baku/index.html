@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tambah Pengecekan — Daily Report Bahan Baku</title>
+<title>Daily Report Bahan Baku</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -142,10 +142,159 @@ textarea{min-height:0;resize:vertical}
 .btn-submit{flex:2;min-height:48px;border:0;border-radius:8px;background:var(--accent);color:var(--on-accent);
   font:inherit;font-size:16px;font-weight:600;cursor:pointer}
 .btn-submit:disabled{opacity:.6;cursor:default}
+
+/* Aplikasi: header, tab, kartu laporan */
+.apphead{position:sticky;top:0;z-index:45;background:var(--accent);color:var(--on-accent)}
+.apphead .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.apphead h1{font-size:19px;line-height:26px;font-weight:700;margin:0}
+.apphead .sub{font-size:12px;opacity:.85;margin:2px 0 0}
+.addfab{flex:none;border:0;border-radius:999px;background:var(--surface);color:var(--accent);
+  font:inherit;font-size:14px;font-weight:700;padding:9px 16px;min-height:42px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px}
+.addfab svg{width:17px;height:17px}
+.tabbar{position:sticky;top:71px;z-index:44;background:var(--surface);border-bottom:1px solid var(--border)}
+.tabbar .wrap{display:flex;gap:4px;padding-top:8px;padding-bottom:8px}
+.tabbar button{flex:1;border:0;border-radius:999px;background:transparent;color:var(--dim);
+  font:inherit;font-size:14px;font-weight:600;padding:9px 4px;min-height:42px;cursor:pointer}
+.tabbar button.on{background:var(--accent);color:var(--on-accent)}
+.view{display:none}
+.view.on{display:block}
+main.wrap{padding-bottom:48px}
+main.wrap.formview{padding-bottom:128px}
+.summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
+.sumcard{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:12px;text-align:center}
+.sumcard .num{font-size:24px;font-weight:700;line-height:30px}
+.sumcard .lbl{font-size:12px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.sumcard.pass .num{color:var(--pass)} .sumcard.fail .num{color:var(--fail)}
+.toolbar{display:flex;gap:10px;align-items:end;margin-top:16px;flex-wrap:wrap}
+.toolbar .field{flex:1;min-width:150px}
+.refreshbtn{flex:none;border:1px solid var(--border);border-radius:8px;background:var(--surface);
+  color:var(--accent);font:inherit;font-size:14px;font-weight:600;padding:0 16px;min-height:44px;cursor:pointer}
+.shiftgroup{margin-top:22px}
+.shiftgroup>h2{font-size:15px;font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.shiftgroup>h2 .cnt{font-size:12px;font-weight:600;color:var(--dim);background:var(--surface-alt);
+  border-radius:999px;padding:2px 10px}
+.report{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:14px;margin-bottom:10px}
+.report-head{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:none;border:0;
+  width:100%;text-align:left;font:inherit;color:var(--text);padding:0}
+.report-main{flex:1;min-width:0}
+.report-code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:15px}
+.report-name{font-weight:600}
+.report-meta{font-size:13px;color:var(--dim);margin-top:2px;overflow-wrap:anywhere}
+.statusbadge{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:3px 11px}
+.statusbadge.pass{color:var(--pass);background:var(--pass-bg)}
+.statusbadge.fail{color:var(--fail);background:var(--fail-bg)}
+.chev{flex:none;color:var(--dim);transition:transform .15s;margin-top:3px}
+.report.open .chev{transform:rotate(180deg)}
+.report-detail{display:none;border-top:1px solid var(--border);margin-top:12px;padding-top:12px}
+.report.open .report-detail{display:block}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+@media(min-width:640px){.detail-grid{grid-template-columns:1fr 1fr 1fr}}
+.detail-item{min-width:0}
+.detail-item .k{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
+.detail-item .v{font-size:14px;overflow-wrap:anywhere}
+.detail-wide{margin-top:10px}
+.coalink{display:inline-flex;align-items:center;gap:7px;margin-top:12px;color:var(--accent);
+  font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--border);
+  border-radius:999px;padding:8px 15px;background:var(--surface-alt)}
+.empty,.notice{background:var(--surface);border:1px dashed var(--border);border-radius:var(--radius);
+  padding:20px 16px;text-align:center;color:var(--dim);font-size:14px;margin-top:16px}
+.notice{text-align:left;border-style:solid;border-color:var(--warn);background:var(--warn-bg);color:var(--text)}
+.notice h2{font-size:15px;margin:0 0 6px}
+.notice p{margin:0 0 10px;font-size:14px}
+.notice .row{display:flex;gap:8px;flex-wrap:wrap}
+.notice .row input{flex:1;min-width:200px;background:var(--surface)}
+.notice .row button{flex:none;border:0;border-radius:8px;background:var(--accent);color:var(--on-accent);
+  font:inherit;font-weight:600;padding:0 18px;min-height:44px;cursor:pointer}
+.notice .row button.ghost{background:var(--surface-alt);color:var(--text)}
+.searchwrap{position:relative;margin-top:16px}
+.searchwrap svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--dim)}
+.searchwrap input{padding-left:36px}
+.filterrow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.filterrow button{border:1px solid var(--border);border-radius:999px;background:var(--surface);
+  color:var(--dim);font:inherit;font-size:14px;font-weight:500;padding:7px 16px;min-height:38px;cursor:pointer}
+.filterrow button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+table.rekap{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);overflow:hidden;margin-top:12px;font-size:14px}
+table.rekap th,table.rekap td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+table.rekap th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);background:var(--surface-alt)}
+table.rekap td.n,table.rekap th.n{text-align:right;font-family:"IBM Plex Mono",ui-monospace,monospace}
+table.rekap tr:last-child td{border-bottom:0}
 </style>
 </head>
 <body>
 
+<div id="appShell">
+<header class="apphead">
+  <div class="wrap">
+    <div>
+      <h1>Daily Report Bahan Baku</h1>
+      <p class="sub">Daily Report of Raw Materials Testing · FORM/QC-BB/01</p>
+    </div>
+    <button type="button" class="addfab" id="addBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      Tambah
+    </button>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Menu utama">
+  <div class="wrap">
+    <button type="button" data-tab="daily" class="on">Daily Report</button>
+    <button type="button" data-tab="riwayat">Riwayat</button>
+    <button type="button" data-tab="rekap">Rekap</button>
+  </div>
+</nav>
+<main class="wrap">
+  <div id="setupNotice"></div>
+
+  <section class="view on" id="view-daily" aria-label="Daily Report">
+    <div class="toolbar">
+      <div class="field">
+        <label for="dailyDate">Tanggal</label>
+        <input type="date" id="dailyDate" class="mono">
+      </div>
+      <button type="button" class="refreshbtn" id="refreshBtn">Muat ulang</button>
+    </div>
+    <div class="summary">
+      <div class="sumcard"><div class="num" id="sumTotal">–</div><div class="lbl">Total</div></div>
+      <div class="sumcard pass"><div class="num" id="sumPass">–</div><div class="lbl">Lolos</div></div>
+      <div class="sumcard fail"><div class="num" id="sumFail">–</div><div class="lbl">Tidak Lolos</div></div>
+    </div>
+    <div id="dailyList"></div>
+  </section>
+
+  <section class="view" id="view-riwayat" aria-label="Riwayat">
+    <div class="searchwrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="riwayatSearch" placeholder="Cari kode, nama, lot, supplier, tester…" autocomplete="off">
+    </div>
+    <div class="filterrow" id="riwayatFilter" role="group" aria-label="Filter status">
+      <button type="button" data-filter="" class="on">Semua</button>
+      <button type="button" data-filter="Lolos">Lolos</button>
+      <button type="button" data-filter="Tidak Lolos">Tidak Lolos</button>
+    </div>
+    <div id="riwayatList" style="margin-top:16px"></div>
+  </section>
+
+  <section class="view" id="view-rekap" aria-label="Rekap">
+    <div class="toolbar">
+      <div class="field">
+        <label for="rekapMonth">Bulan</label>
+        <input type="month" id="rekapMonth" class="mono">
+      </div>
+    </div>
+    <div class="summary">
+      <div class="sumcard"><div class="num" id="rekapTotal">–</div><div class="lbl">Total</div></div>
+      <div class="sumcard pass"><div class="num" id="rekapPass">–</div><div class="lbl">Lolos</div></div>
+      <div class="sumcard fail"><div class="num" id="rekapFail">–</div><div class="lbl">Tidak Lolos</div></div>
+    </div>
+    <div id="rekapBody"></div>
+  </section>
+</main>
+</div>
+
+<div id="formShell" style="display:none">
 <header class="formhead">
   <div class="wrap">
     <h1>Tambah Pengecekan</h1>
@@ -155,7 +304,7 @@ textarea{min-height:0;resize:vertical}
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap formview">
   <p class="eyebrow">Daily Report of Raw Materials Testing</p>
   <p class="subtitle">Formulir FORM/QC-BB/01 · Quality Control Department</p>
 
@@ -270,6 +419,7 @@ textarea{min-height:0;resize:vertical}
     <button type="button" class="btn-cancel" id="cancelBtn">Batal</button>
     <button type="submit" form="f" class="btn-submit" id="submit">Kirim ke Sheets &amp; Drive</button>
   </div>
+</div>
 </div>
 
 <script>
@@ -523,7 +673,7 @@ $("f").addEventListener("submit", async e=>{
     msg.innerHTML = '<span class="bad">Kode bahan, nama bahan, dan tester wajib diisi.</span>';
     return;
   }
-  if(CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL")){
+  if(!appsScriptUrl()){
     msg.innerHTML = '<span class="bad">URL Apps Script belum dipasang di CONFIG index.html (lihat README).</span>';
     return;
   }
@@ -549,16 +699,32 @@ $("f").addEventListener("submit", async e=>{
   ];
   btn.disabled = true; btn.textContent = "Menyimpan…"; msg.textContent = "";
   try{
-    const payload = { row };
+    const detail = [];
+    document.querySelectorAll("[data-param]").forEach(el=>{
+      const spekEl = document.querySelector(`[data-spek="${el.dataset.param}"]`);
+      if(el.value.trim() || (spekEl && spekEl.textContent.trim()))
+        detail.push({parameter: el.dataset.param, spek: spekEl ? spekEl.textContent.replace(/^Spek:\s*/,"").trim() : "",
+                     hasil: el.value.trim(), nilai: "Report"});
+    });
+    document.querySelectorAll(".extra-card").forEach(card=>{
+      const g = k => card.querySelector(`[data-x="${k}"]`).value.trim();
+      if(g("param") || g("hasil"))
+        detail.push({parameter: g("param"), spek: g("spek"), hasil: g("hasil"), nilai: g("nilai")});
+    });
+    const payload = { row, detail };
     if(coaFile) payload.coa = { name: coaFile.name, mimeType: coaFile.type, base64: await fileToBase64(coaFile) };
-    const resp = await fetch(CONFIG.APPS_SCRIPT_URL, {
+    const resp = await fetch(appsScriptUrl(), {
       method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
       body: JSON.stringify(payload)
     });
     const out = await resp.json();
     if(!out.ok) throw new Error(out.error || "Gagal mengirim");
     const label = (current ? current.code : kode) + " " + nama;
+    const submittedDate = $("tanggal").value;
     resetForm();
+    $("dailyDate").value = submittedDate;
+    showTab("daily");
+    loadReports();
     msg.innerHTML = '<span class="ok">Pengecekan tercatat — ' + esc(label) + "</span>"
       + (out.coaUrl ? "\nCOA: " + esc(out.coaUrl) : "");
   }catch(err){
@@ -567,6 +733,309 @@ $("f").addEventListener("submit", async e=>{
     btn.disabled = false; btn.textContent = "Kirim ke Sheets & Drive";
   }
 });
+
+/* ===== Aplikasi: tab Daily Report / Riwayat / Rekap ===== */
+const LS_URL_KEY = "drbb_apps_script_url";
+function appsScriptUrl(){
+  const saved = (localStorage.getItem(LS_URL_KEY) || "").trim();
+  if(saved) return saved;
+  return CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL") ? "" : CONFIG.APPS_SCRIPT_URL.trim();
+}
+let REPORTS = [], reportsLoaded = false, riwayatFilter = "";
+const COL = {tanggal:0,shift:1,kode:2,nama:3,lot:4,supplier:5,tester:6,paramStart:7,
+  extra:23,quantity:24,status:25,remarks:26,coa:27,coaUrl:28,detail:29};
+const MONTHS_ID = {jan:1,feb:2,mar:3,apr:4,mei:5,jun:6,jul:7,agu:8,ags:8,sep:9,okt:10,nov:11,des:12};
+function normDate(v){
+  if(v===null||v===undefined) return "";
+  const t = String(v).trim();
+  if(!t) return "";
+  let m = t.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if(m) return m[1]+"-"+m[2]+"-"+m[3];
+  m = t.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})/);
+  if(m) return m[3]+"-"+String(m[2]).padStart(2,"0")+"-"+String(m[1]).padStart(2,"0");
+  m = t.match(/^(\d{1,2})\s+([A-Za-z]{3,})\.?\s+(\d{4})/);
+  if(m && MONTHS_ID[m[2].slice(0,3).toLowerCase()])
+    return m[3]+"-"+String(MONTHS_ID[m[2].slice(0,3).toLowerCase()]).padStart(2,"0")+"-"+String(m[1]).padStart(2,"0");
+  const d = new Date(t);
+  if(!isNaN(d)) return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta"}).format(d);
+  return t;
+}
+function fmtDate(iso){
+  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(!m) return iso || "-";
+  const names=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
+  return Number(m[3])+" "+names[Number(m[2])-1]+" "+m[1];
+}
+const cell = (r,i)=> (r[i]===null||r[i]===undefined) ? "" : String(r[i]).trim();
+const isPass = r => cell(r,COL.status).toLowerCase()==="lolos";
+const isFail = r => cell(r,COL.status).toLowerCase().includes("tidak");
+
+function showTab(name){
+  $("formShell").style.display = "none";
+  $("appShell").style.display = "";
+  document.querySelectorAll(".tabbar button").forEach(b=>b.classList.toggle("on", b.dataset.tab===name));
+  ["daily","riwayat","rekap"].forEach(t=>$("view-"+t).classList.toggle("on", t===name));
+  window.scrollTo({top:0});
+}
+document.querySelectorAll(".tabbar button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+$("addBtn").onclick = ()=>{
+  $("appShell").style.display = "none";
+  $("formShell").style.display = "";
+  window.scrollTo({top:0});
+};
+/* Batal / X pada formulir kembali ke Daily Report */
+const _resetForm = resetForm;
+resetForm = function(){ _resetForm(); };
+$("cancelBtn").onclick = ()=>{ _resetForm(); showTab("daily"); };
+$("closeBtn").onclick = ()=>{ _resetForm(); showTab("daily"); };
+
+function renderSetupNotice(){
+  const box = $("setupNotice");
+  if(appsScriptUrl()){
+    const saved = (localStorage.getItem(LS_URL_KEY)||"").trim();
+    box.innerHTML = saved ?
+      `<div class="notice"><h2>Terhubung ke spreadsheet</h2>
+       <p>URL Apps Script tersimpan di perangkat ini. Laporan dibaca dari spreadsheet “Daily Report Bahan Baku”.</p>
+       <div class="row"><button type="button" class="ghost" id="clearUrl">Hapus URL tersimpan</button></div></div>` : "";
+    const c = $("clearUrl");
+    if(c) c.onclick = ()=>{ localStorage.removeItem(LS_URL_KEY); REPORTS=[]; reportsLoaded=false;
+      renderSetupNotice(); renderAll(); };
+    return;
+  }
+  box.innerHTML =
+    `<div class="notice"><h2>Laporan belum terhubung</h2>
+     <p>Tab Daily Report, Riwayat, dan Rekap membaca seluruh laporan dari spreadsheet
+     “Daily Report Bahan Baku” lewat jembatan Apps Script. Setelah Apps Script di-deploy
+     (lihat README), tempel URL Web App yang berakhiran <span class="mono">/exec</span> di sini —
+     tersimpan di perangkat ini, tanpa perlu mengubah kode. Formulir Tambah tetap bisa dibuka.</p>
+     <div class="row">
+       <input id="setupUrl" class="mono" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off">
+       <button type="button" id="saveUrl">Simpan &amp; Muat Laporan</button>
+     </div>
+     <div class="err" id="setupErr"></div></div>`;
+  $("saveUrl").onclick = ()=>{
+    const v = $("setupUrl").value.trim();
+    if(!/^https:\/\/script\.google\.com\//.test(v) || !v.includes("/exec")){
+      $("setupErr").textContent = "URL harus dari script.google.com dan berakhiran /exec.";
+      return;
+    }
+    localStorage.setItem(LS_URL_KEY, v);
+    renderSetupNotice();
+    loadReports();
+  };
+}
+
+
+function normalizeRows(headers, rows){
+  const H = headers.map(h=>String(h||"").trim().toLowerCase());
+  const find = (...names)=>{ for(const n of names){ const i=H.indexOf(n); if(i>=0) return i; } return -1; };
+  const map = [];
+  map[COL.tanggal]=find("tanggal"); map[COL.shift]=find("shift");
+  map[COL.kode]=find("kode","kode bahan"); map[COL.nama]=find("nama","nama bahan");
+  map[COL.lot]=find("lot no.","lot"); map[COL.supplier]=find("supplier");
+  map[COL.tester]=find("tester");
+  PARAMS.forEach(([p],i)=>{ map[COL.paramStart+i]=find(p.toLowerCase()); });
+  map[COL.extra]=find("parameter lain"); map[COL.quantity]=find("quantity");
+  map[COL.status]=find("status"); map[COL.remarks]=find("remarks");
+  map[COL.detail]=find("detail parameter (json)","detail parameter");
+  const coaName=find("coa"), coaDrive=find("coa (google drive)","coa drive");
+  map[COL.coa]=coaName; map[COL.coaUrl]=coaDrive;
+  const hasHeaders = map[COL.tanggal]>=0 && map[COL.kode]>=0;
+  return rows
+    .filter(r=>r.some(v=>String(v??"").trim()!==""))
+    .map(r=>{
+      if(!hasHeaders) return r;
+      const out = new Array(30).fill("");
+      map.forEach((src,dst)=>{ if(src>=0) out[dst]=r[src]??""; });
+      /* Baris dari aplikasi Muse: kolom COA (Google Drive) berisi tautan;
+         bila kolom COA nama kosong tetapi tautan ada, tampilkan sebagai tautan. */
+      if(!String(out[COL.coaUrl]).startsWith("http") && String(out[COL.coa]).startsWith("http")){
+        out[COL.coaUrl]=out[COL.coa]; out[COL.coa]="";
+      }
+      return out;
+    });
+}
+
+function reportCard(r){
+  const status = cell(r,COL.status);
+  const badge = status ? `<span class="statusbadge ${isFail(r)?"fail":"pass"}">${esc(status)}</span>` : "";
+  const meta = [fmtDate(normDate(cell(r,COL.tanggal))), cell(r,COL.shift),
+    cell(r,COL.lot) ? "Lot "+cell(r,COL.lot) : "", cell(r,COL.supplier),
+    cell(r,COL.tester) ? "Tester "+cell(r,COL.tester) : ""].filter(Boolean).join(" · ");
+  const items = [];
+  const base = [["Tanggal",fmtDate(normDate(cell(r,COL.tanggal)))],["Shift",cell(r,COL.shift)],
+    ["Kode",cell(r,COL.kode)],["Nama",cell(r,COL.nama)],["Lot No.",cell(r,COL.lot)],
+    ["Supplier",cell(r,COL.supplier)],["Tester",cell(r,COL.tester)],["Quantity",cell(r,COL.quantity)],
+    ["Status",status]];
+  base.forEach(([k,v])=>{ if(v) items.push([k,v]); });
+  PARAMS.forEach(([p],i)=>{
+    const v = cell(r, COL.paramStart+i);
+    if(v) items.push([p,v]);
+  });
+  let detail = `<div class="detail-grid">` + items.map(([k,v])=>
+    `<div class="detail-item"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("") + `</div>`;
+  let detailRows = [];
+  try{ detailRows = JSON.parse(cell(r,COL.detail) || "[]"); }catch(e){ detailRows = []; }
+  if(Array.isArray(detailRows) && detailRows.length){
+    detail += `<div class="detail-wide"><div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);margin-bottom:6px">Detail Parameter</div>`
+      + `<table class="rekap" style="margin-top:0"><thead><tr><th>Parameter</th><th>Hasil</th><th>Spesifikasi</th><th>Penilaian</th></tr></thead><tbody>`
+      + detailRows.map(d=>`<tr><td>${esc(d.parameter||"")}</td><td>${esc(d.hasil||"")}</td><td>${esc(d.spek||"")}</td><td>${esc(d.nilai||"")}</td></tr>`).join("")
+      + `</tbody></table></div>`;
+  }
+  if(cell(r,COL.extra))
+    detail += `<div class="detail-wide"><div class="k" style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)">Parameter Lain</div><div class="v" style="font-size:14px">${esc(cell(r,COL.extra))}</div></div>`;
+  if(cell(r,COL.remarks))
+    detail += `<div class="detail-wide"><div class="k" style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)">Remarks</div><div class="v" style="font-size:14px">${esc(cell(r,COL.remarks))}</div></div>`;
+  const coaUrl = cell(r,COL.coaUrl);
+  if(/^https?:\/\//.test(coaUrl))
+    detail += `<a class="coalink" href="${esc(coaUrl)}" target="_blank" rel="noopener">Buka COA di Google Drive${cell(r,COL.coa)?" · "+esc(cell(r,COL.coa)):""}</a>`;
+  else if(cell(r,COL.coa))
+    detail += `<div class="detail-wide" style="font-size:14px">COA: ${esc(cell(r,COL.coa))}</div>`;
+  return `<article class="report">
+    <button type="button" class="report-head" aria-expanded="false">
+      <span class="report-main">
+        <span class="report-code">${esc(cell(r,COL.kode))}</span>
+        <span class="report-name">${esc(cell(r,COL.nama))}</span>
+        <span class="report-meta" style="display:block">${esc(meta)}</span>
+      </span>${badge}
+      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div class="report-detail">${detail}</div>
+  </article>`;
+}
+function bindCards(container){
+  container.querySelectorAll(".report-head").forEach(h=>{
+    h.onclick = ()=>{
+      const card = h.closest(".report");
+      card.classList.toggle("open");
+      h.setAttribute("aria-expanded", card.classList.contains("open"));
+    };
+  });
+}
+const notConnectedMsg = `<div class="empty">Laporan akan tampil di sini setelah URL Apps Script dipasang (lihat kotak di atas).</div>`;
+
+function renderDaily(){
+  const date = $("dailyDate").value;
+  const rows = REPORTS.filter(r=>normDate(cell(r,COL.tanggal))===date);
+  $("sumTotal").textContent = reportsLoaded ? rows.length : "–";
+  $("sumPass").textContent = reportsLoaded ? rows.filter(isPass).length : "–";
+  $("sumFail").textContent = reportsLoaded ? rows.filter(isFail).length : "–";
+  const box = $("dailyList");
+  if(!appsScriptUrl()){ box.innerHTML = notConnectedMsg; return; }
+  if(!reportsLoaded){ box.innerHTML = `<div class="empty">Memuat laporan…</div>`; return; }
+  if(!rows.length){ box.innerHTML = `<div class="empty">Belum ada pengecekan pada ${esc(fmtDate(date))}.</div>`; return; }
+  const shifts = ["Pagi","Siang","Non Shift"];
+  let html = "";
+  shifts.concat(["Lainnya"]).forEach(sh=>{
+    const group = rows.filter(r=> sh==="Lainnya" ? !shifts.includes(cell(r,COL.shift)) : cell(r,COL.shift)===sh);
+    if(!group.length) return;
+    html += `<div class="shiftgroup"><h2>${esc(sh)}<span class="cnt">${group.length} pengecekan</span></h2>`
+      + group.map(reportCard).join("") + `</div>`;
+  });
+  box.innerHTML = html;
+  bindCards(box);
+}
+function renderRiwayat(){
+  const box = $("riwayatList");
+  if(!appsScriptUrl()){ box.innerHTML = notConnectedMsg; return; }
+  if(!reportsLoaded){ box.innerHTML = `<div class="empty">Memuat laporan…</div>`; return; }
+  const q = norm($("riwayatSearch").value);
+  const rows = REPORTS.filter(r=>{
+    if(riwayatFilter && cell(r,COL.status)!==riwayatFilter) return false;
+    if(!q) return true;
+    return [COL.kode,COL.nama,COL.lot,COL.supplier,COL.tester]
+      .some(i=>norm(cell(r,i)).includes(q));
+  }).slice().sort((a,b)=>normDate(cell(b,COL.tanggal)).localeCompare(normDate(cell(a,COL.tanggal))));
+  if(!rows.length){ box.innerHTML = `<div class="empty">Tidak ada laporan yang cocok.</div>`; return; }
+  let html = `<p class="hint" style="margin:0 0 10px">${rows.length} laporan — ketuk kartu untuk membuka seluruh isinya.</p>`;
+  let lastDate = null;
+  rows.forEach(r=>{
+    const d = normDate(cell(r,COL.tanggal));
+    if(d!==lastDate){ lastDate=d;
+      html += `<div class="shiftgroup"><h2><button type="button" class="linkbtn" data-open-date="${esc(d)}" style="font-size:15px;font-weight:700;text-decoration:none">${esc(fmtDate(d))}</button></h2></div>`;
+    }
+    html += reportCard(r);
+  });
+  box.innerHTML = html;
+  box.querySelectorAll("[data-open-date]").forEach(b=>b.onclick=()=>{
+    $("dailyDate").value = b.dataset.openDate; renderDaily(); showTab("daily");
+  });
+  bindCards(box);
+}
+function renderRekap(){
+  const month = $("rekapMonth").value;
+  const rows = REPORTS.filter(r=>normDate(cell(r,COL.tanggal)).startsWith(month));
+  $("rekapTotal").textContent = reportsLoaded ? rows.length : "–";
+  $("rekapPass").textContent = reportsLoaded ? rows.filter(isPass).length : "–";
+  $("rekapFail").textContent = reportsLoaded ? rows.filter(isFail).length : "–";
+  const box = $("rekapBody");
+  if(!appsScriptUrl()){ box.innerHTML = notConnectedMsg; return; }
+  if(!reportsLoaded){ box.innerHTML = `<div class="empty">Memuat laporan…</div>`; return; }
+  if(!rows.length){ box.innerHTML = `<div class="empty">Belum ada pengecekan pada bulan ini.</div>`; return; }
+  const agg = keyFn => {
+    const map = new Map();
+    rows.forEach(r=>{
+      const k = keyFn(r);
+      if(!map.has(k)) map.set(k,{total:0,pass:0,fail:0});
+      const a = map.get(k); a.total++;
+      if(isPass(r)) a.pass++; if(isFail(r)) a.fail++;
+    });
+    return [...map.entries()].sort((a,b)=>b[1].total-a[1].total || a[0].localeCompare(b[0]));
+  };
+  const table = (title, entries, label) =>
+    `<div class="shiftgroup"><h2>${esc(title)}</h2><table class="rekap">
+     <thead><tr><th>${esc(label)}</th><th class="n">Total</th><th class="n">Lolos</th><th class="n">Tidak Lolos</th></tr></thead>
+     <tbody>` + entries.map(([k,a])=>
+       `<tr><td>${esc(k)}</td><td class="n">${a.total}</td><td class="n">${a.pass}</td><td class="n">${a.fail}</td></tr>`).join("")
+     + `</tbody></table></div>`;
+  const perMaterial = agg(r=>cell(r,COL.kode)+" — "+cell(r,COL.nama));
+  const perDay = agg(r=>normDate(cell(r,COL.tanggal)))
+    .sort((a,b)=>a[0].localeCompare(b[0]))
+    .map(([k,a])=>[fmtDate(k),a]);
+  const rate = rows.length ? Math.round(rows.filter(isPass).length/rows.length*100) : 0;
+  box.innerHTML = `<p class="hint" style="margin-top:12px">Tingkat lolos bulan ini: <strong>${rate}%</strong> (${rows.filter(isPass).length} dari ${rows.length} pengecekan).</p>`
+                + table("Per Bahan", perMaterial, "Kode — Nama")
+                + table("Per Hari", perDay, "Tanggal");
+}
+function renderAll(){ renderDaily(); renderRiwayat(); renderRekap(); }
+
+async function loadReports(){
+  if(!appsScriptUrl()){ renderAll(); return; }
+  try{
+    const resp = await fetch(appsScriptUrl());
+    const out = await resp.json();
+    if(!out.ok) throw new Error(out.error || "Gagal memuat laporan");
+    REPORTS = normalizeRows(out.headers || [], out.rows || []);
+    reportsLoaded = true;
+  }catch(err){
+    reportsLoaded = false;
+    $("setupNotice").innerHTML =
+      `<div class="notice"><h2>Gagal memuat laporan</h2><p>${esc(err.message)}.
+       Pastikan Apps Script sudah di-deploy sebagai Web App (Execute as Me, akses Anyone)
+       dan URL-nya benar, lalu muat ulang.</p>
+       <div class="row"><button type="button" id="retryLoad">Coba lagi</button>
+       <button type="button" class="ghost" id="resetUrl">Ganti URL</button></div></div>`;
+    $("retryLoad").onclick = ()=>{ renderSetupNotice(); loadReports(); };
+    $("resetUrl").onclick = ()=>{ localStorage.removeItem(LS_URL_KEY); renderSetupNotice(); renderAll(); };
+  }
+  renderAll();
+}
+$("dailyDate").value = todayJakarta();
+$("rekapMonth").value = todayJakarta().slice(0,7);
+$("dailyDate").addEventListener("change", renderDaily);
+$("rekapMonth").addEventListener("change", renderRekap);
+$("riwayatSearch").addEventListener("input", renderRiwayat);
+document.querySelectorAll("#riwayatFilter button").forEach(b=>{
+  b.onclick = ()=>{
+    riwayatFilter = b.dataset.filter;
+    document.querySelectorAll("#riwayatFilter button").forEach(x=>x.classList.toggle("on",x===b));
+    renderRiwayat();
+  };
+});
+$("refreshBtn").onclick = loadReports;
+renderSetupNotice();
+renderAll();
+loadReports();
 </script>
 </body>
 </html>

@@ -1,23 +1,44 @@
-# Input Daily Report Bahan Baku
+# Daily Report Bahan Baku — Aplikasi Tim QC
 
-Halaman input publik untuk tim QC: mencatat hasil pengecekan bahan baku
-harian mengikuti formulir **FORM/QC-BB/01** "Daily Report of Raw Materials
-Testing". Kode bahan dipilih dari dropdown terurut abjad dengan pencarian
-(481 kode / 589 nama dari DATA SPEC BAHAN BAKU 2026 di `materials.json`),
-kode dengan beberapa nama menampilkan opsi nama, dan speknya tampil otomatis
-sebagai acuan "Spek:" di kolom parameter.
+Aplikasi web untuk tim QC mengikuti formulir **FORM/QC-BB/01** "Daily Report
+of Raw Materials Testing", seperti aplikasi Daily Report Bahan Baku:
 
-Saat formulir dikirim, data masuk ke spreadsheet **"Daily Report Bahan
-Baku"** (tab "Daily Report", 29 kolom) dan file COA ter-upload ke folder
-Drive **"COA Bahan Baku"**, lewat jembatan Google Apps Script (`Code.gs`).
+- **Daily Report** — laporan per tanggal (default hari ini), ringkasan
+  Total/Lolos/Tidak Lolos, dikelompokkan per shift Pagi/Siang/Non Shift.
+- **Riwayat** — seluruh laporan, bisa dicari (kode, nama, lot, supplier,
+  tester) dan disaring per status, dikelompokkan per tanggal.
+- **Rekap** — rekap bulanan: total, lolos, tidak lolos, tingkat lolos,
+  per bahan, dan per hari.
+- **Tambah** — formulir input pengecekan: kode bahan dipilih dari dropdown
+  terurut abjad dengan pencarian (daftar spek di `materials.json`), kode
+  dengan beberapa nama menampilkan opsi nama, spek tampil otomatis sebagai
+  acuan "Spek:", parameter FORM/QC-BB/01, status Lolos/Tidak Lolos, dan
+  lampiran COA (PDF/foto, maks 8 MB).
+
+Setiap kartu laporan bisa diketuk untuk **membuka seluruh isinya**: semua
+parameter, detail parameter (hasil, spesifikasi, penilaian), parameter lain,
+quantity, remarks, status, dan tautan COA di Google Drive.
+
+Data dibaca dan ditulis lewat jembatan Google Apps Script (`Code.gs`) ke
+spreadsheet **"Daily Report Bahan Baku"** (tab "Daily Report") dan folder
+Drive **"COA Bahan Baku"**. Kiriman baru juga menyimpan detail parameter
+sebagai JSON di kolom tambahan "Detail Parameter (JSON)" setelah kolom yang
+ada, agar spesifikasi/penilaian tidak hilang saat dibaca kembali; baris lama
+tanpa kolom itu tetap tampil apa adanya.
+
+> **Peringatan privasi:** halaman ini publik (GitHub Pages) dan Apps Script
+> di-deploy dengan akses "Anyone", jadi **siapa pun yang memiliki tautan
+> halaman/URL Web App dapat membaca seluruh laporan QC beserta tautan
+> COA-nya**, bukan hanya menginput. Daftar spek di `materials.json` juga
+> publik. Jangan sebarkan tautannya ke luar tim.
 
 ## Isi repo
 
 | File | Isi |
 |---|---|
-| `index.html` | Halaman input (mobile-friendly, Bahasa Indonesia) |
+| `index.html` | Aplikasi (tab Daily Report/Riwayat/Rekap + formulir Tambah) |
 | `materials.json` | Master kode/nama/spek bahan baku |
-| `Code.gs` | Kode jembatan Google Apps Script |
+| `Code.gs` | Jembatan Google Apps Script (baca `doGet` + tulis `doPost`) |
 
 ## Deploy (sekali saja, oleh pemilik akun Google)
 
@@ -32,9 +53,20 @@ Drive **"COA Bahan Baku"**, lewat jembatan Google Apps Script (`Code.gs`).
 5. Setujui izin akses (Sheets dan Drive) bila diminta.
 6. Salin **Web app URL** yang berakhiran `/exec`.
 
+**Sudah pernah deploy versi lama?** Tempel `Code.gs` terbaru menimpa yang
+lama, lalu **Deploy → Manage deployments → Edit (pensil) → Version: New
+version → Deploy**, agar jalur baca `doGet` dan kolom detail aktif. URL
+`/exec` tetap sama.
+
 ### B. Pasang URL ke halaman
 
-Di `index.html`, ganti placeholder pada baris CONFIG:
+Cara cepat (tanpa mengubah kode): buka halaman aplikasinya, tempel URL
+`/exec` pada kotak "Laporan belum terhubung", lalu **Simpan & Muat Laporan**.
+URL tersimpan di perangkat itu saja (localStorage), jadi tiap perangkat tim
+perlu memasangnya sekali.
+
+Cara permanen untuk semua perangkat: di `index.html`, ganti placeholder pada
+baris CONFIG:
 
 ```js
 const CONFIG = { APPS_SCRIPT_URL: "TEMPEL_URL_WEB_APP_DI_SINI" };
@@ -42,25 +74,30 @@ const CONFIG = { APPS_SCRIPT_URL: "TEMPEL_URL_WEB_APP_DI_SINI" };
 
 menjadi URL `/exec` dari langkah A, lalu commit perubahan itu.
 
-### C. Aktifkan GitHub Pages
+### C. GitHub Pages
 
-1. Di repo ini buka **Settings → Pages**.
-2. **Build and deployment → Source: Deploy from a branch**.
-3. Branch: **main**, folder: **/ (root)**. Klik **Save**.
-4. Tunggu ±1 menit. Halaman bisa dibuka di
-   `https://aktarisman.github.io/daily-report-bahan-baku/`.
+Halaman ini live di
+`https://aktarisman.github.io/daily-report-bahan-baku/`
+(repo `aktarisman.github.io`, folder `daily-report-bahan-baku/`).
 
-### D. Tes kirim
+### D. Tes ujung ke ujung
 
-Buka halaman Pages, isi satu pengecekan contoh (mis. kode `E - 302`),
-lampirkan file COA kecil, lalu **Kirim ke Sheets & Drive**. Pastikan baris
-baru muncul di spreadsheet "Daily Report Bahan Baku" dan file COA ada di
-folder Drive "COA Bahan Baku" dengan tautannya di kolom terakhir.
+1. Buka halaman, pasang URL Apps Script (langkah B) — tab Daily Report,
+   Riwayat, dan Rekap harus menampilkan laporan yang sudah ada di
+   spreadsheet.
+2. Ketuk satu kartu laporan: seluruh parameter, remarks, dan tautan COA
+   harus tampil dan bisa dibuka.
+3. Lewat **Tambah**, isi satu pengecekan contoh (mis. kode `E - 302`),
+   lampirkan file COA kecil, lalu **Kirim ke Sheets & Drive**. Pastikan
+   baris baru muncul di spreadsheet, file COA ada di folder Drive
+   "COA Bahan Baku", dan pengecekan itu tampil di tab Daily Report.
 
 ## Catatan
 
 - Repo ini publik (syarat GitHub Pages di akun gratis), jadi daftar spek di
   `materials.json` bisa dilihat siapa saja yang membuka repo.
 - COA yang di-upload dibagikan sebagai "siapa saja yang punya tautan bisa
-  melihat" agar tautannya bisa dibuka dari spreadsheet.
+  melihat" agar tautannya bisa dibuka dari spreadsheet dan aplikasi.
 - Batas ukuran file COA di halaman: 8 MB.
+- Sebelum URL Apps Script dipasang, tab laporan menampilkan pemberitahuan
+  bahwa laporan akan tampil setelah URL dipasang — tidak ada data contoh.
