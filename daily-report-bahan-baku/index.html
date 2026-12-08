@@ -408,9 +408,9 @@ table.spec tr:last-child td{border-bottom:0}
         <div class="field">
           <label>Shift</label>
           <div class="seg" id="shiftSeg" role="group" aria-label="Shift">
-            <button type="button" data-shift="Pagi" class="on">Pagi</button>
+            <button type="button" data-shift="Pagi">Pagi</button>
             <button type="button" data-shift="Siang">Siang</button>
-            <button type="button" data-shift="Non Shift">Non Shift</button>
+            <button type="button" data-shift="Non Shift" class="on">Non Shift</button>
           </div>
         </div>
         <div class="field span2">
@@ -525,7 +525,7 @@ const SPEC_MAP = [
   [/solid|nv/i,"NV/VC"],[/visc/i,"Vis"],[/purity/i,"Purity"],[/^ao$/i,"AO"]
 ];
 const TESTERS = ["Angga","Muflihun","Eko","Risman","Afif","Yusuf","Mulyadi"];
-let MATERIALS = [], CODES = [], current = null, shift = "Pagi", status = "Lolos";
+let MATERIALS = [], CODES = [], current = null, shift = "Non Shift", status = "Lolos";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s).replace(/\s+/g,"").toLowerCase();
@@ -837,10 +837,10 @@ function fileToBase64(file){
 function resetForm(){
   $("f").reset();
   $("tanggal").value = todayJakarta();
-  shift="Pagi"; status="Lolos"; current=null;
+  shift="Non Shift"; status="Lolos"; current=null;
   editingRef = null; editingCoa = null; coaRemoved = false;
   $("formTitle").textContent = "Tambah Pengecekan";
-  document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x.dataset.shift==="Pagi"));
+  document.querySelectorAll("#shiftSeg button").forEach(x=>x.classList.toggle("on",x.dataset.shift==="Non Shift"));
   document.querySelectorAll("#statusRow button").forEach(x=>{
     x.className = x.dataset.status==="Lolos" ? "on-pass" : "";
   });
