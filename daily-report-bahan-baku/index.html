@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Daily Report Bahan Baku — QC</title>
+<style>
+:root{--green:#0b6e4f;--bg:#f4f7f5;--card:#fff;--line:#d8e2dc;--text:#17251f;--muted:#5b6f66}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{background:var(--green);color:#fff;padding:16px}header h1{font-size:19px;margin:0}header p{margin:4px 0 0;font-size:13px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.spek{font-size:12px;color:var(--green);margin-top:3px;min-height:14px}
+button{width:100%;padding:14px;border:0;border-radius:12px;background:var(--green);color:#fff;font-size:16px;font-weight:700;margin-top:16px}
+button:disabled{opacity:.55}
+.note{font-size:13px;color:var(--muted)}
+#msg{white-space:pre-wrap;font-size:14px;margin-top:12px}
+.ok{color:var(--green);font-weight:600}.err{color:#b3261e;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:#fff;font-size:14px;cursor:pointer}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+</style>
+</head>
+<body>
+<header><h1>Input Daily Report Bahan Baku</h1><p>Quality Control — Daily Report of Raw Materials Testing (FORM/QC-BB/01)</p></header>
+<main>
+<form id="f" class="card">
+  <div class="grid">
+    <div><label>Tanggal</label><input type="date" id="tanggal" required></div>
+    <div><label>Shift</label><select id="shift"><option>Pagi</option><option>Siang</option><option>Non Shift</option></select></div>
+  </div>
+  <label>Kode Bahan Baku</label>
+  <input id="kodeSearch" list="kodeList" placeholder="Ketik untuk mencari kode, mis. E - 302" autocomplete="off" required>
+  <datalist id="kodeList"></datalist>
+  <label>Nama Bahan</label>
+  <select id="nama"></select>
+  <div class="grid">
+    <div><label>Lot No.</label><input id="lot"></div>
+    <div><label>Supplier</label><input id="supplier"></div>
+  </div>
+  <label>Tester</label>
+  <div class="chips" id="testerChips"></div>
+  <input id="tester" placeholder="Nama tester" style="margin-top:8px">
+  <div id="params"></div>
+  <div id="extra"></div>
+  <div class="grid">
+    <div><label>Quantity</label><input id="quantity"></div>
+    <div><label>Status</label><select id="status"><option>Lolos</option><option>Tidak Lolos</option></select></div>
+  </div>
+  <label>Remarks</label><textarea id="remarks" rows="2"></textarea>
+  <label>Dokumen COA (PDF/foto, maks 8 MB)</label>
+  <input type="file" id="coa" accept=".pdf,image/*">
+  <button id="submit" type="submit">Kirim ke Sheets &amp; Drive</button>
+  <div id="msg"></div>
+  <p class="note">Data terkirim ke spreadsheet Daily Report Bahan Baku dan file COA tersimpan di folder Drive "COA Bahan Baku".</p>
+</form>
+</main>
+<script>
+const CONFIG = { APPS_SCRIPT_URL: "TEMPEL_URL_WEB_APP_DI_SINI" };
+const PARAMS = ["App.","AV","IV","SpGr","R.I.","Color","MP/AP","IC/CP","OH Ct.","pH","NV/VC","Vis","Hydr","Purity","AO","Others"];
+const SPEC_MAP = [
+  [/appearance/i,"App."],[/acid/i,"AV"],[/^(sg|sp\.? ?gr)/i,"SpGr"],[/^ri$/i,"R.I."],
+  [/color/i,"Color"],[/^mp/i,"MP/AP"],[/^ic/i,"IC/CP"],[/oh/i,"OH Ct."],[/ph/i,"pH"],
+  [/solid|nv/i,"NV/VC"],[/visc/i,"Vis"],[/purity/i,"Purity"],[/^ao$/i,"AO"]
+];
+let MATERIALS = [], current = null;
+const $ = id => document.getElementById(id);
+$("tanggal").value = new Date().toISOString().slice(0,10);
+["Angga","Muflihun","Eko","Risman","Afif","Yusuf","Mulyadi"].forEach(n=>{
+  const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=n;
+  b.onclick=()=>{$("tester").value=n;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));};
+  $("testerChips").appendChild(b);
+});
+$("params").innerHTML = '<div class="grid">' + PARAMS.map(p =>
+  `<div><label>${p}</label><input data-param="${p}"><div class="spek" data-spek="${p}"></div></div>`).join("") + "</div>";
+
+fetch("materials.json").then(r=>r.json()).then(data=>{
+  MATERIALS = data;
+  const codes = [...new Set(data.map(m=>m.code))].sort((a,b)=>a.localeCompare(b,"id",{numeric:true}));
+  $("kodeList").innerHTML = codes.map(c=>{
+    const names = data.filter(m=>m.code===c);
+    return `<option value="${c}" label="${names.length>1?names.length+" nama":names[0].name}">`;
+  }).join("");
+}).catch(()=>{ $("msg").innerHTML = '<span class="err">materials.json tidak termuat.</span>'; });
+
+function norm(s){return s.replace(/\s+/g,"").toLowerCase();}
+$("kodeSearch").addEventListener("change", ()=>{
+  const code = $("kodeSearch").value.trim();
+  const matches = MATERIALS.filter(m=>norm(m.code)===norm(code));
+  $("nama").innerHTML = matches.map((m,i)=>`<option value="${i}">${m.name}</option>`).join("");
+  if(matches.length) selectMaterial(matches[0]);
+});
+$("nama").addEventListener("change", ()=>{
+  const code = $("kodeSearch").value.trim();
+  const matches = MATERIALS.filter(m=>norm(m.code)===norm(code));
+  selectMaterial(matches[Number($("nama").value)] || matches[0]);
+});
+function selectMaterial(m){
+  current = m;
+  document.querySelectorAll("[data-spek]").forEach(el=>el.textContent="");
+  const extra = [];
+  Object.entries(m.specs||{}).forEach(([k,v])=>{
+    const hit = SPEC_MAP.find(([re])=>re.test(k.trim()));
+    if(hit){
+      const el = document.querySelector(`[data-spek="${hit[1]}"]`);
+      el.textContent = (el.textContent ? el.textContent+" · " : "Spek: ") + k+": "+v;
+    } else extra.push(k+": "+v);
+  });
+  $("extra").innerHTML = extra.length
+    ? '<label>Parameter tambahan (spek)</label><div class="note">'+extra.map(e=>"• "+e).join("<br>")+'</div>'
+      + '<label>Parameter Lain (hasil)</label><input id="paramLain" placeholder="Tulis hasil parameter tambahan">'
+    : '<input type="hidden" id="paramLain">';
+}
+function fileToBase64(file){
+  return new Promise((res,rej)=>{
+    const r=new FileReader();
+    r.onload=()=>res(String(r.result).split(",")[1]);
+    r.onerror=rej; r.readAsDataURL(file);
+  });
+}
+$("f").addEventListener("submit", async e=>{
+  e.preventDefault();
+  const msg=$("msg"), btn=$("submit");
+  if(!current){ msg.innerHTML='<span class="err">Pilih kode bahan dulu.</span>'; return; }
+  if(CONFIG.APPS_SCRIPT_URL.includes("TEMPEL_URL")){
+    msg.innerHTML='<span class="err">URL Apps Script belum dipasang di CONFIG index.html (lihat README).</span>'; return;
+  }
+  const coaFile = $("coa").files[0];
+  if(coaFile && coaFile.size > 8*1024*1024){ msg.innerHTML='<span class="err">File COA lebih dari 8 MB.</span>'; return; }
+  const p = {};
+  document.querySelectorAll("[data-param]").forEach(el=>p[el.dataset.param]=el.value.trim());
+  const row = [
+    $("tanggal").value, $("shift").value, current.code, current.name,
+    $("lot").value.trim(), $("supplier").value.trim(), $("tester").value.trim(),
+    p["App."],p["AV"],p["IV"],p["SpGr"],p["R.I."],p["Color"],p["MP/AP"],p["IC/CP"],
+    p["OH Ct."],p["pH"],p["NV/VC"],p["Vis"],p["Hydr"],p["Purity"],p["AO"],p["Others"],
+    ($("paramLain")?$("paramLain").value.trim():""),
+    $("quantity").value.trim(), $("status").value, $("remarks").value.trim(),
+    coaFile?coaFile.name:"", ""
+  ];
+  btn.disabled=true; msg.textContent="Mengirim…";
+  try{
+    const payload = { row };
+    if(coaFile) payload.coa = { name: coaFile.name, mimeType: coaFile.type, base64: await fileToBase64(coaFile) };
+    const resp = await fetch(CONFIG.APPS_SCRIPT_URL, {
+      method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body: JSON.stringify(payload)
+    });
+    const out = await resp.json();
+    if(!out.ok) throw new Error(out.error||"Gagal mengirim");
+    msg.innerHTML = '<span class="ok">Pengecekan tercatat — '+current.code+" "+current.name+"</span>"
+      + (out.coaUrl ? '\nCOA: '+out.coaUrl : "");
+    e.target.reset(); $("tanggal").value=new Date().toISOString().slice(0,10);
+    document.querySelectorAll("[data-spek]").forEach(el=>el.textContent="");
+    $("extra").innerHTML=""; current=null;
+  }catch(err){
+    msg.innerHTML = '<span class="err">Gagal: '+err.message+"</span>";
+  }finally{ btn.disabled=false; }
+});
+</script>
+</body>
+</html>

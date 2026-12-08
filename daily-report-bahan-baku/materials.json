@@ -1,0 +1,5807 @@
+[
+ {
+  "code": "A - 101",
+  "name": "Magnesium Oxide",
+  "specs": {
+   "Appearance": "White Crystal",
+   "SG": "Purity = 94"
+  }
+ },
+ {
+  "code": "A - 102",
+  "name": "Zinc Oxide",
+  "specs": {
+   "Appearance": "White powder",
+   "SG": "Purity = 93"
+  }
+ },
+ {
+  "code": "A - 102",
+  "name": "Zinc Oxide \"Silox Active Grade\"",
+  "specs": {
+   "Appearance": "Yellowish powder",
+   "SG": "Purity = 93"
+  }
+ },
+ {
+  "code": "A - 105",
+  "name": "CaOH",
+  "specs": {
+   "Appearance": "White powder",
+   "pH": "11 - 13"
+  }
+ },
+ {
+  "code": "A - 108",
+  "name": "AGAPE Anti Static",
+  "specs": {
+   "Appearance": "Clear & clean liquid",
+   "Solid / NV": "150 °C, 15 min : 6 ± 1",
+   "Visc": "LVT 4, 60 rpm, 30°C (cPs) : 1000 - 1500",
+   "pH": "7 - 8"
+  }
+ },
+ {
+  "code": "A - 109",
+  "name": "Noilan 06",
+  "specs": {
+   "Appearance": "Yellowish Oily Liquid",
+   "Solid / NV": "150 °C, 15 min (wt %) : 21 - 23",
+   "Visc": "LVT 2, 60 rpm, 30°C (cPs) : 400 - 500",
+   "pH": "6.5 - 7.5"
+  }
+ },
+ {
+  "code": "A - 110",
+  "name": "Thretex ERN",
+  "specs": {
+   "Appearance": "Yellow solution",
+   "Solid / NV": "150 °C, 15 min (wt %) : 13 - 17",
+   "Visc": "LVT 1, 60 rpm, 30°C (cPs) : Max 30",
+   "pH": "5- 6"
+  }
+ },
+ {
+  "code": "A - 111",
+  "name": "Acetren AC",
+  "specs": {
+   "Appearance": "Liquid Clear Orange",
+   "SG": "Purity = 6 - 8"
+  }
+ },
+ {
+  "code": "A - 121",
+  "name": "Desmodur W",
+  "specs": {
+   "Appearance": "Slight Yellowish Sol",
+   "Solid / NV": "150 °C, 15 min (wt %) : Min 99.5",
+   "Visc": "Content NCO (wt %) : 31.8",
+   "Color": "Max 20",
+   "RI": "Content Acidity (wt mg/kg) = Max 10"
+  }
+ },
+ {
+  "code": "A - 122",
+  "name": "Duranate 22A-75 PX",
+  "specs": {
+   "Appearance": "Liquid - C/C",
+   "Solid / NV": "150 °C, 15 min : 74 - 76",
+   "Visc": "25°C : 150 - 310",
+   "Color": "< 1"
+  }
+ },
+ {
+  "code": "A - 123",
+  "name": "Lupranate M20S",
+  "specs": {
+   "Appearance": "Brown Liquid - Dark Brown Liquid",
+   "Visc": "LVT 2, 60 rpm, 25°C (cPs) : 170 - 250",
+   "Acid Vaule": "Max 0.1",
+   "SG": "(25 °C) 1,220 - 1,240"
+  }
+ },
+ {
+  "code": "A - 125",
+  "name": "Threetex SFN3000A",
+  "specs": {
+   "Appearance": "Gray Liquid",
+   "Visc": "LVT 1, 60 rpm, 30°C (cPs) : Max 100",
+   "pH": "7 - 8",
+   "SG": "1.100 - 1.200"
+  }
+ },
+ {
+  "code": "A - 126",
+  "name": "Tacolyn 3179 H",
+  "specs": {
+   "Appearance": "Milky white",
+   "Solid / NV": "150 °C, 15 min (wt %) : 49 - 51",
+   "Visc": "LVT 4, 30 rpm, 25°C (cPs) : 500 - 1000",
+   "pH": "6 - 8"
+  }
+ },
+ {
+  "code": "A - 127",
+  "name": "Lupasol P",
+  "specs": {
+   "Appearance": "Colorless",
+   "Solid / NV": "(150 °C, 15 min) , % : 48 - 52",
+   "Visc": "( 20 °C ; RVT # 6/20 ) , % : 18000 - 40000",
+   "pH": "10 - 12"
+  }
+ },
+ {
+  "code": "A - 130",
+  "name": "Bayhydur 304",
+  "specs": {
+   "Appearance": "Slight Yellowish Sol",
+   "Visc": "LVT 4, 60 rpm, 25°C (cPs) : 2500 - 5500",
+   "Acid Vaule": "Content NCO (wt%) Min 18",
+   "Color": "Max 60",
+   "SG": "(23 °C) 1.160 - 1.180"
+  }
+ },
+ {
+  "code": "A - 133",
+  "name": "Disodium Ethylene Diamine",
+  "specs": {
+   "Appearance": "White Crystal Powder",
+   "Visc": "Chloride % = max 0.01",
+   "pH": "50g/L 25°C",
+   "Color": "4 - 5",
+   "SG": "Purity Min 99"
+  }
+ },
+ {
+  "code": "A - 134",
+  "name": "Dsodium Hexamethaphosphat",
+  "specs": {
+   "Appearance": "White powder",
+   "pH": "pH 1% Water 5.8 - 7.3",
+   "SG": "Purity Min 68"
+  }
+ },
+ {
+  "code": "A - 135",
+  "name": "Sodium Methalllyl Sulfonat",
+  "specs": {
+   "Appearance": "white scally powder",
+   "pH": "Col 10% in water Max 15",
+   "RI": "Purity Min 99.3",
+   "SG": "MP = 26 - 28"
+  }
+ },
+ {
+  "code": "A - 304",
+  "name": "Catinal CB50",
+  "specs": {
+   "Appearance": "Clear-Yellowish Liquid",
+   "pH": "4 - 6",
+   "Color": "Max 300",
+   "SG": "Content Moisture Min 0.5"
+  }
+ },
+ {
+  "code": "A - 305",
+  "name": "HI - Aron ( Methyl Ethyl Ketoxime )",
+  "specs": {
+   "Appearance": "Clear & Colorless liquid",
+   "Acid Vaule": "Purity Min 99",
+   "Color": "Max 30",
+   "RI": "1.440 - 1443",
+   "SG": "(25 °C) 0.920 - 0.925"
+  }
+ },
+ {
+  "code": "A - 306",
+  "name": "Paraffin Wax 110 - 115 °C",
+  "specs": {
+   "Appearance": "White Waxy Solid",
+   "SG": "MP = 43 - 49"
+  }
+ },
+ {
+  "code": "A - 307",
+  "name": "Paraffin Wax 125 - 130 °C",
+  "specs": {
+   "Appearance": "White Waxy Solid",
+   "SG": "MP = 50 - 56"
+  }
+ },
+ {
+  "code": "A - 310",
+  "name": "Paraffin Wax 135 -140 °F",
+  "specs": {
+   "Appearance": "White Waxy Solid",
+   "RI": "Oil content Max 0,3",
+   "SG": "MP = 55 - 61"
+  }
+ },
+ {
+  "code": "A - 310 B",
+  "name": "Parrafin wax 58 - 60 °C",
+  "specs": {
+   "Appearance": "White Waxy Solid",
+   "SG": "MP = 55 - 61"
+  }
+ },
+ {
+  "code": "A - 310 C",
+  "name": "Paraffin Wax 135 - 140 °F",
+  "specs": {
+   "Appearance": "White Waxy Solid",
+   "SG": "MP = 55 - 61"
+  }
+ },
+ {
+  "code": "A - 311",
+  "name": "Perenol EI",
+  "specs": {
+   "Appearance": "C/C - Yellowish liquid",
+   "Solid / NV": "150 °C, 15 min (wt %) : 24 - 28",
+   "Visc": "LVT 2, 60 rpm, 25°C (cPs) : 60 - 150",
+   "SG": "(20 °C ) 0.815 - 0.835"
+  }
+ },
+ {
+  "code": "A - 313",
+  "name": "PEG 400",
+  "specs": {
+   "Appearance": "Clear Colorless Liq",
+   "Visc": "LVT 1, 60 rpm, 30°C (cPs) : <100",
+   "pH": "4 - 7.5",
+   "Color": "Max 20"
+  }
+ },
+ {
+  "code": "A - 314",
+  "name": "P E G 4000",
+  "specs": {
+   "Appearance": "White waxy flakes",
+   "Visc": "LVT 2, 60 rpm, 60°C (cPs) : 400 - 800",
+   "pH": "(10% sol ) 4-7,5",
+   "Color": "(25% sol ) Max 20"
+  }
+ },
+ {
+  "code": "A - 315",
+  "name": "PS - N",
+  "specs": {
+   "Appearance": "Broken white to brownish powder",
+   "SG": "MP = (°C) 218 - 219"
+  }
+ },
+ {
+  "code": "A - 315",
+  "name": "TBO",
+  "specs": {
+   "Appearance": "Yellow powder",
+   "SG": "MP = (°C) 197 - 202"
+  }
+ },
+ {
+  "code": "A - 315",
+  "name": "Uvitex OB / Optical Brightener OB",
+  "specs": {
+   "Appearance": "Yellow powder",
+   "SG": "MP = (°C) 196 - 203"
+  }
+ },
+ {
+  "code": "A - 316",
+  "name": "BYK 965",
+  "specs": {
+   "Appearance": "Clear Brown liq",
+   "Solid / NV": "(150 °C, 10 min) , % : 50 - 54",
+   "Acid Vaule": "27 - 33",
+   "RI": "1.462 - 1.472",
+   "SG": "(20 °C ) 0.880 - 0.920"
+  }
+ },
+ {
+  "code": "A - 316",
+  "name": "BYK 966",
+  "specs": {
+   "Appearance": "Clear Brown liq",
+   "Solid / NV": "(150 °C, 10 min) , % : 50 - 55",
+   "Acid Vaule": "22 - 28",
+   "RI": "1.447 - 1.458",
+   "SG": "(20 °C ) 0.850 - 0.890"
+  }
+ },
+ {
+  "code": "A - 317",
+  "name": "Anti Terra U",
+  "specs": {
+   "Appearance": "Brown liquid - C/C",
+   "Solid / NV": "(150 °C, 10 min) , % : 50 ± 2",
+   "Visc": "Acid value 20 - 30",
+   "Acid Vaule": "Amine value 197 - 202",
+   "RI": "1.490 - 1.494",
+   "SG": "(20 °C ) 0.940 - 0.950"
+  }
+ },
+ {
+  "code": "A - 318",
+  "name": "Texaphor 3250 / EFKA PA4450",
+  "specs": {
+   "Appearance": "Dark yellow - Brown liquid",
+   "Solid / NV": "(150 °C, 2 hours) : 48 - 52",
+   "Color": "Max 8",
+   "SG": "(20 °C ) 1,015 - 1,030"
+  }
+ },
+ {
+  "code": "A - 319",
+  "name": "Eversorb 74 / UV Absorber",
+  "specs": {
+   "Appearance": "Light yellow powder",
+   "SG": "MP = 80 - 88"
+  }
+ },
+ {
+  "code": "A - 319",
+  "name": "Rianlon 328",
+  "specs": {
+   "Appearance": "Light yellow powder",
+   "SG": "MP = 80 - 88"
+  }
+ },
+ {
+  "code": "A - 319",
+  "name": "Tinuvin 328",
+  "specs": {
+   "Appearance": "Light yellow powder",
+   "SG": "MP = 153 - 159"
+  }
+ },
+ {
+  "code": "A - 323",
+  "name": "BYK A 500",
+  "specs": {
+   "Appearance": "Clear & Colorless solution",
+   "Solid / NV": "(150 °C, 10 min) , % : 6 - 9",
+   "Color": "Max 200",
+   "RI": "1,49 - 1,50",
+   "SG": "(20 °C ) 0,86 - 0,90"
+  }
+ },
+ {
+  "code": "A - 324",
+  "name": "ISCRA AOA-2",
+  "specs": {
+   "Appearance": "Clear & Colorless liquid",
+   "Color": "Max 100",
+   "SG": "(20 °C ) 1,15 - 1,28"
+  }
+ },
+ {
+  "code": "A - 324",
+  "name": "K - 80",
+  "specs": {
+   "Appearance": "Clear & Colorless liquid",
+   "Color": "Max 10",
+   "SG": "(20 °C ) 1,210 - 1,265"
+  }
+ },
+ {
+  "code": "A - 326",
+  "name": "BYK R - 605",
+  "specs": {
+   "Appearance": "Brown liq",
+   "Solid / NV": "(150 °C, 10 min) , % : 50 - 55",
+   "Acid Vaule": "Acid value = Max 5",
+   "Color": "Max 10",
+   "RI": "1,489 - 1,499",
+   "SG": "(20 °C ) 0,915 - 0,925"
+  }
+ },
+ {
+  "code": "A - 327",
+  "name": "BYK W -980",
+  "specs": {
+   "Appearance": "Brown liquid - C/C",
+   "Solid / NV": "(150 °C, 10 min) , % : 78 - 82",
+   "Visc": "Acid Vaule = 32 - 48",
+   "Color": "4 - 15",
+   "RI": "1,473 - 1,483",
+   "SG": "(20 °C ) 0,970 - 1,010"
+  }
+ },
+ {
+  "code": "A - 328",
+  "name": "Silicon KF 69",
+  "specs": {
+   "Appearance": "Tranparent & Colorless Liquid",
+   "Solid / NV": "(150 °C, 24 hours) , % : Max 30",
+   "Visc": "LVT 1, 60 rpm, 25°C (cPs) : 15 - 25",
+   "RI": "1.398 - 1.443",
+   "SG": "(25 °C )0,94 - 0,96"
+  }
+ },
+ {
+  "code": "A - 329",
+  "name": "BYK W 310",
+  "specs": {
+   "Appearance": "Light yellowish liquid",
+   "Solid / NV": "(150 °C, 15 min) , % : 24,5 - 25,5",
+   "SG": "(20 °C ) 0,89 - 0,93"
+  }
+ },
+ {
+  "code": "A - 330",
+  "name": "Silquest A 174 NT",
+  "specs": {
+   "Appearance": "yellowish liq",
+   "Color": "< 70",
+   "RI": "1,428 - 1,430",
+   "SG": "(25 °C )1,043 - 1,044"
+  }
+ },
+ {
+  "code": "A - 332",
+  "name": "BYK 333",
+  "specs": {
+   "Appearance": "Clear & light yellowish liquid",
+   "Solid / NV": "(150 °C, 15 min) , % : Max 97",
+   "SG": "(20 °C ) 1,020 - 1,060"
+  }
+ },
+ {
+  "code": "A - 333",
+  "name": "ISCRA AOA-2",
+  "specs": {
+   "Appearance": "clear colorless",
+   "Color": "Max 100",
+   "SG": "1.150 - 1.280"
+  }
+ },
+ {
+  "code": "A - 334",
+  "name": "Dow Corning 401LS",
+  "specs": {
+   "Appearance": "Clear - Hazy Liquid",
+   "Visc": "LVT 2, 60 rpm, 25°C (cPs) : 100 - 250"
+  }
+ },
+ {
+  "code": "A - 334",
+  "name": "SOLUSIL 730",
+  "specs": {
+   "Appearance": "C/C Lquid",
+   "Solid / NV": "(150 °C, 15 min) , % : > 96",
+   "Visc": "LVT 2, 12 rpm, 25°C (cPs) : 1500 - 2000",
+   "Color": "Max 2",
+   "SG": "(25 °C ) 1,02 - 1,04"
+  }
+ },
+ {
+  "code": "A - 336",
+  "name": "Dyes blue",
+  "specs": {
+   "Appearance": "Powder",
+   "Color": "Dark blue"
+  }
+ },
+ {
+  "code": "A - 338",
+  "name": "Eversorb 91 LD",
+  "specs": {
+   "Appearance": "Fine Powder",
+   "Color": "Slightly Yellow"
+  }
+ },
+ {
+  "code": "B - 101",
+  "name": "Kaolin",
+  "specs": {
+   "Appearance": "white powder",
+   "Solid / NV": "content moisture (150 °C, 3 hours) : max 3",
+   "Visc": "LVT 3/60rpm30°C : Max 1000",
+   "pH": "20% sol. In aquadest : 4 - 7"
+  }
+ },
+ {
+  "code": "B - 301",
+  "name": "Celite 560, Celite 545 R VS",
+  "specs": {
+   "Appearance": "gray powder"
+  }
+ },
+ {
+  "code": "C - 101",
+  "name": "Foamaster A12",
+  "specs": {
+   "Appearance": "Cloudy Amber Liquid",
+   "Solid / NV": "Water Content, % Max 0.2",
+   "SG": "( 25 °C) 0.860 - 0.910"
+  }
+ },
+ {
+  "code": "C - 101",
+  "name": "Foamaster NDW",
+  "specs": {
+   "Appearance": "Cloudy Amber Liquid",
+   "Solid / NV": "Water Content, % Max 0.2",
+   "SG": "( 25 °C) 0.860 - 0.910"
+  }
+ },
+ {
+  "code": "C - 101",
+  "name": "Nopco NDW",
+  "specs": {
+   "Appearance": "Cloudy Amber Liquid",
+   "Solid / NV": "Water Content, % Max 0.2",
+   "SG": "( 25 °C) 0.860 - 0.910"
+  }
+ },
+ {
+  "code": "C - 102",
+  "name": "BYK 037",
+  "specs": {
+   "Appearance": "Milky White Emulsion",
+   "Solid / NV": "(150 °C, 20 minutes, 0.5 g), % : 60 ± 2",
+   "pH": "5.0 - 8.5"
+  }
+ },
+ {
+  "code": "C - 102",
+  "name": "Defoamer S 5001",
+  "specs": {
+   "Appearance": "Milky White Emulsion",
+   "Solid / NV": "(105 °C, 2 hours) , % : 9 - 10",
+   "pH": "20% sol. In aquadest : 6 - 8"
+  }
+ },
+ {
+  "code": "C - 102",
+  "name": "Sicolapse 5000",
+  "specs": {
+   "Appearance": "Milky White Creamy Emulsion",
+   "Solid / NV": "(150 °C, 20 minutes, 0.5 g), % : 41.5 - 46.5",
+   "Visc": "(RVT No 1 20 rpm 25°C), cPs : 30 - 125",
+   "pH": "5.0 - 8.5"
+  }
+ },
+ {
+  "code": "C - 103",
+  "name": "Drewplus L - 108",
+  "specs": {
+   "Appearance": "Clear to yellowish solidifield liquid",
+   "Solid / NV": "( 25°C, LVT 2, 30 rpm), cps",
+   "Visc": "400 - 500",
+   "SG": "( 25 °C) 0.915 - 0.925"
+  }
+ },
+ {
+  "code": "C - 104",
+  "name": "Antifoam HHR",
+  "specs": {
+   "Appearance": "Cloudy Amber Liquid",
+   "Solid / NV": "(LVT 2, 60 rpm, 25°C), cps",
+   "Visc": "200 - 800",
+   "pH": "7 - 8"
+  }
+ },
+ {
+  "code": "C - 104 B",
+  "name": "Rhodoline DF-5642",
+  "specs": {
+   "Appearance": "Oppaque Off - White Viscous Liquid",
+   "Solid / NV": "( 25°C, LVT 2, 30 rpm), cps",
+   "Visc": "500 - 2000"
+  }
+ },
+ {
+  "code": "C - 106",
+  "name": "S A G 622",
+  "specs": {
+   "Appearance": "MW",
+   "Solid / NV": "19 - 21",
+   "Visc": "(LVT 3, 30 rpm, 25°C) : 500 - 1500",
+   "pH": "6,5 - 8,5"
+  }
+ },
+ {
+  "code": "C - 106",
+  "name": "S A G 672",
+  "specs": {
+   "Appearance": "MW",
+   "Solid / NV": "20 - 22",
+   "Visc": "(LVT 3, 30 rpm, 25°C) : 500 - 1500",
+   "pH": "7 - 9"
+  }
+ },
+ {
+  "code": "C - 107",
+  "name": "Antifoam SAG-4701",
+  "specs": {
+   "Appearance": "Milky White Emulsion",
+   "Solid / NV": "(150 °C, 15 min) , % : 14 ± 1",
+   "Visc": "(LVT 3, 30 rpm, 25°C) : 1000 - 2500",
+   "pH": "6.5 - 8.5"
+  }
+ },
+ {
+  "code": "C - 108",
+  "name": "Foamaster WBA",
+  "specs": {
+   "Appearance": "Opaque Off White Liquid",
+   "Solid / NV": "(150 °C, 15 min) , % : Max 11",
+   "SG": "( 20 °C) 0,90 - 0,93"
+  }
+ },
+ {
+  "code": "C - 110",
+  "name": "Foamaster S125",
+  "specs": {
+   "Appearance": "opaque off white",
+   "SG": "( 20°C) 0,839 - 0,887"
+  }
+ },
+ {
+  "code": "C - 110",
+  "name": "Solufoam 530",
+  "specs": {
+   "Appearance": "white or yellowish liq",
+   "Solid / NV": "28 - 30",
+   "Visc": "200 - 500"
+  }
+ },
+ {
+  "code": "C - 111",
+  "name": "PADD SF 420",
+  "specs": {
+   "Appearance": "Clear to Yellowish Liquid",
+   "Visc": "( 20°C, LVT 2, 60 rpm), cps : Max 300",
+   "pH": "1 % in Demin : 6 - 8",
+   "Color": "Max 5",
+   "SG": "( 20 °C) 0.940 - 0.945"
+  }
+ },
+ {
+  "code": "C - 111",
+  "name": "Surfadol 420",
+  "specs": {
+   "Appearance": "Clear to Yellowish Liquid",
+   "Visc": "( 20°C, LVT 2, 60 rpm), cps : Max 300",
+   "pH": "1 % in Demin : 6 - 8",
+   "Color": "Max 3",
+   "SG": "( 20 °C) 0.940 - 0.945"
+  }
+ },
+ {
+  "code": "C - 111",
+  "name": "Surfinol 420",
+  "specs": {
+   "Appearance": "Clear to yellowish Liquid",
+   "Visc": "( 20°C, LVT 2, 60 rpm), cps : MAX 250",
+   "pH": "1 % in Demin : 6 - 8",
+   "Color": "Max 3",
+   "SG": "( 25 °C) 0.941 - 0.945"
+  }
+ },
+ {
+  "code": "C - 111 B",
+  "name": "Solwet 420 N",
+  "specs": {
+   "Appearance": "Clear to Yellowish Liquid",
+   "Visc": "( 20°C, LVT 2, 60 rpm), cps : Max 400",
+   "pH": "1 % in Demin : 6 - 8",
+   "Color": "Max 5",
+   "SG": "( 20 °C) 0.900 - 1000"
+  }
+ },
+ {
+  "code": "C - 112",
+  "name": "Agitan 305",
+  "specs": {
+   "Appearance": "turbid liq",
+   "pH": "2 % in Demin : 7 - 9",
+   "SG": "0,850 - 0,930"
+  }
+ },
+ {
+  "code": "C - 112 B",
+  "name": "Rhodoline DF 642NI",
+  "specs": {
+   "Appearance": "Translucent Off White Liquid",
+   "Visc": "( 25°C, LVT 2, 30 rpm), cps : 100 - 500",
+   "SG": "( 25 °C) 0.880 - 0.920"
+  }
+ },
+ {
+  "code": "C - 113",
+  "name": "Foambalast 320 CT",
+  "specs": {
+   "Appearance": "Tan,Opaque Liquid",
+   "SG": "( 20 °C) 0,889 - 0,909"
+  }
+ },
+ {
+  "code": "C - 114",
+  "name": "Rodolin DF 681 A",
+  "specs": {
+   "Appearance": "White Free Flowing Liquid",
+   "Solid / NV": "(150 °C, 15 min) , % : 47 - 50",
+   "Visc": "(LVT 3, 60 rpm, 30°C) : 500 - 1500",
+   "SG": "( 25 °C) 0,910 - 0,940"
+  }
+ },
+ {
+  "code": "C - 115",
+  "name": "Tego Foamex 800",
+  "specs": {
+   "Appearance": "White, Thixotropic Liquid",
+   "Solid / NV": "(150 °C, 15 min) , % By WT : 23 - 27"
+  }
+ },
+ {
+  "code": "C - 116",
+  "name": "Nopco NXZ",
+  "specs": {
+   "Appearance": "yellow brownish",
+   "Solid / NV": "Water Content , % = < 1.0",
+   "pH": "4 - 7",
+   "SG": "0,86 - 0,93"
+  }
+ },
+ {
+  "code": "C - 117",
+  "name": "Tego Antifoam 2290",
+  "specs": {
+   "Appearance": "Light Yellow Liquid",
+   "Solid / NV": "Water Content , % = < 1.0",
+   "Visc": "RI = ( 25 °C) 1,4655 - 1,4715",
+   "pH": "10% in Demin : 5.0 - 8.8",
+   "SG": "( 25 °C) 0,850 - 0,880"
+  }
+ },
+ {
+  "code": "Code",
+  "name": "Nama",
+  "specs": {
+   "Appearance": "Appearance",
+   "Solid / NV": "Solid / NV",
+   "Visc": "Visc",
+   "pH": "pH",
+   "Color": "Color",
+   "RI": "RI",
+   "SG": "SG"
+  }
+ },
+ {
+  "code": "D - 001",
+  "name": "Phtalic Anhydride",
+  "specs": {
+   "Appearance": "White flake",
+   "Color": "250 °C , 90 Min : Max 50",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : 700 - 780"
+  }
+ },
+ {
+  "code": "D - 006",
+  "name": "Purified terephthalic",
+  "specs": {
+   "Appearance": "White powder",
+   "NV": "105 °C , 5 Hours (wt % ) : Max 0.05",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : 673 - 677"
+  }
+ },
+ {
+  "code": "D - 008",
+  "name": "PET recycle / scrap warna biru.PF light blue grade A1",
+  "specs": {
+   "Appearance": "PET recycle chipping",
+   "Color": "clear blue"
+  }
+ },
+ {
+  "code": "D - 010",
+  "name": "Glycolic Acid 70 %",
+  "specs": {
+   "Appearance": "C/C",
+   "NV": "105 °C , 1 Hours (wt % ) 1 gr : 72 - 76",
+   "Acid value ( mg KOH/g Sample)": "Glycolic Acid : 60 - 64"
+  }
+ },
+ {
+  "code": "D - 210",
+  "name": "Trimellitic Anhydride",
+  "specs": {
+   "Appearance": "White flakes",
+   "NV": "Freezing Point (°C) : Min 166",
+   "Purity": "Min 95.5"
+  }
+ },
+ {
+  "code": "D - 301",
+  "name": "Benzoic Acid",
+  "specs": {
+   "Appearance": "White chips",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "D - 302",
+  "name": "Maleic Anhydride",
+  "specs": {
+   "Appearance": "White Crystal - White Briquette",
+   "Color": "140 °C 90 Min : Max 50",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : 1100 - 1200"
+  }
+ },
+ {
+  "code": "D - 302 A",
+  "name": "JUSTUS/JAPAN",
+  "specs": {
+   "Appearance": "White briquettes - Crystal",
+   "Color": "Max 50",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : 1100 - 1200"
+  }
+ },
+ {
+  "code": "D - 303",
+  "name": "Adipic Acid",
+  "specs": {
+   "Appearance": "White Powder",
+   "Acid value ( mg KOH/g Sample)": "M008 : H2O ( 1 : 1 ) : Max 900",
+   "Purity": "Min 99.5"
+  }
+ },
+ {
+  "code": "D - 303 A",
+  "name": "Adipic Acid ex Rodia",
+  "specs": {
+   "Appearance": "White Powder",
+   "NV": "Iron (mg/kg) : Max 1.5",
+   "Color": "Nitrate (mg/kg) : Max 9",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : Max 900",
+   "Purity": "Min 99.5"
+  }
+ },
+ {
+  "code": "D - 304",
+  "name": "Isophthalic Acid",
+  "specs": {
+   "Appearance": "White powder",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : Min 665",
+   "Purity": "Min 98.5"
+  }
+ },
+ {
+  "code": "D - 305",
+  "name": "Fumaric Acid",
+  "specs": {
+   "Appearance": "White Crystal Powder",
+   "Color": "5 % in Methanol : 30 - 50",
+   "Acid value ( mg KOH/g Sample)": "M008 : H2O ( 1 : 1 ) : Min 960",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "D - 305 A",
+  "name": "Fumaric Acid ex Justuc",
+  "specs": {
+   "Appearance": "White Crystal Powder",
+   "Color": "5 % in Methanol : max. 10",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : Min 960",
+   "Purity": "Min 99.7"
+  }
+ },
+ {
+  "code": "D - 306",
+  "name": "T H P A, Tetra Hydro Phtalic Anhyd",
+  "specs": {
+   "Appearance": "White flake",
+   "Acid value ( mg KOH/g Sample)": "( mg KOH/g Sample) : Max 750",
+   "Purity": "Min 99.5"
+  }
+ },
+ {
+  "code": "D - 308",
+  "name": "Chlorendic Anhydride",
+  "specs": {
+   "Appearance": "White Crystal",
+   "NV": "Melting Point : 235 - 250",
+   "Purity": "Min 95.5"
+  }
+ },
+ {
+  "code": "E - 101",
+  "name": "V A M",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Color": "Max. 10",
+   "RI": "1,392 - 1,394",
+   "SG": "( 20 °C) 0,930 - 0,934",
+   "Purity": "Min 99,9"
+  }
+ },
+ {
+  "code": "E - 103",
+  "name": "n-Butyl Acrylate",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Color": "Max. 10",
+   "Acid value": "Max 90",
+   "RI": "1,415 - 1,418",
+   "SG": "( 20 °C) 0,897 - 0,900",
+   "Purity": "Min 99,5",
+   "IC": "45 - 55"
+  }
+ },
+ {
+  "code": "E - 104",
+  "name": "n-Methyl Methacrylate",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Color": "Max. 10",
+   "Acid value": "Max 0,004",
+   "RI": "1,411 - 1,415",
+   "SG": "( 20 °C) 0,942 - 0,945",
+   "Purity": "Min 99,9"
+  }
+ },
+ {
+  "code": "E - 104 B",
+  "name": "n-Methyl Methacrylate EX PA",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Color": "Max. 10",
+   "Acid value": "Max 0,004",
+   "RI": "1,411 - 1,415",
+   "SG": "( 20 °C) 0,942 - 0,945",
+   "Purity": "Min 99,9"
+  }
+ },
+ {
+  "code": "E - 106",
+  "name": "Acrylonitrile",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Visc": "pH ( 5% sol in aquadest) 6 - 7,5",
+   "Color": "Max. 10",
+   "Acid value": "Max 20",
+   "RI": "1,387 - 1,390",
+   "SG": "( 20 °C) 0,804 - 0,807",
+   "IC": "35 - 45"
+  }
+ },
+ {
+  "code": "E - 107",
+  "name": "Methacrylic Acid",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Color": "Max. 20",
+   "RI": "1,428 - 1,432",
+   "SG": "( 20 °C) 1,016 - 1,020",
+   "Purity": "Min 99,5",
+   "IC": "225 - 275"
+  }
+ },
+ {
+  "code": "E - 108",
+  "name": "VEOVA - 10",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.20",
+   "Acid value": "max. 1",
+   "RI": "1,432 - 1,437",
+   "SG": "0,875 - 0,885"
+  }
+ },
+ {
+  "code": "E - 109",
+  "name": "Hydroxyl Ethil Acrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.50",
+   "Acid value": "max. 2",
+   "RI": "1,446 - 1,450",
+   "SG": "1,104 - 1,108",
+   "Purity": "> 94,0",
+   "IC": "200 - 400"
+  }
+ },
+ {
+  "code": "E - 110",
+  "name": "n-Methylol Acrylamide",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "pH": "6,5 - 7,5",
+   "Color": "Max.30",
+   "Acid value": "FF max 1",
+   "RI": "1,421 - 1,428",
+   "SG": "1,085 - 1,095",
+   "Purity": "45 - 46"
+  }
+ },
+ {
+  "code": "E - 112",
+  "name": "Ethyl Acrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.10",
+   "Acid value": "max. 0,05",
+   "RI": "1,402 - 1,406",
+   "SG": "0,919 - 0,923",
+   "Purity": "> 99,5",
+   "IC": "10,0 - 20,0"
+  }
+ },
+ {
+  "code": "E - 114",
+  "name": "2-Ethyl Hexyl Acrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.20",
+   "RI": "1,432 - 1,435",
+   "SG": "0,883 - 0,886",
+   "Purity": "> 99,5"
+  }
+ },
+ {
+  "code": "E - 115",
+  "name": "Acrylic Acid",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.20",
+   "RI": "1,418 - 1,422",
+   "SG": "1,052 - 1,055",
+   "Purity": "> 99,5",
+   "IC": "180 - 220"
+  }
+ },
+ {
+  "code": "E - 117",
+  "name": "n-Butyl Methacrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Solid / NV": "max 0,1",
+   "Color": "Max.10",
+   "RI": "1,419 - 1,423",
+   "SG": "0,892 - 0,896",
+   "Purity": "> 99",
+   "IC": "10.0 - 20,0"
+  }
+ },
+ {
+  "code": "E - 118",
+  "name": "EC - 1 Monomer, H Link 789",
+  "specs": {
+   "Appearance": "Yellowish liq",
+   "Solid / NV": "> 75",
+   "SG": "0,785 - 0,825"
+  }
+ },
+ {
+  "code": "E - 119",
+  "name": "Coatosil MP 200",
+  "specs": {
+   "Appearance": "Yellowish",
+   "Solid / NV": "LVT2/30",
+   "Visc": "Max. 100",
+   "SG": "1,125 - 1,135"
+  }
+ },
+ {
+  "code": "E - 119",
+  "name": "Geniosil 8200",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "pH": "7 - 7,40",
+   "Color": "Max 500",
+   "SG": "1,110 - 1,125"
+  }
+ },
+ {
+  "code": "E - 123",
+  "name": "Sipomer B E M",
+  "specs": {
+   "Appearance": "Hazy liq",
+   "Solid / NV": "max 25",
+   "Visc": "Max. 700",
+   "IC": "max 1000"
+  }
+ },
+ {
+  "code": "E - 124",
+  "name": "BRB SILANIL 276",
+  "specs": {
+   "Appearance": "Light straw liq",
+   "RI": "( 30 °C) 1.389-1.392",
+   "SG": "0,960 - 0,980",
+   "Purity": "MIN 98%"
+  }
+ },
+ {
+  "code": "E - 124",
+  "name": "Silquest A - 171, XL - 10",
+  "specs": {
+   "Appearance": "Light straw liq",
+   "RI": "1,389 - 1,392",
+   "SG": "0,966 - 0,971"
+  }
+ },
+ {
+  "code": "E - 124",
+  "name": "SOLWET 421",
+  "specs": {
+   "Appearance": "Light straw liq",
+   "Color": "Max.30",
+   "RI": "( 30 °C) 1.3880-1.3980",
+   "Purity": "MIN 99%"
+  }
+ },
+ {
+  "code": "E - 125",
+  "name": "Acrylamide",
+  "specs": {
+   "Appearance": "White cystal",
+   "Visc": "pH = E-125 : H2O (1:1)",
+   "Color": "Max.20",
+   "RI": "E-125 : H2O (1:1)",
+   "SG": "MP = 83 - 86",
+   "IC": "Wt < 1%"
+  }
+ },
+ {
+  "code": "E - 125 L",
+  "name": "Acrylamide Liquid",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "pH": "6 - 8",
+   "Color": "Max.20",
+   "Purity": "50 - 51"
+  }
+ },
+ {
+  "code": "E - 126",
+  "name": "Hydroxy Ethyl Methacrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.20",
+   "Acid value": "max. 2",
+   "RI": "1,447 - 1,450",
+   "SG": "( 25 °C)1,069 - 1,075",
+   "Purity": "> 96",
+   "IC": "200 - 400"
+  }
+ },
+ {
+  "code": "E - 129",
+  "name": "n-Dodecyl Meracaptan",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.20",
+   "RI": "1,456 - 1,458",
+   "SG": "0,844 - 0,846",
+   "Purity": "> 98,5"
+  }
+ },
+ {
+  "code": "E - 130",
+  "name": "N-Methylene Bis Acrylamide",
+  "specs": {
+   "Appearance": "White crystal",
+   "SG": "MP = 300"
+  }
+ },
+ {
+  "code": "E - 131",
+  "name": "Italonic Acid",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "Max. 0,5%",
+   "Color": "Max.20",
+   "SG": "MP = 166 - 169",
+   "Purity": "> 99,0"
+  }
+ },
+ {
+  "code": "E - 133",
+  "name": "Methyl Acrylate",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max.10",
+   "SG": "Containt Water MAX 0,04",
+   "Purity": "> 99,0",
+   "IC": "10 - 20"
+  }
+ },
+ {
+  "code": "E - 134",
+  "name": "2-Hydroxypropyl Methacrylate",
+  "specs": {
+   "Appearance": "C/C",
+   "Color": "Max.50",
+   "RI": "1,447 - 1,450",
+   "SG": "1.024 - 1.030",
+   "Purity": "Min 97",
+   "IC": "200 - 400"
+  }
+ },
+ {
+  "code": "E - 135",
+  "name": "BISOMER EGDMA",
+  "specs": {
+   "Appearance": "C/C",
+   "Solid / NV": "WT MAX 0,05",
+   "Color": "Max 100",
+   "IC": "300 - 500"
+  }
+ },
+ {
+  "code": "E - 135",
+  "name": "disponil NP 3070",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Solid / NV": "69 - 71",
+   "pH": "6 - 7"
+  }
+ },
+ {
+  "code": "E - 136",
+  "name": "Glycidyl Methacrylate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "RI": "Moisture MAX 0,1",
+   "SG": "1.073 - 1.083",
+   "Purity": "> 97",
+   "IC": "90 - 110"
+  }
+ },
+ {
+  "code": "E - 142",
+  "name": "Isooctyl-3-Mercaptopropionate",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.10",
+   "RI": "1,452 - 1,462",
+   "SG": "0,957 - 0,966"
+  }
+ },
+ {
+  "code": "E - 150",
+  "name": "NMA-LF Monomer",
+  "specs": {
+   "Appearance": "Clear yellowish",
+   "pH": "5.5 - 7",
+   "Color": "Max.80",
+   "RI": "1,414 - 1,418",
+   "SG": "1,060 - 1,067"
+  }
+ },
+ {
+  "code": "E - 160",
+  "name": "G-Cryl 6000, Jhoncryl 678",
+  "specs": {
+   "Appearance": "Clear pellet",
+   "Solid / NV": ">98",
+   "Acid value": "215 - 240"
+  }
+ },
+ {
+  "code": "E - 160 S",
+  "name": "INDUREZ SR - 100",
+  "specs": {
+   "Appearance": "TRANSPARENT PASTILLES",
+   "Solid / NV": "(150°C,15 mnt) MAX 99.5%",
+   "Acid value": "240 - 260",
+   "SG": "MW = 8000 - 9000"
+  }
+ },
+ {
+  "code": "E - 174",
+  "name": "Silquest A-174",
+  "specs": {
+   "Appearance": "Clear light",
+   "RI": "1,427 - 1,432",
+   "SG": "1,040 - 1,045",
+   "Purity": "BP 253 - 258",
+   "IC": "FP 107 - 109"
+  }
+ },
+ {
+  "code": "E - 178",
+  "name": "SOLWET 478",
+  "specs": {
+   "Appearance": "CLEAR TO YELLOWISH",
+   "Solid / NV": "Flash Point 119 - 123°C",
+   "Color": "<100",
+   "SG": "0,9777 - 0,982",
+   "Purity": ">97"
+  }
+ },
+ {
+  "code": "E - 178",
+  "name": "Wetlink 78/JH OP17",
+  "specs": {
+   "Appearance": "Clear yellowish",
+   "Color": "Max.100",
+   "SG": "0,977 - 0,982",
+   "Purity": "> 97",
+   "IC": "30 - 40"
+  }
+ },
+ {
+  "code": "E - 178 B",
+  "name": "Dyna Sylan Glymo",
+  "specs": {
+   "Appearance": "Clear yellowish",
+   "Color": "Max.100",
+   "SG": "0,977 - 0,982",
+   "Purity": "> 98"
+  }
+ },
+ {
+  "code": "E - 179",
+  "name": "Allyl Meyhacrylate",
+  "specs": {
+   "Appearance": "Clear & clean",
+   "Visc": "Karl fisher (wt%) Max 0,1",
+   "Color": "Max.50",
+   "Acid value": "Content MEHQ <250",
+   "RI": "1,4373 - 1,4378",
+   "SG": "Content Acidity (wt%) Max 0,05",
+   "Purity": "> 99"
+  }
+ },
+ {
+  "code": "E - 181",
+  "name": "AcetoAcetoxyethyl Methacrylate",
+  "specs": {
+   "Appearance": "Clear, Light Yellow",
+   "Visc": "Max 10",
+   "Color": "Max.2",
+   "SG": "Max 1,12",
+   "Purity": ">95"
+  }
+ },
+ {
+  "code": "E - 184",
+  "name": "Methyl Allyl Polyether",
+  "specs": {
+   "Appearance": "White Flake",
+   "pH": "1% 8-10",
+   "Color": "max 70",
+   "SG": "IV min 95"
+  }
+ },
+ {
+  "code": "E - 302",
+  "name": "Styrne Monomer",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.15",
+   "RI": "1,543 - 1,545",
+   "SG": "PC = Max 5",
+   "Purity": "> 99.6",
+   "IC": "30 - 40"
+  }
+ },
+ {
+  "code": "E - 305",
+  "name": "Dicyclo Pentadiene",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.100",
+   "RI": "1,508 - 1,510",
+   "SG": "0,974 - 0,976",
+   "Purity": "> 93.0",
+   "IC": "30 - 40"
+  }
+ },
+ {
+  "code": "E - 306",
+  "name": "VINYL TOLUEN",
+  "specs": {
+   "Appearance": "C/C LIQUID",
+   "Color": "< 25",
+   "RI": "1,5328 - 1,544",
+   "SG": "0.897 - 0.899",
+   "IC": "30 - 80"
+  }
+ },
+ {
+  "code": "E - 309",
+  "name": "Toluen Diisocynate, Cosmonate T-80, Vornate T-80",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max.15",
+   "SG": "1,212 - 1,217",
+   "Purity": "> 99.7"
+  }
+ },
+ {
+  "code": "E - 310",
+  "name": "Cardura e-10 p",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Solid / NV": "LVT 1/60 rpm",
+   "Visc": "5,0 - 10,0",
+   "Color": "Max.200",
+   "RI": "1,441 - 1,447"
+  }
+ },
+ {
+  "code": "E - 317",
+  "name": "Miramer M 100",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Solid / NV": "LVT 1/60 rpm",
+   "Visc": "15 - 20",
+   "Color": "Max.60",
+   "Acid value": "max 0.2"
+  }
+ },
+ {
+  "code": "F - 201",
+  "name": "Palm Fatty Acid Distilattes",
+  "specs": {
+   "Appearance": "Yellowish Waxy Solid",
+   "Visc": "Content Moisture & impuritties (wt. %) Max 0.5",
+   "Acid value": "Iodine Value (mg l2 /g sample) Min 49",
+   "Saponication Value (mg KOH/ g Sample)": "Free Fatty Acid ( as. Palmitic ) ( wt. % ) Min 80"
+  }
+ },
+ {
+  "code": "F - 301",
+  "name": "Soyabean Fatty Acid",
+  "specs": {
+   "Appearance": "Clear Yellowish Oil",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 120 - 140",
+   "Color": "After Heating , 260°C,30 minute Max 5 : Max 2",
+   "Acid value": "(mg KOH/ g Sample) : Min 180",
+   "Saponication Value (mg KOH/ g Sample)": "185 - 205"
+  }
+ },
+ {
+  "code": "F - 301 B",
+  "name": "Soyabean Fatty Acid",
+  "specs": {
+   "Appearance": "Solidified liquid to Yellow oil",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 120 - 140",
+   "Color": "After Heating , 260°C, 30 minute Max 5 : Max 2",
+   "Acid value": "(mg KOH/ g Sample) : Min 180",
+   "Saponication Value (mg KOH/ g Sample)": "185 - 205"
+  }
+ },
+ {
+  "code": "F - 303",
+  "name": "Coconut Fatty Acid",
+  "specs": {
+   "Appearance": "Clear Colorless Oil",
+   "Visc": "Iodine Value (mg l2 / g Sample) : Max 10",
+   "Color": "Max 1",
+   "Acid value": "(mg KOH/ g Sample) : 260 - 280"
+  }
+ },
+ {
+  "code": "F - 303 C",
+  "name": "Crude Coconut Fatty Acid",
+  "specs": {
+   "Appearance": "Dark Brown Oil",
+   "Visc": "Iodine Value (mg l2 / g Sample) : Max 12",
+   "Color": "Max 10",
+   "Acid value": "(mg KOH/ g Sample) : 175 - 200"
+  }
+ },
+ {
+  "code": "F - 305",
+  "name": "Tall Oil Fatty Acid",
+  "specs": {
+   "Appearance": "Solidified Liquid",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 120 - 140",
+   "Color": "Max 5",
+   "Acid value": "(mg KOH/ g Sample) : Min 180",
+   "Saponication Value (mg KOH/ g Sample)": "190 - 210"
+  }
+ },
+ {
+  "code": "F - 305 A",
+  "name": "F 305 A",
+  "specs": {
+   "Appearance": "Yellowish Liquid",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 120 - 140",
+   "Color": "Max 3",
+   "Acid value": "(mg KOH/ g Sample) : Min 192",
+   "Saponication Value (mg KOH/ g Sample)": "190 - 210"
+  }
+ },
+ {
+  "code": "F - 306",
+  "name": "Tall oil 28%",
+  "specs": {
+   "Appearance": "Brown liquid",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 125 - 145",
+   "Color": "Max 10",
+   "Acid value": "(mg KOH/ g Sample) : Min 180",
+   "Saponication Value (mg KOH/ g Sample)": "Content Rosin : 24 - 35"
+  }
+ },
+ {
+  "code": "F - 307",
+  "name": "DCO Fatty Acid",
+  "specs": {
+   "Appearance": "Solidified Yellow Liquid",
+   "Visc": "Iodine Value (mg l2 / g Sample) : 150 - 170",
+   "Color": "Max 5",
+   "Acid value": "(mg KOH/ g Sample) : Min 180",
+   "Saponication Value (mg KOH/ g Sample)": "190 - 210"
+  }
+ },
+ {
+  "code": "F - 310",
+  "name": "Lauric Acid",
+  "specs": {
+   "Appearance": "White Flakes - White Bead",
+   "Visc": "Iodine Value (mg l2 / g Sample) : Max 1",
+   "Color": "Max 50",
+   "Acid value": "(mg KOH/ g Sample) : 270 - 290",
+   "Saponication Value (mg KOH/ g Sample)": "270 - 290"
+  }
+ },
+ {
+  "code": "F - 311",
+  "name": "Cekanoic Fatty Acid",
+  "specs": {
+   "Appearance": "Clear Colorless Liquid",
+   "Color": "Max 15",
+   "Acid value": "(mg KOH/ g Sample) : Min 351",
+   "Saponication Value (mg KOH/ g Sample)": "Content Water (wt %) : Max 0.1"
+  }
+ },
+ {
+  "code": "F - 312",
+  "name": "Unidyme 18",
+  "specs": {
+   "Appearance": "Brown Liquid",
+   "Visc": "LVT 4, 60 rpm, 25°C (cPs) : 7700 - 8700",
+   "Color": "Max 8",
+   "Acid value": "(mg KOH/ g Sample) : 190 - 197",
+   "Saponication Value (mg KOH/ g Sample)": "195 - 202"
+  }
+ },
+ {
+  "code": "F - 314",
+  "name": "2-Ethylhexanoic",
+  "specs": {
+   "Appearance": "Clear Colorless Liquid",
+   "Color": "Max 15",
+   "Acid value": "(mg KOH/ g Sample) : Min 382",
+   "Saponication Value (mg KOH/ g Sample)": "As Water Free (wt %) Max 99.5"
+  }
+ },
+ {
+  "code": "F - 315",
+  "name": "LET 260",
+  "specs": {
+   "Appearance": "Clear Yellowish Liquid",
+   "Visc": "Iodine Value (mg l2 / g resin ) : 95 - 105",
+   "Color": "Max 2",
+   "Acid value": "(mg KOH/ g resin ) : 130 - 140"
+  }
+ },
+ {
+  "code": "F - 317",
+  "name": "Palm Kernel Fatty Acid / DK1218",
+  "specs": {
+   "Appearance": "Clear Yellowish Liquid",
+   "Visc": "Iodine Value (mg l2 / g ) : 16 - 22",
+   "Color": "Max 50",
+   "Acid value": "(mg KOH/ g ) : 246 - 255",
+   "Saponication Value (mg KOH/ g Sample)": "247 - 258"
+  }
+ },
+ {
+  "code": "F - 317 C",
+  "name": "Palm Kernel Fatty Acid Distill",
+  "specs": {
+   "Appearance": "Dark Brown Oil",
+   "Visc": "Iodine Value (mg l2 / g Sample) : Max 20",
+   "Color": "Max 10",
+   "Acid value": "(mg KOH/ g Sample) : 150 - 190"
+  }
+ },
+ {
+  "code": "F- 318",
+  "name": "SPKFA ( Split undistilled palin kernel FA )",
+  "specs": {
+   "Appearance": "Clear & yellowish Liquid",
+   "Visc": "IV : 16 - 22",
+   "Color": "Gardner : Max 3",
+   "Acid value": "250 - 265",
+   "Saponication Value (mg KOH/ g Sample)": "250 - 260"
+  }
+ },
+ {
+  "code": "G - 101",
+  "name": "Polytetrahydrofuran",
+  "specs": {
+   "Color": "Max 40",
+   "Acid value": "Max 0.05",
+   "RI": "109.5 - 115.1",
+   "SG": "Molecular weight 975 - 1025",
+   "MP": "Content Water Max 150",
+   "Other": "Content BHT 200 - 350"
+  }
+ },
+ {
+  "code": "G - 103",
+  "name": "Buthyl Carbitol",
+  "specs": {
+   "Appearance": "Clear liq",
+   "Color": "Max 10",
+   "SG": "(20°C) 0,954 - 0,958",
+   "Other": "Content Water Max 0.1"
+  }
+ },
+ {
+  "code": "G - 104",
+  "name": "Buthyl Triglycol",
+  "specs": {
+   "Appearance": "Clear & Clean",
+   "Color": "Max 10",
+   "SG": "(20°C) 0,984 - 0,990",
+   "Purity": "Min 98.5"
+  }
+ },
+ {
+  "code": "G - 301",
+  "name": "Mono Ethylene Glycol",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max 20",
+   "RI": "1,428 - 1,432",
+   "SG": "(20°C) 1,114 - 1,117",
+   "MP": "Hydroxyl Content Min 50",
+   "Other": "( CH, heat up to 180°C in 10 mnt , and hold for 5 mnt) Max 20"
+  }
+ },
+ {
+  "code": "G - 302",
+  "name": "Propylene Glycol",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max 10",
+   "RI": "1,429 - 1,431",
+   "SG": "(20°C) 1,037 - 1,040",
+   "MP": "Hydroxyl Content Min 35",
+   "Other": "( CH, heat up to 180°C in 10 mnt , and hold for 5 mnt) Max 10"
+  }
+ },
+ {
+  "code": "G - 303",
+  "name": "( Grade B )",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max 10",
+   "RI": "1,468 - 1,471",
+   "SG": "(20°C) 1,259 - 1,262",
+   "MP": "Glycerol Content Min 99.0",
+   "Other": "( CH, Heat up to 260°C and hold for 30 min ) Max 50"
+  }
+ },
+ {
+  "code": "G - 303",
+  "name": "Glycerine ( Grade A )",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max 10",
+   "RI": "1,468 - 1,471",
+   "SG": "(20°C) 1,259 - 1,262",
+   "Purity": "Min 99.0",
+   "Other": "( CH, Heat up to 260°C and hold for 30 min ) Max 30"
+  }
+ },
+ {
+  "code": "G - 303 C",
+  "name": "GLY 303 C , Crude Glycerine 50%",
+  "specs": {
+   "Appearance": "Yellowish-Dark Brown Liquid",
+   "Solid / NV": "(0.2 g 15 min, 150°C) Min 52",
+   "Other": "pH 30°C = 9 - 12"
+  }
+ },
+ {
+  "code": "G - 303 R",
+  "name": "Glycerine 90 % EX Biodiesel",
+  "specs": {
+   "Appearance": "Brownish liq",
+   "Solid / NV": "(150 °C, 15 mnt ) Min 87",
+   "Acid value": "pH = 5 - 7",
+   "SG": "Content Glycerol Min 90",
+   "Other": "Content Fatty Acid Ester Max 0.65"
+  }
+ },
+ {
+  "code": "G - 303 RC",
+  "name": "Glycerine 90%",
+  "specs": {
+   "Appearance": "Clear brownish",
+   "Solid / NV": "(150 °C, 15 mnt ) Min 87",
+   "Acid value": "pH = 5 - 7",
+   "SG": "Content Glycerol Min 90",
+   "Other": "Content Fatty Acid Ester Max 0.65"
+  }
+ },
+ {
+  "code": "G - 303 Y",
+  "name": "Yellow Glycerine",
+  "specs": {
+   "Appearance": "Clear -Yellowish Liq",
+   "Color": "(Color Gardner) Max 3",
+   "RI": "1.468 - 1.471",
+   "SG": "1.250 - 1.260",
+   "Other": "GC = Min 95"
+  }
+ },
+ {
+  "code": "G - 304",
+  "name": "Pentaerythritol ( ex KOEI )",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "Monopenta Content 98",
+   "Color": "Water Content (105°C, 3 hours) Max 0.3",
+   "SG": "Pthalic Color ( Gardner scale ) Max 2",
+   "Purity": "Ash Content Max 0.07",
+   "Other": "Hydroxyl Content Min 47"
+  }
+ },
+ {
+  "code": "G - 304",
+  "name": "Pentaerythritol (China)",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "Monopenta Content 98",
+   "Color": "Water Content (105°C, 3 hours) Max 0.2",
+   "SG": "Pthalic Color ( Gardner scale ) Max 1",
+   "Purity": "Ash Content Max 0.05",
+   "Other": "Hydroxyl Content Min 48"
+  }
+ },
+ {
+  "code": "G - 304 B",
+  "name": "Pentaerythritol 95 %",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "Monopenta Content 95",
+   "Color": "Water Content (105°C, 3 hours) Max 0.5",
+   "SG": "Pthalic Color ( Gardner scale ) Max 2",
+   "Purity": "Ash Content Max 0.1",
+   "Other": "Hydroxyl Content Min 47.5"
+  }
+ },
+ {
+  "code": "G - 304 C",
+  "name": "Pentaerythritol 90-92 %",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "Monopenta Content 89",
+   "Color": "Water Content (105°C, 3 hours) Max 0.5",
+   "SG": "Pthalic Color ( Gardner scale ) Max 2",
+   "Purity": "Ash Content Max 0.1",
+   "Other": "Hydroxyl Content Min 47"
+  }
+ },
+ {
+  "code": "G - 305",
+  "name": "Trimethylol Propane",
+  "specs": {
+   "Appearance": "White flakes",
+   "Color": "(10% sol. In aquadest ) Max 10",
+   "MP": "57 - 60",
+   "Other": "Hydroxyl Content Min 37"
+  }
+ },
+ {
+  "code": "G - 307",
+  "name": "Neopentyl Glycol",
+  "specs": {
+   "Appearance": "White chip - flake",
+   "Color": "Max 20",
+   "MP": "124 - 130",
+   "Other": "Hydroxyl Content Min 32"
+  }
+ },
+ {
+  "code": "G - 309",
+  "name": "Diethylene",
+  "specs": {
+   "Appearance": "Colorless liq",
+   "Color": "Max 20",
+   "Acid value": "Boiling Point 240 - 255",
+   "SG": "(20°C) 1,117 - 1,120",
+   "Other": "( CH, heat up to 180°C in 10 mnt , and hold for 5 mnt) Max30"
+  }
+ },
+ {
+  "code": "G - 310",
+  "name": "Trymhethylol Propane Dially Et",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max 20",
+   "Acid value": "RI 1.456 - 1.458",
+   "SG": "(2O°C) 0.955 - 0.960"
+  }
+ },
+ {
+  "code": "G - 311",
+  "name": "MP Diol Glycol",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max 20",
+   "Acid value": "RI (2O°C) 1,440 - 1,450",
+   "Purity": "> 98",
+   "Other": "Water Content < 0.08"
+  }
+ },
+ {
+  "code": "G - 312",
+  "name": "Polyol PX 70",
+  "specs": {
+   "Appearance": "Brown liquid",
+   "Color": "Max 7",
+   "RI": "Polyol PX content 69 - 71",
+   "MP": "Hydroxyl number 800 - 860",
+   "Other": "Water Content 29 - 31"
+  }
+ },
+ {
+  "code": "G - 314",
+  "name": "1,3 Butylene Glycol",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max 10",
+   "SG": "(2O°C) 1,004 - 1,007",
+   "Purity": "Min 99.5",
+   "Other": "Water Content Max 0.5"
+  }
+ },
+ {
+  "code": "G - 315",
+  "name": "1,4-Butanediol",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max 10",
+   "SG": "(2O°C) 1.015 - 1.020",
+   "Purity": "Min 99.5",
+   "Other": "Water Content Max 0.05"
+  }
+ },
+ {
+  "code": "G - 316",
+  "name": "1.6-Hexandiol",
+  "specs": {
+   "Appearance": "White flakes",
+   "Color": "Max 20",
+   "Acid value": "Max 0.1",
+   "Purity": "Min 98",
+   "Other": "Water Content Max 0.2"
+  }
+ },
+ {
+  "code": "G - 317",
+  "name": "PPG 400",
+  "specs": {
+   "Appearance": "C/C LIQUID",
+   "Solid / NV": "(105°C, 1 jam) min 99",
+   "Color": "max 50",
+   "Acid value": "max 0.2"
+  }
+ },
+ {
+  "code": "H - 101",
+  "name": "Na-Formaldehyde Sulfoxylate, Sodium",
+  "specs": {
+   "Appearance": "White powder",
+   "MP": "63 - 73",
+   "Purity": "Min 95"
+  }
+ },
+ {
+  "code": "H - 101 A",
+  "name": "Bruggolite FF6M",
+  "specs": {
+   "Appearance": "White Solid",
+   "pH": "pH 10% 9 - 11",
+   "Other": "active ct >90"
+  }
+ },
+ {
+  "code": "H - 102",
+  "name": "Na-Hypochloryde",
+  "specs": {
+   "Appearance": "Slightly yellowish liq",
+   "pH": "Min 11",
+   "RI": "1,375 - 1,385",
+   "SG": "( 20°C) 1,200 - 1,250",
+   "Other": "NaOH Max 1,0"
+  }
+ },
+ {
+  "code": "H - 103",
+  "name": "Na-Methabisulphite",
+  "specs": {
+   "Appearance": "White free flowing",
+   "pH": "pH 5% Solunility in aquadest 20°C 4.0 - 4.8",
+   "RI": "App 20% Solubility in aquadets = Clear & Colorless",
+   "Purity": "Min 64,0"
+  }
+ },
+ {
+  "code": "H - 104",
+  "name": "FeSO4,7H2O",
+  "specs": {
+   "Appearance": "Yellow brown crystal - Grennsih granule",
+   "pH": "pH 10% solution in aquadets 2.5 - 3.5",
+   "MP": "63 - 65"
+  }
+ },
+ {
+  "code": "H - 105",
+  "name": "Sodium Bisulfite",
+  "specs": {
+   "Appearance": "White powder",
+   "pH": "pH 10% solution in aquadets 3.7 - 4.7",
+   "RI": "App 10% solution in water Clear & Clean",
+   "Purity": "98.60 - 99.99"
+  }
+ },
+ {
+  "code": "H - 106",
+  "name": "Sodium Hypophospite",
+  "specs": {
+   "Appearance": "white crystal",
+   "Solid / NV": "(150°C, 15 minutes) Min 83",
+   "pH": "pH 10% solution in water 9,0 - 10,5"
+  }
+ },
+ {
+  "code": "H - 311",
+  "name": "N,N-Dimethylaniline",
+  "specs": {
+   "Appearance": "Yellow liq - Brown liquid",
+   "Color": "Max 3",
+   "RI": "1,554 - 1,556",
+   "SG": "( 20°C) 0,954 - 0,957",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "H - 312",
+  "name": "Ethyl Acetoacetate",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "Color": "Max 50",
+   "SG": "( 20°C) 1,027 - 1,032",
+   "Purity": "Min 99,0",
+   "Other": "Content water Max 0.15"
+  }
+ },
+ {
+  "code": "H - 314",
+  "name": "Dimhetyl Tolouidine",
+  "specs": {
+   "Appearance": "Liquid, clear & clean",
+   "Other": "Content water and Other Max 0.2"
+  }
+ },
+ {
+  "code": "J - 101",
+  "name": "Triphenyl Phosphite",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 50",
+   "Acid value": "Max 0,7",
+   "RI": "1,586 - 1,589",
+   "SG": "( 20°C) 1,178 - 1,184",
+   "Purity": "Min 97,0"
+  }
+ },
+ {
+  "code": "J - 102",
+  "name": "Yoshinox BHT",
+  "specs": {
+   "Appearance": "White crystal",
+   "SG": "Min 98",
+   "MP": "65 - 75"
+  }
+ },
+ {
+  "code": "J - 300",
+  "name": "Di - Terbutyl Hydro Quinone",
+  "specs": {
+   "Appearance": "White Totan / Powder Crystal",
+   "pH": "Solubility ( 10% dalam methanol ) 1 Part DTBHQ - 9 Part Methanol",
+   "MP": "218 - 221"
+  }
+ },
+ {
+  "code": "J - 301",
+  "name": "Hydroquinone",
+  "specs": {
+   "Appearance": "White crystal",
+   "MP": "168 - 173",
+   "Purity": "Min 99,0"
+  }
+ },
+ {
+  "code": "J - 303",
+  "name": "MTBHQ, TBHQ",
+  "specs": {
+   "Appearance": "White crystal - Tan crystal",
+   "MP": "124 - 128",
+   "Purity": "> 98,0"
+  }
+ },
+ {
+  "code": "J - 304",
+  "name": "Hyphophosphorous Acid",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "RI": "1,390 - 1,394",
+   "SG": "( 20°C) 1,220 - 1,250",
+   "Purity": "50 - 52"
+  }
+ },
+ {
+  "code": "J - 306",
+  "name": "p-Benzoquinone",
+  "specs": {
+   "Appearance": "Yellow powder - Greenish powder",
+   "MP": "112 - 115",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "J - 307",
+  "name": "Tert Butyl Cathecol",
+  "specs": {
+   "Appearance": "Yellowish Prill - Brownish fill",
+   "MP": "Min 50"
+  }
+ },
+ {
+  "code": "J - 308",
+  "name": "Toluhydroquinone",
+  "specs": {
+   "Appearance": "White powder",
+   "MP": "124 - 128"
+  }
+ },
+ {
+  "code": "J - 309",
+  "name": "TEGOKAT 220",
+  "specs": {
+   "Appearance": "Clear colorless liq",
+   "Color": "Max 3",
+   "RI": "( 20°C) 1,464 - 1,468",
+   "SG": "( 20°C) 1,1 - 1,2",
+   "Other": "Content Tin 18,8 - 20"
+  }
+ },
+ {
+  "code": "K - 101",
+  "name": "Sodium Bicarbonat",
+  "specs": {
+   "Appearance": "White Powder",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "K - 102",
+  "name": "Ammonia",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Purity": "Min 20"
+  }
+ },
+ {
+  "code": "K - 103",
+  "name": "COIN BA",
+  "specs": {
+   "Appearance": "White crystal",
+   "pH": "( 10% solution in aquadest) 2 - 3",
+   "SG": "(Purity Pakai Sorgitol 2 gram)",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "K - 104",
+  "name": "Ammonium Bicarbonate",
+  "specs": {
+   "Appearance": "White powder",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "K - 105",
+  "name": "Sodium Acetate",
+  "specs": {
+   "Appearance": "White crystal",
+   "pH": "( 10% solution in aquadest) 8,0 - 9,5",
+   "MP": "57 - 63",
+   "Purity": "Min 98"
+  }
+ },
+ {
+  "code": "K - 106",
+  "name": "4-Methoxyphenol, Monomethylether of Hydro",
+  "specs": {
+   "Appearance": "White falkes",
+   "MP": "57 - 63",
+   "AO": "Boiling Point = 241 - 245"
+  }
+ },
+ {
+  "code": "K - 107",
+  "name": "Mono Sodium di Hydrogen Phospate",
+  "specs": {
+   "Appearance": "White powder",
+   "pH": "( 1% solution in aquadest) 4 - 4.5"
+  }
+ },
+ {
+  "code": "K - 108",
+  "name": "Di Sodium Hydrogen Phospate",
+  "specs": {
+   "Appearance": "White powder",
+   "pH": "( 1% solution in aquadest) 8 - 8,8"
+  }
+ },
+ {
+  "code": "K - 109",
+  "name": "Sodium Carbonate",
+  "specs": {
+   "Appearance": "White powder",
+   "Purity": "Min 98"
+  }
+ },
+ {
+  "code": "K - 110",
+  "name": "Sodium Formiate",
+  "specs": {
+   "Appearance": "White powder",
+   "Solid / NV": "Content Organic Subtance Max 3",
+   "Acid value": "Content Water Max 0.5",
+   "Purity": "Min 97,0"
+  }
+ },
+ {
+  "code": "K - 111",
+  "name": "BES AN-110",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 15",
+   "Acid value": "Amine Value = 720 - 760",
+   "MP": "Content Assay = Max 99.5",
+   "Other": "Moisture Max 0.2"
+  }
+ },
+ {
+  "code": "K - 201",
+  "name": "Sodium chloride",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "( 150°C, 15 minutes) Min 98"
+  }
+ },
+ {
+  "code": "Kode",
+  "name": "Nama",
+  "specs": {
+   "Appearance": "Appearance",
+   "Solid / NV": "Solid / NV",
+   "Visc": "Visc",
+   "pH": "pH",
+   "Color": "Color",
+   "Acid value": "Acid value",
+   "RI": "RI",
+   "SG": "SG",
+   "Purity": "Purity",
+   "IC": "IC"
+  }
+ },
+ {
+  "code": "L - 101",
+  "name": "Hydrogen Peroxide",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Purity": "Min 49"
+  }
+ },
+ {
+  "code": "L - 101",
+  "name": "HYPROX TM 500",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Purity": "Min 49"
+  }
+ },
+ {
+  "code": "L - 102",
+  "name": "Luperox H 70%",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "RI": "1.384 - 1.387",
+   "SG": "(20°C) 0.937 - 0.939",
+   "AO": "Max 12,5"
+  }
+ },
+ {
+  "code": "L - 102",
+  "name": "Trigonox A-W 70",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "0 - 20",
+   "RI": "1.384 - 1.387",
+   "SG": "(20°C) 0.937 - 0.939",
+   "AO": "12.25 - 12.61",
+   "Other": "Assay 69 - 71"
+  }
+ },
+ {
+  "code": "L - 103",
+  "name": "Tartaric Acyd",
+  "specs": {
+   "Appearance": "White crystal",
+   "Purity": "99,5 - 101,"
+  }
+ },
+ {
+  "code": "L - 106",
+  "name": "di Benzoyl Peroxide",
+  "specs": {
+   "Appearance": "White crystal",
+   "Purity": "73 - 75,5",
+   "AO": "Min 48"
+  }
+ },
+ {
+  "code": "L - 107",
+  "name": "Potasium Persulfate",
+  "specs": {
+   "Appearance": "White powder",
+   "Purity": "Min 99,0",
+   "AO": "Min 5,80"
+  }
+ },
+ {
+  "code": "L - 108",
+  "name": "Ammonium persulfate",
+  "specs": {
+   "Appearance": "White crystal - Greenish crystal",
+   "Purity": "Min 99,0",
+   "AO": "Min 6,90"
+  }
+ },
+ {
+  "code": "L - 109",
+  "name": "Sodium Persulfate",
+  "specs": {
+   "Appearance": "White crystal",
+   "Purity": "Min 99,0"
+  }
+ },
+ {
+  "code": "L - 110",
+  "name": "2,2,Azobis Isobutyro Nitrile",
+  "specs": {
+   "Appearance": "White needle crystal",
+   "MP": "100 - 103",
+   "Purity": "Min 99,0",
+   "Other": "Content water Max 0.3"
+  }
+ },
+ {
+  "code": "L - 112",
+  "name": "Perbutyl O",
+  "specs": {
+   "Appearance": "Clear Colorless Or Pale Yellow Liquid",
+   "Purity": "> 97"
+  }
+ },
+ {
+  "code": "L - 112",
+  "name": "T - Butyl Peroxy 2 Ethyl Hexanoate",
+  "specs": {
+   "Appearance": "Clear Colorless Or Pale Yellow Liquid",
+   "Purity": "48.5 - 50.4"
+  }
+ },
+ {
+  "code": "L - 206",
+  "name": "Ti PT",
+  "specs": {
+   "Appearance": "Pale yellow",
+   "Color": "max 100",
+   "SG": "0,95 - 0,97",
+   "Other": "Ti content = 16,5 - 16,9"
+  }
+ },
+ {
+  "code": "L - 218",
+  "name": "Sodium methylate 30%",
+  "specs": {
+   "Appearance": "Colorless - Slightly yellow",
+   "Color": "Max 50",
+   "RI": "0.97 - 0.99",
+   "SG": "Content water Max 0.20",
+   "MP": "Content NaOH Max 0.5",
+   "Purity": "Content Assay 29.5 - 31"
+  }
+ },
+ {
+  "code": "L - 301",
+  "name": "Methane Sulfonic Acid",
+  "specs": {
+   "Appearance": "C/C Liquid",
+   "Color": "max 10",
+   "Purity": "SpGr = 1,34 - 1,36",
+   "Other": "Msa ct = 70 ± 0.5"
+  }
+ },
+ {
+  "code": "L - 307",
+  "name": "Di-tert-Butyl Peroxyde",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Purity": "Min 98",
+   "AO": "Min 10.9"
+  }
+ },
+ {
+  "code": "L - 308",
+  "name": "Litharge (Pbo)",
+  "specs": {
+   "Appearance": "Yellow powder",
+   "Purity": "Min 98"
+  }
+ },
+ {
+  "code": "L - 310",
+  "name": "Tert-Butylperoxybenzoate",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "SG": "( 20°C) 1,037 - 1,044",
+   "Purity": "Min 98,0",
+   "AO": "Min 7,8"
+  }
+ },
+ {
+  "code": "L - 312",
+  "name": "LiOH Monohydrate",
+  "specs": {
+   "Appearance": "White crystal",
+   "Purity": "Min 56,0"
+  }
+ },
+ {
+  "code": "L - 316",
+  "name": "Potasium Hydroxide",
+  "specs": {
+   "Appearance": "White flakes",
+   "Purity": "Min 90,0"
+  }
+ },
+ {
+  "code": "L - 320",
+  "name": "Lithium Carbonate",
+  "specs": {
+   "Appearance": "White powder",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "L - 322",
+  "name": "Dibutyl Tin Dilaurate 10%",
+  "specs": {
+   "Appearance": "Slightly yellow liq",
+   "Color": "max 1",
+   "SG": "1,04 - 1,08",
+   "AO": "Content total Tin 18 - 19,2"
+  }
+ },
+ {
+  "code": "M - 005",
+  "name": "Acetone",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,355 - 1,360",
+   "SG": "(20°C) 0,790 - 0,793",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "M - 008",
+  "name": "Alcohol 95%",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,360 - 1,364",
+   "SG": "(20°C) 0,804 - 0,807",
+   "Purity": "Min 94"
+  }
+ },
+ {
+  "code": "M - 103",
+  "name": "Toluene",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 20",
+   "RI": "1,493 - 1,495",
+   "SG": "(20°C) 0,864 - 0,867",
+   "Other": "BP = 110 - 112"
+  }
+ },
+ {
+  "code": "M - 107",
+  "name": "Ethyl Acetate",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,369 - 1,372",
+   "SG": "(20°C) 0,899 - 0,902",
+   "Purity": "Min 99.5"
+  }
+ },
+ {
+  "code": "M - 109",
+  "name": "Iso Propyl Alcohol",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,373 - 1,377",
+   "SG": "(20°C) 0,783 - 0,787",
+   "Purity": "Min 99",
+   "Other": "Content Water Max 0,2"
+  }
+ },
+ {
+  "code": "M - 112",
+  "name": "Texanol / KYOWANOL M",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,440 - 1.443",
+   "SG": "(20°C) 0,945 - 0,955",
+   "Purity": "Min 98",
+   "Other": "Content Water Max 0,1"
+  }
+ },
+ {
+  "code": "M - 112 A",
+  "name": "Diethylene Glycol Mono Hexyl",
+  "specs": {
+   "Color": "Max 15",
+   "Acid value": "Content Acidity Max 0,010",
+   "RI": "Content DEHG Min 98",
+   "SG": "(25°C) 0,87 - 0,89",
+   "Other": "Content water Max 0,05"
+  }
+ },
+ {
+  "code": "M - 113",
+  "name": "AMP-95",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 30",
+   "RI": "1,440 - 1,445",
+   "SG": "(20°C) 0,940 - 0,946"
+  }
+ },
+ {
+  "code": "M - 117",
+  "name": "Solvenon PM",
+  "specs": {
+   "Appearance": "Bright & Clear",
+   "SG": "(20°C) 0,918 - 0,924",
+   "Other": "Content water Max 0,1"
+  }
+ },
+ {
+  "code": "M - 203",
+  "name": "n-Butyl Alcohol",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,395 - 1,398",
+   "SG": "(20°C) 0,808 - 0,810",
+   "Purity": "Min 99.7"
+  }
+ },
+ {
+  "code": "M - 301",
+  "name": "LAWS ex Pertamina",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Color": "Max 20",
+   "RI": "1.430 - 1.445",
+   "SG": "BP = 152 - 200",
+   "Other": "AP = 48 - 60"
+  }
+ },
+ {
+  "code": "M - 301",
+  "name": "White Spirit (SMT)",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Color": "Max 20",
+   "RI": "1,430 - 1,445",
+   "SG": "BP = 152 - 200",
+   "Other": "AP = 48 - 60"
+  }
+ },
+ {
+  "code": "M - 301 D",
+  "name": "DOVESOL 3040 ex Dover",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 20",
+   "Acid value": "BP = 152 - 200",
+   "SG": "(15°C) 0.7600 - 0.7900",
+   "Other": "AP = 54 - 58"
+  }
+ },
+ {
+  "code": "M - 301 D",
+  "name": "LAWS ex Indochem",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 20",
+   "Acid value": "BP = 152 - 200",
+   "SG": "(15°C) 0.7600 - 0.7900",
+   "Other": "AP = 54 - 58"
+  }
+ },
+ {
+  "code": "M - 301 P",
+  "name": "Pertasol CB",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 20",
+   "RI": "1,425 - 1,430",
+   "Other": "AP = 42 - 52"
+  }
+ },
+ {
+  "code": "M - 302",
+  "name": "SM-40,Spesol",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Color": "Max 90",
+   "RI": "1,440 - 1,443",
+   "Other": "AP = 55 - 65"
+  }
+ },
+ {
+  "code": "M - 303",
+  "name": "Methanol",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,327 - 1,331",
+   "SG": "0,790 - 0,794",
+   "Other": "Content water Max 0,1"
+  }
+ },
+ {
+  "code": "M - 304",
+  "name": "Xylene",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 20",
+   "RI": "1,490 - 1,496",
+   "SG": "0,862 - 0,867"
+  }
+ },
+ {
+  "code": "M - 306",
+  "name": "Iso Butanol",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,393 - 1,395",
+   "SG": "(20°C) 0,800 - 0,804",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "M - 310",
+  "name": "Methyl Ethyl Ketone",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,373 - 1,377",
+   "SG": "(20°C) 0,803 - 0,807",
+   "Purity": "Min 99.5"
+  }
+ },
+ {
+  "code": "M - 311",
+  "name": "Butyl Cellosolve",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,416 - 1,419",
+   "SG": "(20°C) 0,899 - 0,903",
+   "Purity": "Min 99",
+   "Other": "Content water Max 0,1"
+  }
+ },
+ {
+  "code": "M - 312",
+  "name": "Methyl Isobutyl Ketone",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "BP = 114 - 117",
+   "SG": "(20°C) 0,800 - 0,804",
+   "Purity": "Min 99",
+   "Other": "Content water Max 0,1"
+  }
+ },
+ {
+  "code": "M - 314",
+  "name": "Pegasol 150",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,510 - 1,515",
+   "SG": "0,885 - 0,890"
+  }
+ },
+ {
+  "code": "M - 315",
+  "name": "Cellosolve Acetate",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,402 - 1,405",
+   "SG": "0,972 - 0,976"
+  }
+ },
+ {
+  "code": "M - 317",
+  "name": "Pentazol 10A",
+  "specs": {
+   "Appearance": "Clear & Colorless",
+   "Color": "Max 40",
+   "SG": "0,830 - 0,850",
+   "Other": "BP = 120 - 140"
+  }
+ },
+ {
+  "code": "M - 318",
+  "name": "n-Butyl Acetate",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,380 - 1,400",
+   "SG": "0,870 - 0,890",
+   "Purity": "Min 99,5"
+  }
+ },
+ {
+  "code": "M - 319",
+  "name": "Pegasol 100",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1,495 - 1,500",
+   "SG": "0,870 - 0,875",
+   "Other": "Content Aromatic Min 98.5"
+  }
+ },
+ {
+  "code": "M - 319",
+  "name": "Shellsol A100",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1.495 - 1500",
+   "SG": "0.870 - 0.875",
+   "Other": "Content Aromatic Min 98.5"
+  }
+ },
+ {
+  "code": "M - 319",
+  "name": "Solvent Naphtha light",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "RI": "1.495 - 1500",
+   "SG": "0.870 - 0.875",
+   "Other": "Content Aromatic Min 98.5"
+  }
+ },
+ {
+  "code": "M - 320",
+  "name": "Pentazol 10HP",
+  "specs": {
+   "Appearance": "Clear & Clean",
+   "Color": "Max 40",
+   "SG": "0,820 - 0,850"
+  }
+ },
+ {
+  "code": "M - 322",
+  "name": "Butyl Carbytol",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "SG": "0,945 - 0,955",
+   "Other": "Content Water Max 0.5"
+  }
+ },
+ {
+  "code": "M - 324",
+  "name": "MPA",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "SG": "0,966 - 0,970",
+   "Other": "BP = 144 - 146"
+  }
+ },
+ {
+  "code": "M - 324",
+  "name": "Ultrasol RX 06",
+  "specs": {
+   "Appearance": "clear yellowish",
+   "Color": "max 40",
+   "SG": "Report"
+  }
+ },
+ {
+  "code": "M - 326",
+  "name": "Methylene Chloride",
+  "specs": {
+   "Appearance": "Clear colorless liquid",
+   "Color": "Max 10",
+   "SG": "1,325 - 1,327",
+   "Other": "Content Water Max 0.02"
+  }
+ },
+ {
+  "code": "N - 101",
+  "name": "Kathon LXE",
+  "specs": {
+   "Appearance": "Clear light blue to green liq",
+   "pH": "3.0 - 5.0"
+  }
+ },
+ {
+  "code": "N - 101",
+  "name": "Mergal K6N",
+  "specs": {
+   "Appearance": "Clear, Yellowish Liq",
+   "pH": "3,0 - 6,0",
+   "RI": "1,350 - 1,360",
+   "SG": "(20°C) 1,040 - 1,060"
+  }
+ },
+ {
+  "code": "N - 101",
+  "name": "Rocima GT",
+  "specs": {
+   "Appearance": "Clear, Yellowish Liq",
+   "pH": "4.5 - 7.5",
+   "RI": "1.387 - 1.405",
+   "SG": "(20°C) 0.990 - 1.030"
+  }
+ },
+ {
+  "code": "N - 101",
+  "name": "Vincoside CMI 1.5",
+  "specs": {
+   "Appearance": "Clear to clear",
+   "Solid / NV": "Ct mit = 0.35 - 0.45",
+   "pH": "2.0 - 4.0",
+   "SG": "(20°C) 1.020 - 1.048",
+   "Other": "Ct cit = 1.10 - 1.25"
+  }
+ },
+ {
+  "code": "N - 103",
+  "name": "ACTICIDE DB-20",
+  "specs": {
+   "Appearance": "Clear Pale Yellow Liquid",
+   "RI": "1,4335 - 1,4380",
+   "Other": "Odor = Mild"
+  }
+ },
+ {
+  "code": "N - 103",
+  "name": "Biox PS09",
+  "specs": {
+   "Appearance": "Clear to Amber Liquid",
+   "pH": "max 5",
+   "SG": "1,0 - 1,06",
+   "Purity": "Solubility in water = clear"
+  }
+ },
+ {
+  "code": "N - 103",
+  "name": "Dowicil QK-20",
+  "specs": {
+   "Appearance": "Clear to Amber Liquid",
+   "Solid / NV": "% Active Ingredient = 20",
+   "SG": "1.24 - 1.27",
+   "Purity": "Odor = Low, Midly antiseptic"
+  }
+ },
+ {
+  "code": "N - 104",
+  "name": "Formaline",
+  "specs": {
+   "Appearance": "Clear Colorless Liq",
+   "pH": "3 - 5",
+   "Purity": "36 - 38"
+  }
+ },
+ {
+  "code": "N - 107",
+  "name": "Acticide MBS/ Coatpro 457",
+  "specs": {
+   "Appearance": "Yellow liquid",
+   "pH": "(20°C) 8,0 - 9,5",
+   "RI": "1,346 - 1,351",
+   "SG": "(20°C) 1,020 - 1,040"
+  }
+ },
+ {
+  "code": "N - 107",
+  "name": "Bioban 555",
+  "specs": {
+   "Appearance": "Clear Liquid slight green-blue",
+   "pH": "(30°C) 1.0 - 4.0"
+  }
+ },
+ {
+  "code": "N - 107",
+  "name": "Mergal K 10 N",
+  "specs": {
+   "Appearance": "Clear, light brown to dark brown liquid",
+   "RI": "1.360 - 1.367",
+   "SG": "(20°C) 1.030 - 1.060",
+   "Other": "Color (gardner ) Max 6"
+  }
+ },
+ {
+  "code": "N - 107",
+  "name": "Preventol BM5/Surcocide BM5",
+  "specs": {
+   "Appearance": "Clear to Slightly yellow transparent",
+   "Solid / NV": "color < 2",
+   "pH": "8 - 9",
+   "SG": "1.020 ± 0.020"
+  }
+ },
+ {
+  "code": "N - 107",
+  "name": "Rocima MbX",
+  "specs": {
+   "Appearance": "Clear colorless yellow liquid",
+   "pH": "8.5 - 9.5",
+   "RI": "(20°C) 1.340-1.360",
+   "Other": "Color Max 3"
+  }
+ },
+ {
+  "code": "N - 108",
+  "name": "Acticide HF/ Coatpro 676",
+  "specs": {
+   "Appearance": "Yellow liquid",
+   "pH": "(20°C) 2 - 3",
+   "RI": "(20°C) 1.3460 - 1.3510",
+   "SG": "(20°C) 1.020 - 1.040"
+  }
+ },
+ {
+  "code": "N - 108",
+  "name": "Defros CN-25",
+  "specs": {
+   "Appearance": "Clear colorless to light yellow liquid",
+   "pH": "(20°C) 2 - 4",
+   "SG": "(20°C) 1.035 - 1.055",
+   "Other": "Active Ingredient 2.50 - 3.0"
+  }
+ },
+ {
+  "code": "N - 108",
+  "name": "Pawmetol DF-35",
+  "specs": {
+   "Appearance": "Colorless - Yellowish liquid",
+   "Visc": "Flash Point Max 1000",
+   "RI": "(20°C) 1.396 - 1.403",
+   "SG": "(20°C) 1.134 - 1.146",
+   "Other": "Boiling Point 1000 - 1000"
+  }
+ },
+ {
+  "code": "N - 108",
+  "name": "Rocima 623 Biocode",
+  "specs": {
+   "Appearance": "Colorless to bluish - Clear liquid",
+   "Visc": "(20°C) 1-5",
+   "pH": "(20°C) 3 - 6",
+   "RI": "(20°C) 1.338 - 1.348",
+   "SG": "(20°C) 1.019 - 1.030"
+  }
+ },
+ {
+  "code": "N - 108",
+  "name": "Vincode Eco 26",
+  "specs": {
+   "Appearance": "Colorless tp light yellow/green liquid",
+   "pH": "(20°C) 2 - 5"
+  }
+ },
+ {
+  "code": "N - 109",
+  "name": "Nipacide BIT 20",
+  "specs": {
+   "Appearance": "Clear beige - Brown liquid",
+   "Visc": "(0.1 % in water) 8 - 9"
+  }
+ },
+ {
+  "code": "N - 109",
+  "name": "Preventol BIT20N /Surcocide B-20",
+  "specs": {
+   "Appearance": "Clear beige - Brown liquid",
+   "Visc": "(0.1 % in water) 12 - 13",
+   "SG": "1.180 - 1.240"
+  }
+ },
+ {
+  "code": "N - 111",
+  "name": "Acticide OTW",
+  "specs": {
+   "Appearance": "White - Pale yellow liquid",
+   "pH": "4,00 - 7,00",
+   "Purity": "Solubility in water = insolubility"
+  }
+ },
+ {
+  "code": "O - 101",
+  "name": "Taevalon 706 K",
+  "specs": {
+   "Appearance": "Milky white emulsion",
+   "Solid / NV": "(150°C, 15 minutes) Min 54,5",
+   "Visc": "(RVT 4, 20 rpm, 25°C) 4500 - 5800",
+   "pH": "4.0 - 5.5"
+  }
+ },
+ {
+  "code": "O - 101 B",
+  "name": "Celvolit 149",
+  "specs": {
+   "Appearance": "Milky white emulsion",
+   "Solid / NV": "(150°C, 15 minutes) 54,5 - 56,5",
+   "Visc": "(RVT 4, 20 rpm, 25°C) 3200 - 4400",
+   "pH": "4,0 - 5,0"
+  }
+ },
+ {
+  "code": "O - 105",
+  "name": "Styronal DD 719 AP",
+  "specs": {
+   "Appearance": "Milky white emulsion",
+   "Visc": "(LVT 1, 30 rpm, 23°C) 40 - 150",
+   "pH": "6,0 - 7,0",
+   "RI": "(Content water 1.5 gr ; 140 oC ; 30 min) 49 -51"
+  }
+ },
+ {
+  "code": "O - 109",
+  "name": "Vinnapas EP 701",
+  "specs": {
+   "Appearance": "Milky white emulsion",
+   "Solid / NV": "(150°C, 15 minutes) min. 54.5",
+   "Visc": "(RVT 4, 100 rpm, 25°C) 200 - 1000",
+   "pH": "4 - 6"
+  }
+ },
+ {
+  "code": "O - 110",
+  "name": "Bayhydrol UH-2864",
+  "specs": {
+   "Appearance": "Milky White",
+   "Solid / NV": "57 - 61",
+   "Visc": "(LVT 2/60) 150 - 350",
+   "pH": "6 - 8.5"
+  }
+ },
+ {
+  "code": "P - 103",
+  "name": "Calcium Carbonate BT 100-250",
+  "specs": {
+   "Appearance": "white powder",
+   "Purity": "Min 96.5"
+  }
+ },
+ {
+  "code": "P - 113",
+  "name": "Rutile 900 ex Dufont",
+  "specs": {
+   "Appearance": "white powder"
+  }
+ },
+ {
+  "code": "P - 313",
+  "name": "Titanium Dioxide R-900",
+  "specs": {
+   "Appearance": "white powder"
+  }
+ },
+ {
+  "code": "P - 314",
+  "name": "Zinc Oxide",
+  "specs": {
+   "Appearance": "white powder"
+  }
+ },
+ {
+  "code": "Q - 105",
+  "name": "Castar Oil",
+  "specs": {
+   "Appearance": "Clear,Colorless - Yellowish oil",
+   "Visc": "(25°C) U - V",
+   "Color": "Max 50",
+   "Acid value": "Max 1.99",
+   "SG": "Content Water Max 0.35",
+   "Purity": "Content Free Fatty Acid Max 1"
+  }
+ },
+ {
+  "code": "Q - 105",
+  "name": "White Oil Grade A",
+  "specs": {
+   "Appearance": "Colorless - Yellowish Oil",
+   "Visc": "LVT 1, 60 rpm, 40°C Max 15",
+   "Color": "Max 50",
+   "SG": "(20°C) 0.840 - 0.890"
+  }
+ },
+ {
+  "code": "Q - 106",
+  "name": "Tri Acetin",
+  "specs": {
+   "Appearance": "Colorless - Yellowish Oil",
+   "Color": "Max 15",
+   "RI": "(25°C) 1,430 - 1,435",
+   "SG": "(25°C) 1,154 - 1,164"
+  }
+ },
+ {
+  "code": "Q - 107",
+  "name": "Sariol W 80",
+  "specs": {
+   "Appearance": "Clear & clean liq",
+   "Visc": "LVT 1, 60 rpm, 40°C Max 20",
+   "Color": "Max 50",
+   "SG": "(20°C) 0,840 - 0,890"
+  }
+ },
+ {
+  "code": "Q - 107",
+  "name": "White Oil Grade A no.15",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Visc": "LVT 1, 60 rpm, 40°C Max 20",
+   "Color": "Max 50",
+   "SG": "(20°C) 0,840 - 0,890"
+  }
+ },
+ {
+  "code": "Q - 152",
+  "name": "Cereclor AS52",
+  "specs": {
+   "Appearance": "Clear Pale Yellow liq",
+   "Visc": "L4/60 rpm, 25°C (1000 - 1500)",
+   "pH": "Min 6",
+   "Color": "Max 100",
+   "Acid value": "Max 0,1",
+   "SG": "(25°C) 1,200 - 1,270"
+  }
+ },
+ {
+  "code": "Q - 152",
+  "name": "Cereclor S52",
+  "specs": {
+   "Appearance": "Clear Pale Yellow liq",
+   "Visc": "L4/60 rpm, 25°C (1000 - 1500)",
+   "pH": "Min 6",
+   "Color": "Max 100",
+   "Acid value": "Max 0,1",
+   "SG": "(25°C) 1,200 - 1,270"
+  }
+ },
+ {
+  "code": "Q - 152",
+  "name": "Clorinated Paraffin 52",
+  "specs": {
+   "Appearance": "Clear Pale Yellow liq",
+   "Visc": "L4/60 rpm, 25°C (1000 - 1500)",
+   "pH": "Min 6",
+   "Color": "Max 100",
+   "Acid value": "Max 0,1",
+   "SG": "(25°C) 1,200 - 1,270"
+  }
+ },
+ {
+  "code": "Q - 152",
+  "name": "Plast Oil,",
+  "specs": {
+   "Appearance": "Clear Pale Yellow liq",
+   "Visc": "L4/60 rpm, 25°C (1000 - 1500)",
+   "pH": "Min 6",
+   "Color": "Max 100",
+   "Acid value": "Max 0,1",
+   "SG": "(25°C) 1,200 - 1,270"
+  }
+ },
+ {
+  "code": "Q - 152",
+  "name": "Plastoil 152",
+  "specs": {
+   "Appearance": "Clear Pale Yellow liq",
+   "Visc": "L4/60 rpm, 25°C (1000 - 1500)",
+   "pH": "Min 6",
+   "Color": "Max 100",
+   "Acid value": "Max 0,1",
+   "SG": "(25°C) 1,200 - 1,270"
+  }
+ },
+ {
+  "code": "Q - 211",
+  "name": "RBD Palm Stearin",
+  "specs": {
+   "Appearance": "Clear, Yellowish Oil",
+   "Visc": "Content Moisture Max 0.10",
+   "Color Heating": "Content Free Fatty Acid Max 0.2",
+   "Purity": "Iodine Value Min 33"
+  }
+ },
+ {
+  "code": "Q - 212",
+  "name": "RBD Palm carnel oilen",
+  "specs": {
+   "Appearance": "Clear, Yellowish - Yellow Oil",
+   "Visc": "Content Moisture Max 0.10",
+   "Color Heating": "Content Free Fatty Acid Max 0.10",
+   "Purity": "Iodine Value Min 23"
+  }
+ },
+ {
+  "code": "Q - 214",
+  "name": "waste vegetable",
+  "specs": {
+   "Color Heating": "Content Free Fatty Acid Max 1",
+   "Other": "mois = max 1.0"
+  }
+ },
+ {
+  "code": "Q - 215",
+  "name": "Palm oilen bulk",
+  "specs": {
+   "Appearance": "clear yellowish",
+   "Visc": "Content Water Max 0.10",
+   "Color": "Max 5",
+   "SG": "IV= min 56",
+   "Purity": "FF= max 0.10"
+  }
+ },
+ {
+  "code": "Q - 216",
+  "name": "Crude palm oil",
+  "specs": {
+   "Appearance": "soliditied liq",
+   "Visc": "Content Free Fatty Acid Max 5",
+   "Color Heating": "Content Moisture Max 0.5"
+  }
+ },
+ {
+  "code": "Q - 301",
+  "name": "RBD Palm Stearin, Soyabean Oil",
+  "specs": {
+   "Appearance": "yellow oil",
+   "Visc": "SV = 170 - 210",
+   "Color": "Max 3",
+   "Acid value": "max 0,40",
+   "Purity": "IV = 120 - 140"
+  }
+ },
+ {
+  "code": "Q - 302",
+  "name": "Modified Linseed Oil",
+  "specs": {
+   "Appearance": "yellow oil",
+   "Visc": "SV = 180 - 200",
+   "Color": "Max 4",
+   "Acid value": "Max 0.40",
+   "Other": "IV min 160"
+  }
+ },
+ {
+  "code": "Q - 303",
+  "name": "Coconut Oil",
+  "specs": {
+   "Appearance": "yellow oil",
+   "Visc": "SV = 250 - 270",
+   "pH": "260°C / 30mnt",
+   "Color": "Max 90",
+   "Color Heating": "max 150",
+   "Acid value": "Max 0.40",
+   "Other": "IV max 13,0"
+  }
+ },
+ {
+  "code": "Q - 306",
+  "name": "Tung Oil",
+  "specs": {
+   "Appearance": "brown oil",
+   "Color": "Max 10",
+   "Acid value": "Max 10",
+   "Purity": "SV = 180 - 200"
+  }
+ },
+ {
+  "code": "Q - 308",
+  "name": "RBD Palm OIL",
+  "specs": {
+   "Appearance": "clear yellowish",
+   "Color": "Max 4",
+   "Color Heating": "CP Max 7",
+   "RI": "wt max 0,1",
+   "SG": "FF Max 0,1",
+   "Other": "IV min 58"
+  }
+ },
+ {
+  "code": "Q - 308 B",
+  "name": "RBD Palm Oelin",
+  "specs": {
+   "Appearance": "yellow oil",
+   "Color": "Max 4",
+   "Color Heating": "CP Max 12",
+   "RI": "IV Min 56",
+   "SG": "FF Max 0,1",
+   "Other": "water max 0,10"
+  }
+ },
+ {
+  "code": "Q - 308 C",
+  "name": "Crude Palm Kernel Oil",
+  "specs": {
+   "Appearance": "Clear Brownish Oil",
+   "Visc": "Cloud Point Max 12",
+   "Color": "Max 7",
+   "Color Heating": "Content Free Fatty Acid Max 2",
+   "SG": "Water Ct Max 0.2",
+   "Other": "IV min 40"
+  }
+ },
+ {
+  "code": "Q - 310",
+  "name": "OUS 108",
+  "specs": {
+   "Appearance": "yellow oil",
+   "Color": "Max 5",
+   "Acid value": "180 - 200",
+   "SG": "IV 120 - 140"
+  }
+ },
+ {
+  "code": "Q - 311",
+  "name": "RBD Minyak Kapuk",
+  "specs": {
+   "Appearance": "brown oil",
+   "Color": "Max 10",
+   "Acid value": "Max 12",
+   "Purity": "IV = 100 - 120"
+  }
+ },
+ {
+  "code": "R - 104",
+  "name": "Skyprene Y 30 H",
+  "specs": {
+   "Appearance": "yellowish chips",
+   "Solid / NV": "4500 - 4900 (LVT 4/60, 12 % in Toluen)"
+  }
+ },
+ {
+  "code": "R - 116",
+  "name": "Dertophene 1510",
+  "specs": {
+   "Appearance": "yellowish crystal",
+   "Color": "max 7",
+   "Acid value": "max 10",
+   "purity": "MP = 130 - 140"
+  }
+ },
+ {
+  "code": "R - 140",
+  "name": "Wetlink 78",
+  "specs": {
+   "Appearance": "clear colorless",
+   "Color": "max 100",
+   "SG": "0,977 - 0,982",
+   "purity": "min 97"
+  }
+ },
+ {
+  "code": "R - 301",
+  "name": "Paraformaldehyde",
+  "specs": {
+   "Appearance": "white prills",
+   "pH": "Ph (10 % Solution in aquadest) Min 4",
+   "purity": "91 - 93"
+  }
+ },
+ {
+  "code": "R - 301 B",
+  "name": "Paraformaldehyde Lie chang",
+  "specs": {
+   "Appearance": "white prills",
+   "pH": "> 4",
+   "purity": "90 - 93"
+  }
+ },
+ {
+  "code": "R - 302",
+  "name": "Petrosin",
+  "specs": {
+   "Appearance": "yellow pellet",
+   "Color": "max 8",
+   "Acid value": "max 1"
+  }
+ },
+ {
+  "code": "R - 303",
+  "name": "GUM ROSIN",
+  "specs": {
+   "Appearance": "yellow pellet",
+   "Color": "Max 8",
+   "Acid value": "180 - 200"
+  }
+ },
+ {
+  "code": "R - 323",
+  "name": "Kolon CKA 1636, DAP 1006",
+  "specs": {
+   "Appearance": "yellow lump",
+   "Color": "50% M-103 max 4"
+  }
+ },
+ {
+  "code": "R - 364",
+  "name": "Epoxy Resin DER 663 EU",
+  "specs": {
+   "Appearance": "light yellow pellet"
+  }
+ },
+ {
+  "code": "R - 364 B",
+  "name": "Epoxy Resin DER 663 EU",
+  "specs": {
+   "Appearance": "light yellow pellet"
+  }
+ },
+ {
+  "code": "R - 365",
+  "name": "YD 128",
+  "specs": {
+   "Appearance": "clear yellowish",
+   "Visc": "11000 - 15000"
+  }
+ },
+ {
+  "code": "R - 366",
+  "name": "LER 4050",
+  "specs": {
+   "Appearance": "White - Yellowish Solid",
+   "Solid / NV": "Visc (40% Solution in Butyl Cellosol) 250 - 300",
+   "Color": "Color (40% Solution in Butyl Cellosol) Max 2",
+   "MP": "(25°C) 82 - 90"
+  }
+ },
+ {
+  "code": "R - 366",
+  "name": "YD 014",
+  "specs": {
+   "Appearance": "White - Yellowish Solid",
+   "Solid / NV": "Visc (40% Solution in Butyl Cellosol) 250 - 300 (L2/30)",
+   "Color": "Color (40% Solution in Butyl Cellosol) Max 2",
+   "MP": "(25°C) 82 - 90"
+  }
+ },
+ {
+  "code": "R - 366 B",
+  "name": "NPES-904",
+  "specs": {
+   "Appearance": "yellowish solid",
+   "Visc": "250 - 300",
+   "Color": "max 2",
+   "MP": "82 - 90"
+  }
+ },
+ {
+  "code": "R - 367",
+  "name": "LER-7050",
+  "specs": {
+   "Appearance": "light yellow pellet",
+   "Visc": "U - W",
+   "Color": "max 2"
+  }
+ },
+ {
+  "code": "R - 368",
+  "name": "R - 368",
+  "specs": {
+   "Appearance": "prill / breads",
+   "Visc": "300 - 450"
+  }
+ },
+ {
+  "code": "R - 370",
+  "name": "Desmodur L 75",
+  "specs": {
+   "Appearance": "clear & clean",
+   "Solid / NV": "(105 °C,10m) 73 - 77",
+   "Visc": "(25 °C L4/60) 1000 - 2000",
+   "Color": "Max 1",
+   "RI": "Nco (75% Ethyl Acetate ) = 12.9 - 13.7"
+  }
+ },
+ {
+  "code": "R - 370 C",
+  "name": "R - 370 C",
+  "specs": {
+   "Appearance": "clear & clean",
+   "Solid / NV": "(150 °C,15m) 73 - 77",
+   "Visc": "(25 °C L4/60) 1000 - 2000",
+   "Color": "Max 1",
+   "Acid value": "Nco (75% solid) = 12,9 - 13,7",
+   "purity": "solvent ethyl acetate"
+  }
+ },
+ {
+  "code": "R - 382",
+  "name": "Sylres SY 231",
+  "specs": {
+   "Appearance": "slightly",
+   "Visc": "(25 °C L2/60) 100 - 200",
+   "RI": "1,500 - 1,505",
+   "SG": "1,120 - 1,150",
+   "MP": "content 1,5 g/3 hours/135°C max 98"
+  }
+ },
+ {
+  "code": "R - 382 IC",
+  "name": "R 382 IC",
+  "specs": {
+   "Appearance": "clear - water white",
+   "Visc": "300 - 600",
+   "SG": "1,130 - 1,150"
+  }
+ },
+ {
+  "code": "R - 383",
+  "name": "Bisphenol A",
+  "specs": {
+   "Appearance": "crystallized flakes",
+   "Color": "max 10",
+   "MP": "154 - 157",
+   "purity": "> 99,0"
+  }
+ },
+ {
+  "code": "R - 391",
+  "name": "Bostik LF455",
+  "specs": {
+   "Appearance": "clear and clean",
+   "Solid / NV": "(105 °C,3 jam, 1 gr) min 99",
+   "Visc": "(25 °C L3/30) 2000 - 3000",
+   "Color": "pale yellow",
+   "Acid value": "NCO Content 16-18%"
+  }
+ },
+ {
+  "code": "R - 391 A",
+  "name": "KANGDA WD 811A",
+  "specs": {
+   "Appearance": "clear and clean",
+   "Visc": "(25 °C L3/30) <2000",
+   "Color": "pale yellow",
+   "Acid value": "NCO Content 16-18%"
+  }
+ },
+ {
+  "code": "S - 101",
+  "name": "Igepal CO 630",
+  "specs": {
+   "Appearance": "Clear to s.hazy liquid",
+   "Solid / NV": "Cloud Point ( 1% sol. ) : 52 - 56",
+   "Color": "Max 50",
+   "Other": "Moisture = Max 0.5"
+  }
+ },
+ {
+  "code": "S - 103",
+  "name": "Disponil AFX 5060",
+  "specs": {
+   "Appearance": "Clear yellowish",
+   "Solid / NV": "( 120 °C 60 minutes ), % : 60 ± 1",
+   "pH": "6,0 - 7.5",
+   "MP": "Cloud Point ( 1 g in 99g of a 10% ic sodium chloride - solution ) 73 - 77"
+  }
+ },
+ {
+  "code": "S - 103",
+  "name": "Igepal CO 970",
+  "specs": {
+   "Appearance": "Off white waxy solid",
+   "Visc": "( 70% Sol, 30 °C LVT 2, 60 Rpm ) 600 - 750",
+   "Color": "( 70 % sol ) : Max 100",
+   "MP": "Moisture ( Karl Fisher ) ,% = Max 0.5"
+  }
+ },
+ {
+  "code": "S - 104",
+  "name": "Geropon ACR-9",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 30 ± 1",
+   "pH": "(10 % Solution in aquadest) : 5 - 6"
+  }
+ },
+ {
+  "code": "S - 104",
+  "name": "Geropon SBN 103-W",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 30 ± 1",
+   "pH": "(10 % Solution in aquadest) : 5 - 6"
+  }
+ },
+ {
+  "code": "S - 105",
+  "name": "DC - 399/ Dow corning DC 399 / Dowsil 399",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "pH": "( 0.5% sol. ) : 7.0 - 7.4",
+   "Color": "Max 500",
+   "SG": "SG ( 25 °C ) 1.110 - 1.125"
+  }
+ },
+ {
+  "code": "S - 105",
+  "name": "Victawet 12",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "pH": "( 0.5% sol. ) : 7.0 - 7.4",
+   "Color": "Max 500",
+   "SG": "SG ( 25 °C ) 1.110 - 1.125"
+  }
+ },
+ {
+  "code": "S - 106",
+  "name": "Sodium Vinyl Sulphonate 30 %",
+  "specs": {
+   "Appearance": "Yellow to light brown liquid",
+   "Solid / NV": "Sodium Vinlysulphonate Content, % = 9 - 10",
+   "pH": "11 - 13"
+  }
+ },
+ {
+  "code": "S - 106",
+  "name": "SodVinyl Sulphonate 25 % (Ex Biota)",
+  "specs": {
+   "Appearance": "pale yellow liquid",
+   "Solid / NV": "Sodium Vinlysulphonate Content, % = 24.5 - 25.5",
+   "pH": "9.0 - 12",
+   "Color": "Max 300"
+  }
+ },
+ {
+  "code": "S - 106",
+  "name": "SodVinyl Sulphonate 25 % / BES SVS",
+  "specs": {
+   "Appearance": "Yellow to light brown liquid",
+   "Solid / NV": "Sodium Vinlysulphonate Content, % = 24,5 - 25,5",
+   "pH": "9.0 - 10.0",
+   "Color": "Max 300"
+  }
+ },
+ {
+  "code": "S - 106",
+  "name": "Tamol VS",
+  "specs": {
+   "Appearance": "Clear, yellowish liquid",
+   "Solid / NV": "Vinlysulphonic acid sodium, % 25 ± 0.5",
+   "pH": "11 - 13",
+   "SG": "( 23 °C ), g/cm³ = 1.20 - 1.24"
+  }
+ },
+ {
+  "code": "S - 107",
+  "name": "Emal 24 D",
+  "specs": {
+   "Appearance": "Light yellow liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 31 - 33",
+   "Visc": "( LVT # 2/60 rpm, 30 °C ), cPs : 300 - 500",
+   "pH": "7.0 - 8.0",
+   "Color": "Max 100"
+  }
+ },
+ {
+  "code": "S - 107",
+  "name": "Texapon K 12 RI / Disponil SLS 103 IN",
+  "specs": {
+   "Appearance": "Clear & clean liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 30 ± 1",
+   "Visc": "( LVT # 2/30 rpm, 25 °C ), cPs : 700 - 1500",
+   "pH": "(10 % Solution in aquadest) : 7 - 9",
+   "SG": "Sodium Sulphated, % Max 1",
+   "AO": "Anionic sufactant, % Min 28"
+  }
+ },
+ {
+  "code": "S - 107 P",
+  "name": "Masphate SLS 94P",
+  "specs": {
+   "Appearance": "White powder - white heedless to off",
+   "Solid / NV": "(150 °C, 15 min ), % : >94",
+   "pH": "(1 % Solution in aquadest) : 8,5 - 10",
+   "Color": "(5 % Solution in aquadest) <20"
+  }
+ },
+ {
+  "code": "S - 108",
+  "name": "Tamol 731",
+  "specs": {
+   "Appearance": "Clear pale yellow liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 24 - 26",
+   "Visc": "( 25 °C ) : Max F",
+   "pH": "(10 % Solution in aquadest) : 9.5 - 10.5",
+   "SG": "( 25 °C ) 1.102 - 1.106"
+  }
+ },
+ {
+  "code": "S - 109",
+  "name": "Servo Brillant Olie Baz 75 / Nuvis Bez 75 / Dapro Bez 75",
+  "specs": {
+   "Appearance": "Clear Liquid - Brownish",
+   "Solid / NV": "(150 °C, 15 min ), % : 77 - 78",
+   "pH": "( 10 % in Water ) : 6,5 - 7,5"
+  }
+ },
+ {
+  "code": "S - 110",
+  "name": "Disponil MGS 65 IS, Disponil MGS 65",
+  "specs": {
+   "Appearance": "Clear, Slightly yellowish liquid",
+   "Solid / NV": "(120 °C, 60 min ), % : 42,5 - 45,5",
+   "pH": "(10 % Solution in aquadest) : 7,00 - 8,50"
+  }
+ },
+ {
+  "code": "S - 110 A",
+  "name": "Disponil FES 61",
+  "specs": {
+   "Appearance": "Clear, Slightly yellowish liquid",
+   "Solid / NV": "(120 °C, 60 min ), % : 31 - 33",
+   "pH": "(10 % Solution in aquadest) : 7.5 - 8.5"
+  }
+ },
+ {
+  "code": "S - 110 B",
+  "name": "Abex VA - 50",
+  "specs": {
+   "Appearance": "yellowish liq",
+   "Solid / NV": "(120 °C, 60 min ), % : 45.5 - 47.5",
+   "pH": "(10 % solid ) : 7.5 - 8.5",
+   "Color": "MAX 1"
+  }
+ },
+ {
+  "code": "S - 111",
+  "name": "Polystrep B11 Ammonium Lauryl Sulfat",
+  "specs": {
+   "Appearance": "Clear / Clean Yellowish Liq",
+   "Solid / NV": "( 105°C, 2 hours ), % : 59 - 62",
+   "pH": "(10 % solution) : 6,5 - 7,5",
+   "Color": "Max 1,0"
+  }
+ },
+ {
+  "code": "S - 111",
+  "name": "Rhodapex CO 436/Innosurf FES 580 M/Polystep B11",
+  "specs": {
+   "Appearance": "C/C to yellowish liquid",
+   "Solid / NV": "( 105°C, 2 hours ), % : 60 - 64",
+   "pH": "(10 % solution) : 6,5 - 7,5",
+   "Color": "Max 1"
+  }
+ },
+ {
+  "code": "S - 111 B",
+  "name": "Calfoam EA-703",
+  "specs": {
+   "Appearance": "Colorless to off-white hazy liquid",
+   "Solid / NV": "( 105 °C, 2 hours ), % : 60 - 70",
+   "pH": "( 4% sol ) : 6 - 7"
+  }
+ },
+ {
+  "code": "S - 112",
+  "name": "Dehydrophen 100",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Solid / NV": "Min 99.5",
+   "Visc": "Cloud point ( 1% sol ) °C : 60 - 65",
+   "pH": "( 1 % sol ) : 6.0 - 7.5",
+   "Color": "Max 50",
+   "MP": "Hydroxyl Value ( mg KOH / g ) 84 - 91",
+   "Other": "Water Conten Max 0,5"
+  }
+ },
+ {
+  "code": "S - 112",
+  "name": "Marlophen NP10 / Tergitol NP 10 / Newcol 10 M",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Solid / NV": "Cloud point ( 1 % sol ) °C : 62 - 72",
+   "pH": "( 2 % sol ) : 5- 7",
+   "Color": "Max 30",
+   "Other": "Water Conten Max 0,5"
+  }
+ },
+ {
+  "code": "S - 112",
+  "name": "NP - 10",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Solid / NV": "Cloud point ( 1 % sol ) °C : 62-67",
+   "pH": "( 2 % sol ) : 5-7",
+   "Color": "Max 30",
+   "AO": "Water Conten Max 0,6"
+  }
+ },
+ {
+  "code": "S - 112 AP",
+  "name": "Solwet 1180N",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "79 - 82%",
+   "pH": "6.5 - 7.5",
+   "Color": "max 150"
+  }
+ },
+ {
+  "code": "S - 113",
+  "name": "Calfax DB-45",
+  "specs": {
+   "Appearance": "Clear Amber liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 44",
+   "pH": "(10 % solution) : 7 - 9",
+   "Color": "Max 8",
+   "SG": "( 25 °C ) 1.00 - 1.01"
+  }
+ },
+ {
+  "code": "S - 113",
+  "name": "Rhodacal DSB",
+  "specs": {
+   "Appearance": "Clear Amber liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 44",
+   "pH": "(10 % solution) : 7 - 9",
+   "Color": "max 8",
+   "SG": "( 25 °C ) 1.135 - 1.160"
+  }
+ },
+ {
+  "code": "S - 114",
+  "name": "Rodacal DS 10",
+  "specs": {
+   "Appearance": "Yellow brownish flakes",
+   "pH": "( 10 % sol ) : 6 - 9.5",
+   "Color": "( 10 % sol ) : Max 300",
+   "AO": "Moisture Ct , % Max 1.5"
+  }
+ },
+ {
+  "code": "S - 114",
+  "name": "Siponate DS-10 / Sodium Dodecyl Benzene Sulfanate",
+  "specs": {
+   "Appearance": "White Flakes",
+   "pH": "( 10 % sol ) : 7 - 9",
+   "AO": "Active Ingridient, % Min 98"
+  }
+ },
+ {
+  "code": "S - 115",
+  "name": "Abex 2515",
+  "specs": {
+   "Appearance": "( 25 °C ) Clear liquid",
+   "Solid / NV": "49 - 51",
+   "pH": "(10 % in demin water) 6 - 8",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 116",
+  "name": "Ema 70 C",
+  "specs": {
+   "Appearance": "Light yellow paste",
+   "Solid / NV": "( 105°C, 2 hours ), % : 25 - 30",
+   "Visc": "Active Content ( Epton ) ,% : Min 67",
+   "pH": "( 1 % Active ) : 7 - 8",
+   "Color": "( 10 % Active ) : Max 60"
+  }
+ },
+ {
+  "code": "S - 117",
+  "name": "Levenol WZ",
+  "specs": {
+   "Appearance": "Light Yellow Liquid",
+   "Solid / NV": "( 105°C, 3 hours ), % : 72 - 76",
+   "pH": "( 4 % sol ) : 6 - 8"
+  }
+ },
+ {
+  "code": "S - 118",
+  "name": "Empicol 0585 / A",
+  "specs": {
+   "Appearance": "Pale yellow liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 39 - 41",
+   "pH": "( 5 % sol ) : 9.5 - 10.5",
+   "Purity": "NaCI,% Max 1",
+   "AO": "Na2SO4 Max 2"
+  }
+ },
+ {
+  "code": "S - 118",
+  "name": "Syntrex ERH",
+  "specs": {
+   "Appearance": "Yellow liq",
+   "Solid / NV": "(150 °C, 15 min ), % : 38 - 42",
+   "pH": "( 0.5 % sol ) : 8 - 11",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 118",
+  "name": "Texapon EHS/Disponil EHS 47",
+  "specs": {
+   "Appearance": "Yellow liq",
+   "Solid / NV": "Water Content (150 °C, 15 min ), % : 51 - 55",
+   "pH": "10 - 11.5",
+   "Color": "Unsulphated matter % 0.5 - 2.5",
+   "MP": "Sodium Sulphate % 1 - 2"
+  }
+ },
+ {
+  "code": "S - 119",
+  "name": "Igepal CO 850",
+  "specs": {
+   "Appearance": "white soft wax",
+   "Color": "Max 100",
+   "Purity": "Moisture ( Karl Fisher ) ,% Max 0.5"
+  }
+ },
+ {
+  "code": "S - 120",
+  "name": "Neopelex FS",
+  "specs": {
+   "Appearance": "brown liq",
+   "Solid / NV": "(150 °C, 15 min ), % : Miin 96",
+   "pH": "( 10% sol in EtOH 20% )",
+   "Color": "Max 1",
+   "SG": "(mg KOH/g) 177,0 - 187,0"
+  }
+ },
+ {
+  "code": "S - 122",
+  "name": "NP 40 / PEG 140",
+  "specs": {
+   "Appearance": "White Flakes or White Solid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 98",
+   "pH": "(1 % Solution in aquadest) : 4- 8",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 122",
+  "name": "PANNOX 140",
+  "specs": {
+   "Appearance": "Solid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 98",
+   "pH": "25 °C (1 % Solution in aquadest) : 4- 8",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 122",
+  "name": "PEG 140",
+  "specs": {
+   "Appearance": "Solid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 98",
+   "pH": "25 °C (1% Solution in aquadest) : 4- 8",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 122",
+  "name": "PEG 4000 P",
+  "specs": {
+   "Appearance": "Solid",
+   "Solid / NV": "(150 °C, 15 min ), % : Min 98",
+   "pH": "25 °C (1 % Solution in aquadest) : 4- 8",
+   "Color": "Max 200"
+  }
+ },
+ {
+  "code": "S - 122 L",
+  "name": "Ecolat NP - 40/70",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 68,5 - 72,5",
+   "Visc": "( LVT # 3/60 rpm, 35 °C ), cPs : 750 - 1050",
+   "pH": "(1 % Solution in aquadest) : 5.5 - 7.5",
+   "Color": "Max 40"
+  }
+ },
+ {
+  "code": "S - 123",
+  "name": "Pluronic PE-3100",
+  "specs": {
+   "Appearance": "Clear liq",
+   "Solid / NV": "(150 °C, 15 min ) : 97 - 99",
+   "pH": "( 5 % sol ) : 6 - 8",
+   "SG": "Cloud point ( 1 % soln ) °C 40 - 54"
+  }
+ },
+ {
+  "code": "S - 123 B",
+  "name": "Disponil O55 / DISPONIL OC 55",
+  "specs": {
+   "Appearance": "White waxy solid",
+   "Solid / NV": "Cloud point ( 1% solution in 10% NaCI soln )% 73 - 77",
+   "pH": "(1 % solution in 0.03% KCI ) : 6 - 7.5",
+   "MP": "( 70 °C ) = 1.045 - 1.055"
+  }
+ },
+ {
+  "code": "S - 123 B",
+  "name": "Tergitol XJ,",
+  "specs": {
+   "Appearance": "Hazy viscous liquid",
+   "Solid / NV": "Cloud point ( 1% solution in 10% NaCI soln )% 73 - 77",
+   "pH": "6 - 7.5",
+   "MP": "( 70 °C ) = 1.045 - 1.055"
+  }
+ },
+ {
+  "code": "S - 124",
+  "name": "Triton CF-10",
+  "specs": {
+   "Appearance": "Slightly hazy, light amber liquid",
+   "Visc": "( LVT 2/60 25 °C ) , cPs : 200 - 400",
+   "MP": "(20 °C ) 1,060 - 1,080"
+  }
+ },
+ {
+  "code": "S - 125",
+  "name": "Abex 2525/40",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "( 105°C, 2 hours ), % by wt : 39 - 41",
+   "Visc": "( LVT 2/60 ) 25 °C : Max 500",
+   "pH": "(10 % solution) : 6 - 7",
+   "Color": "Max 50"
+  }
+ },
+ {
+  "code": "S - 125 A",
+  "name": "Solwet 2540",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "( 105°C, 2 hours ), % by wt : 49 - 51",
+   "pH": "6 - 8"
+  }
+ },
+ {
+  "code": "S - 126",
+  "name": "Abex 2005",
+  "specs": {
+   "Appearance": "Clear . Pale yellow Liquid",
+   "Solid / NV": "( 105°C, 2 hours ), % by wt : 29 - 31",
+   "Visc": "( LVT 2/60 ) 25 °C : Max 300",
+   "pH": "7.5 - 9.0"
+  }
+ },
+ {
+  "code": "S - 126",
+  "name": "Disponil FES-32",
+  "specs": {
+   "Appearance": "Cololress to Yellowish",
+   "Solid / NV": "( 105°C, 2 hours ), % by wt : 30 - 32",
+   "Visc": "( LVT 2/60 ) 25 °C : Max 200",
+   "pH": "7.5 - 8.5"
+  }
+ },
+ {
+  "code": "S - 126 A",
+  "name": "Solwet 103 A",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "( 105°C, 2 hours ), % by wt : 30 - 32",
+   "Visc": "( LVT 2/60 ) 20 °C : Max 200",
+   "pH": "10 % in water : 7.0 - 8.5",
+   "Color": "Max 100"
+  }
+ },
+ {
+  "code": "S - 126 B",
+  "name": "Emulan TO 3070",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Visc": "( 23°C ) mPas : 1000 - 2000",
+   "pH": "(direct) : 5 - 8",
+   "Color": "Iodine color ( 23 °C ) : Max 2.0"
+  }
+ },
+ {
+  "code": "S - 127",
+  "name": "Slightly Yellowish liquid",
+  "specs": {
+   "Solid / NV": "(150 °C, 15 min ) : 26.5 - 28.0",
+   "Visc": "( LVT 2 / 60 rpm, 30 °C) : 1000 - 1500",
+   "pH": "( 1 % sol ) : 7 - 8"
+  }
+ },
+ {
+  "code": "S - 128",
+  "name": "Dowfax 2A-1",
+  "specs": {
+   "Appearance": "Light brown liquid",
+   "Solid / NV": "(150 °C, 15 min ) : 45 - 47",
+   "Visc": "( LVT 1 / 60 rpm, 30 °C) : 50 - 100",
+   "pH": "7 - 8",
+   "SG": "RI (1.425 - 1,430)",
+   "MP": "( 20 °C ) 1,140 - 1,150"
+  }
+ },
+ {
+  "code": "S - 129",
+  "name": "Wetting Agent",
+  "specs": {
+   "Appearance": "Clear to slightly yellowish liquid",
+   "Solid / NV": "(150 °C, 15 min ), % : 31 - 35",
+   "Visc": "( LVT 1 / 60 rpm, 30 °C), cPs : Max 15",
+   "pH": "6 - 8",
+   "MP": "(20°C) 0,880 - 1,050"
+  }
+ },
+ {
+  "code": "S - 130",
+  "name": "Pelex OTP",
+  "specs": {
+   "Appearance": "Clear Colorless liquid",
+   "Solid / NV": "68 - 72",
+   "pH": "( 1 % sol ) : 5- 7"
+  }
+ },
+ {
+  "code": "S - 131",
+  "name": "Hostaval BV Conc / Devapal AN BV",
+  "specs": {
+   "Appearance": "Cololress to Yellowish paste",
+   "Solid / NV": "Content Active (150 °C: 15 menit), % by wt : 50 - 56",
+   "pH": "( 1 % sol ) : 6.5- 7.5",
+   "MP": "(50°C) 0,980 - 1,040",
+   "AO": "Boiling Point > 100°C"
+  }
+ },
+ {
+  "code": "S - 133",
+  "name": "Emal 10",
+  "specs": {
+   "Appearance": "white powder",
+   "Solid / NV": "(70°C, 3 Hour) : max 4",
+   "pH": "6,5 - 9,5",
+   "Color": "APHA After heating : max 50",
+   "Other": "Active hyamune , min 90"
+  }
+ },
+ {
+  "code": "S - 134",
+  "name": "Dsiponil LDBS 23 IS",
+  "specs": {
+   "Appearance": "Liquid, Yellowish viscous",
+   "Solid / NV": "Content Active (150 °C: 15 menit), % by wt : 22.5 - 23.5",
+   "pH": "(10 % Solution in aquadest) : 7.0 - 8.0",
+   "Color": "Content Sodium Sulphate max 1",
+   "AO": "Content Cholride max 0,5"
+  }
+ },
+ {
+  "code": "S - 134",
+  "name": "Maraniel A 25 IS, Disponil LDBS 25",
+  "specs": {
+   "Appearance": "Slightly vicous,Yellowish liquid",
+   "Solid / NV": "Content Active (150 °C: 15 menit), % by wt : 24 -26",
+   "pH": "(10 % Solution in aquadest) : 7 - 8",
+   "Color": "Content Sodium Sulphate max 1",
+   "AO": "Content Cholride max 0,5"
+  }
+ },
+ {
+  "code": "S - 135",
+  "name": "Disponil NP 307/ Disponil 3070",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Solid / NV": "(150 °C: 15 menit), % by wt : 69 - 71",
+   "pH": "( 1 % Solution in aquadest ) : 6 -7"
+  }
+ },
+ {
+  "code": "S - 135",
+  "name": "Dsiponil NRG 301",
+  "specs": {
+   "Appearance": "Clear & Colorless Liquid",
+   "Solid / NV": "(150 °C: 15 menit), % by wt : 59 - 61",
+   "pH": "( 1 % Solution in aquadest ) : 6 - 7,5",
+   "AO": "Water Karl Fisher (150 °C: 15 menit), % by wt 39.0 - 41.0"
+  }
+ },
+ {
+  "code": "S - 135 B",
+  "name": "Disponil AFX 3070",
+  "specs": {
+   "Appearance": "Water white to pale yellow, clear liquid",
+   "Solid / NV": "Content Active (150 °C: 15 menit), % by wt : 69 - 71",
+   "pH": "( 10% , 0.03% KCI ) : 6,0 - 7,5",
+   "Color": "Water Content ( Karl Fischer, % ) = 29 - 31",
+   "Purity": "( 20°C, g/cm³) 1,08 - 1,10",
+   "Other": "Cloud temperature ( 1% in 10% aq NaCI solution, °C ) = 76 - 80"
+  }
+ },
+ {
+  "code": "S - 136",
+  "name": "Triton GR M",
+  "specs": {
+   "Appearance": "Clear, Pale Yellow Liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 60 ± 1",
+   "Visc": "(LVT 1, 60 rpm, 25 °C), cPs : 36 - 44",
+   "pH": "(1 % solution) : 5.5 - 6.5",
+   "Color": "Max 250",
+   "Purity": "( 25 °C ) = 1.00 - 1.01"
+  }
+ },
+ {
+  "code": "S - 137",
+  "name": "Empilan NP 307",
+  "specs": {
+   "Appearance": "White waxy solid",
+   "pH": "(5 % solution) : 6 - 8",
+   "Color": "Max 50",
+   "SG": "Cloud Point °C = > 100",
+   "Purity": "Moisture Content, % = Max 0.5",
+   "Other": "Content hydroxyl = 34 - 40"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "Marlophen NP-30 / Empilan NP-30",
+  "specs": {
+   "Appearance": "White Solid",
+   "pH": "(2 % solution)",
+   "SG": "( 50 °C ) 1.07 - 1.09",
+   "Purity": "Cloud point ( 1 % solution in 10% NaCI sol ) °C = 73 - 75"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "NONFIX 30-R",
+  "specs": {
+   "Appearance": "( 25 °C ) White Flakes",
+   "Solid / NV": "Cloud Point (1% in 10% NaCI) : 75 - 77",
+   "pH": "( 5 % ) : 5 - 7",
+   "Color": "( 50 % w/w in Isoprapanol ) : Max 70",
+   "MP": "Hydroxyl Number, mg KOH/g = 33 - 38"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "NP-30 / PEG 3000 P",
+  "specs": {
+   "Appearance": "( 25 °C ) White Solid & Flakes",
+   "Solid / NV": "Hydroxyl Number, mg KOH/g = 33.5 - 37.5",
+   "pH": "(1 % solution) : 5 - 7",
+   "Color": "Max 60"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "PANNOX 130",
+  "specs": {
+   "Appearance": "Solid",
+   "Solid / NV": "Hydroxyl Number, mg KOH/g = 33.5 - 37.5",
+   "pH": "(1 % solution) at 25 °C : 5 - 7",
+   "Color": "Max 60"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "PEG 130",
+  "specs": {
+   "Appearance": "Solid",
+   "Solid / NV": "Hydroxyl Number, mg KOH/g = 33.5 - 37.5",
+   "pH": "(1 % solution) at 25 °C : 5 - 7",
+   "Color": "Max 60",
+   "Purity": "Iodine value = Max 0.25"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "SNOGEN NP-30",
+  "specs": {
+   "Appearance": "White Flake",
+   "pH": "(1 % solution) : 5.5 - 7.5",
+   "Color": "Molten Color (APHA) : Max 100",
+   "SG": "Hydroxyl Number, mg KOH/g = 33.5 - 37.5",
+   "Purity": "Moisture Contennt,% = Max 0.5"
+  }
+ },
+ {
+  "code": "S - 137 B",
+  "name": "Teric N-30",
+  "specs": {
+   "Appearance": "White Solid",
+   "pH": "(1 % solution) : 6 - 8",
+   "Color": "Molten color = 150"
+  }
+ },
+ {
+  "code": "S - 138",
+  "name": "SOLWET SI",
+  "specs": {
+   "Appearance": "Clearr to Yellowish",
+   "Solid / NV": "49 - 51",
+   "pH": "4.5 - 6.0",
+   "SG": "Max 7"
+  }
+ },
+ {
+  "code": "S - 139",
+  "name": "Aerosol TR 70",
+  "specs": {
+   "Appearance": "Clear solution",
+   "Solid / NV": "Content Active (150 °C: 15 menit), % by wt, 68 - 72",
+   "pH": "( 10% in 1:1 = IPA : water ) : 5 - 7",
+   "Color": "Max 300",
+   "AO": "Iodine value = Max 0.25"
+  }
+ },
+ {
+  "code": "S - 140",
+  "name": "Triton X-405",
+  "specs": {
+   "Appearance": "C/C",
+   "Solid / NV": "(150 °C, 15 min ), % by wt : 69 ± 1",
+   "Visc": "(LVT no 4/60 rpm ) : 500 - 800",
+   "pH": "8 -9"
+  }
+ },
+ {
+  "code": "S - 141",
+  "name": "Sipomer COPS - 1 / SINONET AGS",
+  "specs": {
+   "Appearance": "clear & clean",
+   "Solid / NV": "(150 °C, 15 min ), % : 39 - 42",
+   "pH": "(10 % solution) : 6 - 9",
+   "Color": "Max 100",
+   "SG": "Sodium bisulfite ,% Max 0.1"
+  }
+ },
+ {
+  "code": "S - 141 CP",
+  "name": "EMULINK CP",
+  "specs": {
+   "Appearance": "Clear to pale yellow liquid",
+   "Solid / NV": "(150 °C, 1 jam) : 74 - 78%"
+  }
+ },
+ {
+  "code": "S - 141 E",
+  "name": "SIPOMER COPS ELITE",
+  "specs": {
+   "Solid / NV": "110°C, 2 Jam : 44 - 45",
+   "pH": "0.1 : 6 - 9"
+  }
+ },
+ {
+  "code": "S - 143",
+  "name": "Disponil AAP 43 / Disponil OP 4070/ Emulan TO 4070",
+  "specs": {
+   "Appearance": "Colorless to Yellowish, Slightly viscous liquids",
+   "Solid / NV": "( 150 °C, 15 min ), % : 69 - 71",
+   "pH": "(10 % solution) : 6 - 7"
+  }
+ },
+ {
+  "code": "S - 145",
+  "name": "ABEX EP 110",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "105°C, 2 Jam : 30 - 35",
+   "pH": "6,5 - 8"
+  }
+ },
+ {
+  "code": "S - 147",
+  "name": "Emulgen 147",
+  "specs": {
+   "Appearance": "Light yellow solid",
+   "pH": "( 5 % sol n aquadest ) : 5 - 7",
+   "Color": "Max 100"
+  }
+ },
+ {
+  "code": "S - 147",
+  "name": "Emulgen B3",
+  "specs": {
+   "Appearance": "White solid",
+   "Solid / NV": "Cloud Point ( 1% in 5% NaCI solution) 94 - 96",
+   "pH": "( 1 % sol in aquadest ) : 6.0 - 7.5",
+   "MP": "(70 °C) 1.021 - 1.026"
+  }
+ },
+ {
+  "code": "S - 148",
+  "name": "Disponil AES 48 E / Disponil AES 48",
+  "specs": {
+   "Appearance": "Yellowish - brown viscous liquid",
+   "Solid / NV": "(150 °C, 15 min) : 67 - 71",
+   "pH": "(10 % Solution in aquadest) : 6,5 - 7,5",
+   "Purity": "Cek kelarurtan = 2 gr S-148 + 50 gr SM = Clear"
+  }
+ },
+ {
+  "code": "S - 148",
+  "name": "SOLWET AES 48",
+  "specs": {
+   "Appearance": "Yellowish - brown viscous liquid",
+   "Solid / NV": "(150 °C, 15 min) : 67 - 71",
+   "pH": "(1 % Solution in aquadest) : 6,5 - 7,5",
+   "Purity": "Cek kelarurtan = 2 gr S-148 + 50 gr SM = Clear"
+  }
+ },
+ {
+  "code": "S - 149",
+  "name": "Triton ( TM ) XN-45S",
+  "specs": {
+   "Appearance": "Yellow - brown liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 58 - 62",
+   "pH": "(10 % solution) : 6.5 - 7.5",
+   "Color": "1 - 13",
+   "AO": "Content Active ingredient = 58 - 62"
+  }
+ },
+ {
+  "code": "S - 150",
+  "name": "Triton X 305",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 69 - 72",
+   "pH": "pH 1 % sol. In isopropanol/water = 10/6 (v/v) : 6 - 9"
+  }
+ },
+ {
+  "code": "S - 152",
+  "name": "Servoxyl VPBZ 5/100",
+  "specs": {
+   "Appearance": "Turbid liq",
+   "Color": "Max 1",
+   "SG": "110 - 120"
+  }
+ },
+ {
+  "code": "S - 154",
+  "name": "Rhodacal DS - 4AP",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "(150 °C, 15 min ), % by wt : 22 - 24",
+   "pH": "( 10% in water ) : 7 - 9"
+  }
+ },
+ {
+  "code": "S - 155",
+  "name": "Solwet 465",
+  "specs": {
+   "Appearance": "Clear yellow liquid",
+   "Visc": "( 20 °C ; LVT#2/30 ), cPs : < 250",
+   "SG": "( 20°C, g/cm³) 0,900 - 1,100",
+   "AO": "Cloud point ( 5 5 solution, water : BC = 2 : 1 ), °C 62 -64"
+  }
+ },
+ {
+  "code": "S - 158",
+  "name": "Aduka R - 30",
+  "specs": {
+   "Appearance": "Clear / Colorless",
+   "Solid / NV": "Content Active ingredient : 63,5 - 66,5",
+   "Visc": "LVT 2/30 ( at 25 °C ) : 750 - 800",
+   "pH": "( 2.55 aq ) : 5 - 7",
+   "Color": "0 - 500"
+  }
+ },
+ {
+  "code": "S - 163",
+  "name": "Perlankrol FD 63",
+  "specs": {
+   "Appearance": "Clear yellowish liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 62 - 64",
+   "pH": "(1 % solution) : 7 - 8"
+  }
+ },
+ {
+  "code": "S - 164",
+  "name": "Marlon 365",
+  "specs": {
+   "Appearance": "Yellowish liquid paste",
+   "Solid / NV": "Content Active (150 °C, 15 min ), % by wt : 64 - 66",
+   "pH": "( 2% in demin water ) : 8 - 10",
+   "Other": "Iodine Value Max 0.25"
+  }
+ },
+ {
+  "code": "S - 165",
+  "name": "Disponil A-3065",
+  "specs": {
+   "Appearance": "Clear to pale yellow liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 64 - 66",
+   "pH": "6.0 - 7.5",
+   "Color": "Cloud Point ( 1% in 10% NaCI solution), °C 75 - 79",
+   "Other": "Aquades 74 - 76"
+  }
+ },
+ {
+  "code": "S - 177",
+  "name": "Hydropalat WE 3475",
+  "specs": {
+   "Appearance": "( 25 °C ) Clear Liquid",
+   "Solid / NV": "Content 10% solution ( 150 °C, 15 min ) 74 - 76",
+   "pH": "(10 % Solution in aquadest) : 5,5 - 7,5",
+   "SG": "( mg KOH/ g sample ) = Max 0,5"
+  }
+ },
+ {
+  "code": "S - 177 B",
+  "name": "Aerosol OT-75",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 74 - 76",
+   "pH": "( 1 % sol ) : 5 - 7",
+   "Color": "( 50% in EtOH 50% ) : Max 35",
+   "SG": "Max 2.5",
+   "Other": "Iodine Value Max 0.25"
+  }
+ },
+ {
+  "code": "S - 178",
+  "name": "Disponil AAP 307, Disponil OP 3070",
+  "specs": {
+   "Appearance": "yellowish liq",
+   "Solid / NV": "69 - 71",
+   "pH": "10% solution in 0,03% KCL : 5,5 - 7,0"
+  }
+ },
+ {
+  "code": "S - 180",
+  "name": "Aerosol MA 80 I",
+  "specs": {
+   "Appearance": "Clear slightly viscous liquid",
+   "Solid / NV": "( 150 °C, 15 min ) : 79 - 81",
+   "pH": "(10 % Solution in aquadest) : 5 - 7"
+  }
+ },
+ {
+  "code": "S - 188",
+  "name": "ABEX 8018",
+  "specs": {
+   "Appearance": "( 25 °C ) Clear liquid",
+   "Solid / NV": "( Oven 150 °C, 15 minutes ) , % : 30 - 32",
+   "Color": "(25 °C) : max 4"
+  }
+ },
+ {
+  "code": "S - 189",
+  "name": "Disponil Fes 430",
+  "specs": {
+   "Appearance": "Colorless to yellowish clear liquid",
+   "Solid / NV": "( 120 °C ; 60 Menit ), % by wt : 29 ± 1",
+   "pH": "(10 % Solution in aquadest) : 7,0 - 8,5"
+  }
+ },
+ {
+  "code": "S - 190",
+  "name": "Disponil AFX 3070",
+  "specs": {
+   "Appearance": "Water white to pale yellow, clear liquid",
+   "Solid / NV": "69 - 71",
+   "pH": "( 10% , 0.03% KCI ) : 6,0 - 7,5",
+   "Color": "Cloud point ( 1% in 10% aq NaCI solution, °C ) 76 - 80",
+   "MP": "( 20°C, g/cm³) 1,080 - 1,100",
+   "Purity": "Water Content(%) 29 - 31"
+  }
+ },
+ {
+  "code": "S - 191",
+  "name": "Disponil AFX 1080",
+  "specs": {
+   "Appearance": "Water White to pale yellow, clear liquid",
+   "Solid / NV": "Cloud temp (1% aqueos) : 68 - 73",
+   "Visc": "Active subtance content 79 - 81",
+   "pH": "(10%, 0.03% KCL) : 6 - 7.5",
+   "MP": "( 20°C, g/cm³)1.03 - 1.05",
+   "Other": "Water Content(%) 19 - 21"
+  }
+ },
+ {
+  "code": "S - 191",
+  "name": "ETHONAS FAE-9",
+  "specs": {
+   "Appearance": "PASS",
+   "Solid / NV": "Cloud temp (1% aqueos) : 77-82",
+   "pH": "1% in aquades : 6-7.5"
+  }
+ },
+ {
+  "code": "S - 192",
+  "name": "Emulsogen LCN 407",
+  "specs": {
+   "Appearance": "( 25 °C ) Clear liquid",
+   "Solid / NV": "70 ± 1 %",
+   "pH": "(1 % aqueous solution) : 6 - 8",
+   "SG": "( 25°C, DIN 51757 ) 1,08 - 1,10"
+  }
+ },
+ {
+  "code": "S - 193",
+  "name": "D-FACT 782 (FIS)",
+  "specs": {
+   "Appearance": "CLEAR LIQUID",
+   "Solid / NV": "Active subtance content 69 - 71",
+   "pH": "(1 % aqueous solution) : 6 - 8",
+   "SG": "( 25°C, g/cm³) 1,07 - 1,10"
+  }
+ },
+ {
+  "code": "S - 193",
+  "name": "Emulsogen LCN 287",
+  "specs": {
+   "Appearance": "( 25 °C ) Clear liquid",
+   "Solid / NV": "70 ± 1 %",
+   "pH": "(1 % aqueous solution) : 6 - 8",
+   "SG": "( 25°C, g/cm³) 1,07 - 1,09"
+  }
+ },
+ {
+  "code": "S - 195",
+  "name": "Hostapur SAS 60 / DEVAPUR SA 06",
+  "specs": {
+   "Appearance": "Yellowish paste",
+   "Solid / NV": "(150 °C, 15 min ), % by wt : 59 - 61",
+   "pH": "7- 8"
+  }
+ },
+ {
+  "code": "S - 196",
+  "name": "Berol EP 25",
+  "specs": {
+   "Appearance": "(At 20) °Clear to cloudy Liquid",
+   "Solid / NV": "Min 70 %",
+   "Visc": "At 20°C : 185 - 200 cps",
+   "pH": "( of a 1% in water ) : 5 - 7",
+   "SG": "( 20 °C ) 1.090 - 1.100"
+  }
+ },
+ {
+  "code": "S - 197",
+  "name": "Devasogen Ep73",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "(150 °C, 15 min ) : 26 - 28",
+   "pH": "6 - 8"
+  }
+ },
+ {
+  "code": "S - 197",
+  "name": "Emulsogen EPA 073",
+  "specs": {
+   "Appearance": "Clear Liquid",
+   "Solid / NV": "(150 °C, 15 min ) : 26 - 28",
+   "pH": "6 - 8"
+  }
+ },
+ {
+  "code": "S - 197 B",
+  "name": "Disponil FES 147 EVO",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "Solid / NV": "(150 °C, 15 min ) : 26 - 28",
+   "pH": "10%,20 °C : 7 - 8.5"
+  }
+ },
+ {
+  "code": "S - 198",
+  "name": "EMULPHOR NPS - 25",
+  "specs": {
+   "Appearance": "Liquid",
+   "Solid / NV": "Solid Content% 32 - 34 : Active Content ,% 30 ± 1",
+   "Visc": "( LVT #2/60 rpm ) : 80 -120",
+   "pH": "7 - 9"
+  }
+ },
+ {
+  "code": "S - 430",
+  "name": "Solusperse 430",
+  "specs": {
+   "Appearance": "pale yellow to brown liq",
+   "Solid / NV": "42 - 44",
+   "Visc": "L3/60 : Max 500",
+   "pH": "7.0 - 8.0"
+  }
+ },
+ {
+  "code": "T - 101",
+  "name": "Tapioka Flour",
+  "specs": {
+   "Appearance": "White flour"
+  }
+ },
+ {
+  "code": "T - 102",
+  "name": "PVA 224 E",
+  "specs": {
+   "Appearance": "White crystal",
+   "Solid / NV": "105°C, 3 hours Max 5.0",
+   "Visc": "4% Solution in aquadest 40 - 50",
+   "pH": "4% Solution in aquadest 5 -7",
+   "Other": "hydrolisys 87 - 89"
+  }
+ },
+ {
+  "code": "T - 102",
+  "name": "PVA JP 33",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadest LVT 1,60 = 70 - 80",
+   "pH": "4% Solution in aquadest 5 -7",
+   "Other": "hydrolisys 86.5- 89.5"
+  }
+ },
+ {
+  "code": "T - 102 B",
+  "name": "BP - 24 E",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "LVT 1,60 20°C 40 - 50",
+   "pH": "5 - 7",
+   "Other": "hydrolisys 87 - 89"
+  }
+ },
+ {
+  "code": "T - 102 B",
+  "name": "Poly Vinly Alcohol JP - 24 H",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "LVT 1,60 20°C 40 - 50",
+   "pH": "5 - 7",
+   "Other": "hydrolisys 87 - 89"
+  }
+ },
+ {
+  "code": "T - 102 B",
+  "name": "PVA 26-88",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 7",
+   "Visc": "LVT 1,60 20°C 44 - 50",
+   "pH": "5 - 7",
+   "Other": "hydrolisys 86 - 90"
+  }
+ },
+ {
+  "code": "T - 105",
+  "name": "Polinol P - 05 / P - 05A",
+  "specs": {
+   "Appearance": "White Crystal - Yellowish Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 Max 10",
+   "pH": "4% Solution in aquadest 5 -7",
+   "Other": "hydrolisys 86,5 - 89,0"
+  }
+ },
+ {
+  "code": "T - 105",
+  "name": "PVA 205 MB",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 Max 10",
+   "pH": "4% Solution in aquadest 5 -7",
+   "Other": "hydrolisys 86,5 - 89,0"
+  }
+ },
+ {
+  "code": "T - 117",
+  "name": "Polinol F - 17 / f - 17A",
+  "specs": {
+   "Appearance": "White Crystal - Yellowish Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 = 25 - 30",
+   "pH": "4% Solution in aquadets = 5 - 7",
+   "Other": "hydrolisys 97,5 - 99.2"
+  }
+ },
+ {
+  "code": "T - 117",
+  "name": "PVA BF-17",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 = 25 - 30",
+   "pH": "4% Solution in aquadest 5 -7",
+   "Other": "hydrolisys 98,5 - 99.2"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "CELVOL 523",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquades LVT 1,60 = 23- 27",
+   "pH": "4% Solution in aquades = 4.5 - 6.5",
+   "Other": "hydrolisys 87,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "DENKA Poval B-17",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquades LVT 1,60 = 22- 25",
+   "pH": "4% Solution in aquades = 5 - 7",
+   "Other": "hydrolisys 87,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "Gohsenol PVA GM - 14 R",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 = 20.5 - 24.5",
+   "pH": "4% Solution in aquadets = 5 - 7",
+   "Other": "hydrolisys 86,5 - 89,0"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "PVA BP-17",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 = 21 - 26",
+   "pH": "4% Solution in aquadets = 5 - 7",
+   "Other": "hydrolisys 86,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "PVA JP 18",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquades LVT 1,60 = 23 - 27",
+   "pH": "4% Solution in aquades = 5 - 7",
+   "Other": "hydrolisys 87,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 119",
+  "name": "PVA P - 17 / P 17 A",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquadets LVT 1,60 = 21 - 26",
+   "pH": "4% Solution in aquadets = 5 - 7",
+   "Other": "hydrolisys 86,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 120",
+  "name": "BP - 20 A",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquades LVT 1,60 = 27 - 33",
+   "pH": "4% Solution in aquades = 5 - 7",
+   "Other": "hydrolisys 86,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 120",
+  "name": "PVA BP-20",
+  "specs": {
+   "Appearance": "White Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "4% Solution in aquades LVT 1,60 = 27 - 33",
+   "pH": "4% Solution in aquades = 5 - 7",
+   "Other": "hydrolisys 86,0 - 89,0"
+  }
+ },
+ {
+  "code": "T - 124",
+  "name": "PVA B24 T",
+  "specs": {
+   "Appearance": "White crystal",
+   "Other": "hydrolisys 87 - 89"
+  }
+ },
+ {
+  "code": "T - 125",
+  "name": "Hydroxy Ethyl Cellulose HEC JS300B",
+  "specs": {
+   "Appearance": "white off - white powder",
+   "Visc": "2% Solution in aquades L2/30,25 °C = 250 - 350",
+   "pH": "1-2% Solution in aquades = 6 - 8.5"
+  }
+ },
+ {
+  "code": "T - 125",
+  "name": "Natrosol 250 LR",
+  "specs": {
+   "Appearance": "Yellow Crystal - Brownish Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "5% Solution in aquades L1/30, 25 °C = 75 - 150",
+   "pH": "5% Solution in aquades = 6 - 8.5"
+  }
+ },
+ {
+  "code": "T - 125 B",
+  "name": "Tylose H 300 P2",
+  "specs": {
+   "Appearance": "White Crystal - Yellowish Crystal",
+   "Solid / NV": "150°C,15 minutes Min 90",
+   "Visc": "2% Solution in aquades LVT 2,60 = 250 - 400",
+   "pH": "2% Solution in aquades = 6 - 7"
+  }
+ },
+ {
+  "code": "T - 125 C",
+  "name": "Cellosize EP - 300",
+  "specs": {
+   "Appearance": "White Crystal - Yellowish Crystal",
+   "Solid / NV": "150°C,15 minutes Max 6",
+   "Visc": "2% Solution in aquadesLVT 2,60 = 250 - 400",
+   "pH": "2% Solution in aquades = 6 - 7"
+  }
+ },
+ {
+  "code": "T - 126",
+  "name": "Natrosol 250 HBR",
+  "specs": {
+   "Appearance": "Yellow Crystal - Brownish Crystal",
+   "Solid / NV": "105°C, 3 hours Max 5",
+   "Visc": "1% Solution in aquades LVT 3,30 = 1500 - 2500",
+   "pH": "1% Solution in aquades = 6 - 8.5"
+  }
+ },
+ {
+  "code": "T - 127",
+  "name": "Tylose HS 15000 YP2",
+  "specs": {
+   "Appearance": "White crystal powder",
+   "Solid / NV": "105°C, 3 hours Max 6",
+   "Visc": "5% Solution in aquades LVT 2/60 = 1000 - 1500",
+   "pH": "1% Solution in aquades = 5.5 - 8"
+  }
+ },
+ {
+  "code": "T - 127 A",
+  "name": "Tylose H15 YG4",
+  "specs": {
+   "Appearance": "White crystal powder",
+   "Solid / NV": "105°C, 3 hours Max 6",
+   "Visc": "5% Solution in aquades LVT 2/60 = 150 - 250",
+   "pH": "1% Solution in aquades = 5.5 - 8"
+  }
+ },
+ {
+  "code": "T - 130",
+  "name": "Flow Modifier T-30",
+  "specs": {
+   "Appearance": "Milky white emulsion",
+   "Solid / NV": "24 - 26",
+   "Visc": "10 - 50",
+   "pH": "2.50 - 4.50"
+  }
+ },
+ {
+  "code": "T - 131",
+  "name": "Whey Powder",
+  "specs": {
+   "Appearance": "Yellowish crystal",
+   "Solid / NV": "150°C,15 minutes Max 5",
+   "pH": "1% 6,00 - 7,00",
+   "Other": "App 1% = c/c"
+  }
+ },
+ {
+  "code": "T - 135",
+  "name": "Acrysol RM 2020",
+  "specs": {
+   "Appearance": "Milky white",
+   "Solid / NV": "150°C,15 minutes 19 - 21",
+   "pH": "6,00 - 7,50"
+  }
+ },
+ {
+  "code": "T - 136",
+  "name": "DSX 1550",
+  "specs": {
+   "Appearance": "pass",
+   "Solid / NV": "150°C,15 minutes 38 - 42",
+   "Visc": "(LVT 4,60 25°C) 2000 - 5000",
+   "pH": "2% Solution in aquadet = 6.5 - 7.5",
+   "SG": "(30°C) 1,055 - 1,070"
+  }
+ },
+ {
+  "code": "T - 136",
+  "name": "TRM 112",
+  "specs": {
+   "Appearance": "pass",
+   "Solid / NV": "150°C,15 minutes 30-32",
+   "Visc": "(LVT 4,60 25°C) 3000 - 5000",
+   "pH": "2% Solution in aquadet = 6.5 - 7.6"
+  }
+ },
+ {
+  "code": "T - 136 B",
+  "name": "SOLUNIT RM 312",
+  "specs": {
+   "Appearance": "Milky white",
+   "Solid / NV": "150°C,15 minutes 24 - 26",
+   "Visc": "(LVT 4,60 25°C) 3000 - 5000",
+   "SG": "(25°C) 1,02 - 1,06"
+  }
+ },
+ {
+  "code": "T - 137",
+  "name": "Flujo A 3151",
+  "specs": {
+   "Appearance": "Slight yelloe to haze liquid",
+   "Solid / NV": "(105°C, 2 Hours) 48 - 52",
+   "Visc": "(LVT 4/30, 30°C) Max 14000",
+   "SG": "( 30°C) 1.02 - 1.04"
+  }
+ },
+ {
+  "code": "T - 138",
+  "name": "SNOWTACK SE 780 G",
+  "specs": {
+   "Appearance": "Milky White",
+   "Solid / NV": "(135°C, 45 Min) 54 - 56",
+   "Visc": "(LVT 3/50) 100 - 500",
+   "pH": "(20°C) 8 - 9",
+   "SG": "(25°C) 1.01 - 1.03",
+   "Other": "AV Max 20"
+  }
+ },
+ {
+  "code": "T - 151",
+  "name": "DSX 1514",
+  "specs": {
+   "Appearance": "Opaque white emulsion",
+   "Solid / NV": "40 + 2",
+   "Visc": "LVT 4/60, 30°C 2000 - 5000",
+   "pH": "6.5 - 7.5"
+  }
+ },
+ {
+  "code": "T - 155",
+  "name": "RM-5",
+  "specs": {
+   "Appearance": "Milky white",
+   "Solid / NV": "150°C,15 minutes 29 - 31",
+   "Visc": "(LVT 1/60, 30°C) Max 20",
+   "pH": "2 - 3"
+  }
+ },
+ {
+  "code": "T - 312",
+  "name": "Cab-O-Sil HP 60, Cab -O-Sil m5",
+  "specs": {
+   "Appearance": "White powder",
+   "Solid / NV": "Surface Area (BET measurement), m²/gram = 175 - 225",
+   "SG": "105°C, 2 jam",
+   "Other": "lost drying max 1.5"
+  }
+ },
+ {
+  "code": "T - 313",
+  "name": "Garamite 1958, ThixcinCM",
+  "specs": {
+   "Appearance": "Grey powder"
+  }
+ },
+ {
+  "code": "U - 102",
+  "name": "Demineralized Water",
+  "specs": {
+   "Appearance": "Clear colorless",
+   "pH": "8,0 - 9,5",
+   "Other": "odor = odorless"
+  }
+ },
+ {
+  "code": "U - 402",
+  "name": "Alumunium Sulfat",
+  "specs": {
+   "Appearance": "Yellowish liq",
+   "Other": "Content AI2O3 Min 8"
+  }
+ },
+ {
+  "code": "U - 403",
+  "name": "Anifloc 1135",
+  "specs": {
+   "Appearance": "White Powder",
+   "Visc": "pH (0.1 % Solution in aquadest) = 6 - 8"
+  }
+ },
+ {
+  "code": "U - 403",
+  "name": "Anionic Polyelectrolite WK-207",
+  "specs": {
+   "Appearance": "White powder",
+   "Visc": "pH (0.1 % Solution in aquadest) = 6 - 7"
+  }
+ },
+ {
+  "code": "U - 404",
+  "name": "Catifloc 630",
+  "specs": {
+   "Appearance": "White Granular",
+   "Visc": "pH (0.1 % Solution in aquadest) = 4 - 9"
+  }
+ },
+ {
+  "code": "U - 404",
+  "name": "Cationic Polyelectrolite WK 12",
+  "specs": {
+   "Appearance": "White powder",
+   "Visc": "pH (0.1 % Solution in aquadest) = 6 - 8"
+  }
+ },
+ {
+  "code": "U - 407",
+  "name": "BioNut-134",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "pH": "6.5 - 7.5",
+   "SG": "1.20 - 1.30",
+   "Other": "Content Water Min 25"
+  }
+ },
+ {
+  "code": "U - 407",
+  "name": "Dukem 5905",
+  "specs": {
+   "Appearance": "Yellow liquid",
+   "pH": "6.5 - 8.5",
+   "SG": "1.05 - 1.15",
+   "Other": "odor = amonia odor"
+  }
+ },
+ {
+  "code": "U - 407",
+  "name": "Sigma Bio",
+  "specs": {
+   "Appearance": "Brown Liquid",
+   "pH": "6 - 8.5",
+   "SG": "Min 1.18",
+   "Other": "Content Water Min 20"
+  }
+ },
+ {
+  "code": "U101",
+  "name": "Soft Water",
+  "specs": {
+   "Appearance": "clear, colorless, no odor liquid",
+   "pH": "7 - 7.5"
+  }
+ },
+ {
+  "code": "U102",
+  "name": "Demineralized water",
+  "specs": {
+   "Appearance": "clear, colorless, no odor liquid",
+   "pH": "8 - 9.5"
+  }
+ },
+ {
+  "code": "U401",
+  "name": "Spectreat 204",
+  "specs": {
+   "Appearance": "light yellow liquid"
+  }
+ },
+ {
+  "code": "U402",
+  "name": "Aluminium sulfate",
+  "specs": {
+   "Appearance": "Yellowish Liquid",
+   "Viscosity": "Content Al203 (wt%) Min 8"
+  }
+ },
+ {
+  "code": "U407",
+  "name": "BioNut -134",
+  "specs": {
+   "Appearance": "Clear liquid",
+   "pH": "6.5 - 7.5",
+   "Sp.Gr": "1.20 - 1.30",
+   "Acid Value/ mgKOH/g": "Content Water (wt%) Min 20",
+   "Total dissolved Solid / mg/l": "Odor = Amonia Odor"
+  }
+ },
+ {
+  "code": "U407",
+  "name": "DUKEM 5905",
+  "specs": {
+   "Appearance": "Yellow liquid",
+   "pH": "6.5 - 8.5",
+   "Sp.Gr": "1.05 - 1.15",
+   "Acid Value/ mgKOH/g": "Odor = Amonia Odor"
+  }
+ },
+ {
+  "code": "U407",
+  "name": "Sigma Bio",
+  "specs": {
+   "Appearance": "Brown Liquid",
+   "pH": "6 - 8.5",
+   "Sp.Gr": "Min 1.18",
+   "Acid Value/ mgKOH/g": "Content Water (wt%) Min 20"
+  }
+ },
+ {
+  "code": "V - 105",
+  "name": "DBP",
+  "specs": {
+   "Appearance": "Clear Colorless Liquid",
+   "Visc": "(LVT 1,60 25°C) 10 - 20",
+   "Color": "Max 40",
+   "Acid value": "Max 0,07",
+   "RI": "1,488 - 1,494",
+   "SG": "1,045 - 1,051",
+   "Purity": "Min 99,3",
+   "Other": "Content Water Max 0.1"
+  }
+ },
+ {
+  "code": "V - 106",
+  "name": "DINP",
+  "specs": {
+   "Appearance": "Clear & Clean",
+   "Visc": "(LVT 1,60 25°C) 45 - 70",
+   "Color": "Max 30",
+   "Acid value": "Max 0,07",
+   "RI": "1.483 - 1.489",
+   "SG": "0.971 - 0.977",
+   "Purity": "Min 99.3",
+   "Other": "Content Moisture Max 0.1"
+  }
+ },
+ {
+  "code": "V - 107",
+  "name": "DOP",
+  "specs": {
+   "Appearance": "Clear & Clean",
+   "Visc": "(LVT 1,60 25°C) 40 - 60",
+   "Color": "Max 40",
+   "Acid value": "Max 0,07",
+   "RI": "1,480 - 1,486",
+   "SG": "0,980 - 0,986",
+   "Purity": "Min 99.3",
+   "Other": "Content Moisture Max 0.05"
+  }
+ },
+ {
+  "code": "V - 108",
+  "name": "Dioctyl Adipate",
+  "specs": {
+   "Appearance": "Clear & Clean",
+   "Color": "Max 30",
+   "Acid value": "Max 0.04",
+   "RI": "1,446 - 1,448",
+   "SG": "0,924 - 0,927",
+   "Purity": "Min 99,5",
+   "Other": "Content Water Max 0.1"
+  }
+ },
+ {
+  "code": "V105",
+  "name": "Di- Buthyl Phtalate",
+  "specs": {
+   "Appearance": "clear & colorless liquid",
+   "Purity / %": "min 99.3",
+   "Viscosity": "10 - 20",
+   "Color Apha": "max 40",
+   "Sp.Gr": "1.048 + 0.003",
+   "RI": "1.491 + 0.003",
+   "Acid Value/ mgKOH/g": "max 0.07"
+  }
+ },
+ {
+  "code": "V106",
+  "name": "Eterplas 900 ( DINP )",
+  "specs": {
+   "Appearance": "clear & clean",
+   "Purity / %": "min 99.3",
+   "Viscosity": "45 - 70 LVT 1/60 , 25 oC",
+   "Sp.Gr": "0.974 + 0.003",
+   "RI": "1.486 + 0.003",
+   "Acid Value/ mgKOH/g": "Max 0.07"
+  }
+ },
+ {
+  "code": "V107",
+  "name": "DOP ( Di Octyl Phthalate",
+  "specs": {
+   "Appearance": "Clear & clean",
+   "Purity / %": "Min 99.3",
+   "Viscosity": "40 - 60",
+   "Sp.Gr": "0.983 + 0.003",
+   "RI": "1.483 + 0.003",
+   "Acid Value/ mgKOH/g": "Max 0.07"
+  }
+ },
+ {
+  "code": "V108",
+  "name": "Di Octyl Adipate",
+  "specs": {
+   "Appearance": "Clear & clean",
+   "Purity / %": "Min 99.5",
+   "Color Apha": "Max 30",
+   "RI": "1.446 - 1.448",
+   "Acid Value/ mgKOH/g": "Max 0.04"
+  }
+ },
+ {
+  "code": "W - 105",
+  "name": "Bright Series Red 2 RD",
+  "specs": {
+   "Appearance": "Dark Red - Brownish Powder"
+  }
+ },
+ {
+  "code": "W - 105",
+  "name": "Waxoline Red",
+  "specs": {
+   "Appearance": "Dark Red Powder - Brownish Powder"
+  }
+ },
+ {
+  "code": "W - 106",
+  "name": "Bright Series Green 2 GN",
+  "specs": {
+   "Appearance": "Blue Fine powder"
+  }
+ },
+ {
+  "code": "W - 106",
+  "name": "Green GN-575",
+  "specs": {
+   "Appearance": "Blue Fine powder"
+  }
+ },
+ {
+  "code": "W - 107",
+  "name": "Briliant Blue SBL",
+  "specs": {
+   "Appearance": "Blue powder"
+  }
+ },
+ {
+  "code": "W - 108",
+  "name": "SK Violet S 4 RL",
+  "specs": {
+   "Appearance": "Violet powder"
+  }
+ },
+ {
+  "code": "W - 108",
+  "name": "Violet Dyestuff",
+  "specs": {
+   "Appearance": "Violet powder"
+  }
+ },
+ {
+  "code": "W - 109",
+  "name": "Bright Series Black 3RBK",
+  "specs": {
+   "Appearance": "Dark Orange Powder - Brown Powder"
+  }
+ },
+ {
+  "code": "W - 109",
+  "name": "Bright Series Yellow 4YL",
+  "specs": {
+   "Appearance": "Dark Orange Powder - Brown Powder"
+  }
+ },
+ {
+  "code": "W - 109",
+  "name": "Yellow Dyestuff",
+  "specs": {
+   "Appearance": "Dark Orange Powder - Brown Powder"
+  }
+ },
+ {
+  "code": "W - 110",
+  "name": "3170 Fast Red F5RKW",
+  "specs": {
+   "Appearance": "Red F5RK",
+   "SG": "Content Water (150°C,15 minutes) Max 1.5"
+  }
+ },
+ {
+  "code": "W - 111",
+  "name": "5702 Fast Green G-B",
+  "specs": {
+   "Appearance": "Green G-B",
+   "SG": "Content Water (150°C,15 minutes) Max 2"
+  }
+ },
+ {
+  "code": "W - 112",
+  "name": "W 112",
+  "specs": {
+   "Appearance": "Yellow 5GX-T",
+   "SG": "Content Water (150°C,15 minutes) Max 2"
+  }
+ },
+ {
+  "code": "W - 113",
+  "name": "6230 Fast violet RL-R",
+  "specs": {
+   "Appearance": "Violet RL-R",
+   "SG": "Content Water (150°C,15 minutes) Max 1"
+  }
+ },
+ {
+  "code": "W105",
+  "name": "Waxoline red / Bright series Red 2 RD",
+  "specs": {
+   "Appearance": "Dark Red to Brownish powder"
+  }
+ },
+ {
+  "code": "W106",
+  "name": "Green GN 575 / Bright series Green 2 GN",
+  "specs": {
+   "Appearance": "Blue fine powder"
+  }
+ },
+ {
+  "code": "W107",
+  "name": "Brilliant Blue SBL",
+  "specs": {
+   "Appearance": "Blue Powder"
+  }
+ },
+ {
+  "code": "W108",
+  "name": "Violet Dyestuff / SK Violet S 4 RL",
+  "specs": {
+   "Appearance": "Violet Powder"
+  }
+ },
+ {
+  "code": "W109",
+  "name": "Yellow Dyestuff / Bright Series Black 3 RBK",
+  "specs": {
+   "Appearance": "Dark orange - brown powder"
+  }
+ },
+ {
+  "code": "W109 A",
+  "name": "Direct Yellow 8821",
+  "specs": {
+   "Appearance": "Dark yellow to brown powder"
+  }
+ },
+ {
+  "code": "X - 102",
+  "name": "Acetic Acid",
+  "specs": {
+   "Appearance": "Clear Colorless Liquid",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "X - 103",
+  "name": "Sulfuric Acid",
+  "specs": {
+   "Appearance": "Clear Liquid - S.Hazy Liquid",
+   "Purity": "Min 98"
+  }
+ },
+ {
+  "code": "X - 104",
+  "name": "Iso asrobic acid",
+  "specs": {
+   "Appearance": "White crystal"
+  }
+ },
+ {
+  "code": "X - 301",
+  "name": "Oxalic Acid",
+  "specs": {
+   "Appearance": "White crystal",
+   "Purity": "Min 99"
+  }
+ },
+ {
+  "code": "X - 311",
+  "name": "HCL 37%",
+  "specs": {
+   "Appearance": "Clear Colorless",
+   "Purity": "Min 32"
+  }
+ },
+ {
+  "code": "X - 313",
+  "name": "Phosphoric Acid",
+  "specs": {
+   "Appearance": "Clear Colorless",
+   "Purity": "Min 85"
+  }
+ },
+ {
+  "code": "X101",
+  "name": "Pluronic PE 6200",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Viscosity": "400 - 600 (LVT - 1/60 25 oC)",
+   "pH": "6.5 - 7.5 (5 % soln)"
+  }
+ },
+ {
+  "code": "X102",
+  "name": "Acetic Acid",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Purity / %": "min 99"
+  }
+ },
+ {
+  "code": "X103",
+  "name": "Sulfuric Acid",
+  "specs": {
+   "Appearance": "Clear to S. hazzy liquid",
+   "Purity / %": "min 98"
+  }
+ },
+ {
+  "code": "X104",
+  "name": "ISO ASCORBIC ACID",
+  "specs": {}
+ },
+ {
+  "code": "X301",
+  "name": "Oxalic Acid",
+  "specs": {
+   "Appearance": "White crystal"
+  }
+ },
+ {
+  "code": "X302",
+  "name": "Formic Acid",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Purity / %": "min 90",
+   "Color Apha": "max 10"
+  }
+ },
+ {
+  "code": "X311",
+  "name": "HCl 37 %",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Purity / %": "min 32"
+  }
+ },
+ {
+  "code": "X313",
+  "name": "Phosphoric Acid",
+  "specs": {
+   "Appearance": "Clear & colorless liquid",
+   "Purity / %": "min 85"
+  }
+ },
+ {
+  "code": "Y - 102",
+  "name": "Potasium Oleat",
+  "specs": {
+   "appearance": "white powder",
+   "pH": "8,00 - 10,0",
+   "other": "water max 5"
+  }
+ },
+ {
+  "code": "Y - 301",
+  "name": "Copper Naphthenate 8 %",
+  "specs": {
+   "appearance": "dark green liq",
+   "visc": "L1/60(25°C)max 20",
+   "SG  (20°C)": "0,980 - 0,990",
+   "other": "metal 7,8 - 8,2"
+  }
+ },
+ {
+  "code": "Y - 302",
+  "name": "cobalt naphthenate 8%",
+  "specs": {
+   "appearance": "dark violet liq",
+   "visc": "max 20",
+   "SG  (20°C)": "0,950 - 1,050"
+  }
+ },
+ {
+  "code": "Y - 304",
+  "name": "cobalt naphthenate 10%",
+  "specs": {
+   "appearance": "dark violet liq",
+   "visc": "max 90"
+  }
+ },
+ {
+  "code": "Y - 305",
+  "name": "Lead Naphthenate 30 %",
+  "specs": {
+   "appearance": "yellow liq",
+   "visc": "max 40",
+   "SG  (20°C)": "1,290 - 1,300",
+   "other": "metal 29,5 - 30,5"
+  }
+ },
+ {
+  "code": "Y - 307",
+  "name": "Sodium Octoate 5 %",
+  "specs": {
+   "appearance": "yellowish liq",
+   "other": "metal = 4,5 - 5,5"
+  }
+ },
+ {
+  "code": "Y - 308",
+  "name": "Cobalt Octoate 8 %",
+  "specs": {
+   "appearance": "dark violet liq",
+   "SG  (20°C)": "0,990 - 1,050",
+   "other": "metal = 7,9 - 8,1"
+  }
+ },
+ {
+  "code": "Y - 309",
+  "name": "Calcium Octoate 5 %",
+  "specs": {
+   "appearance": "yellowish liq",
+   "Solid / NV": "(105°C,3 jam ) 24 - 26",
+   "visc": "L1/60, max 10",
+   "SG  (20°C)": "0,820 - 0,920",
+   "other": "metal = 4,9 - 5,1"
+  }
+ },
+ {
+  "code": "Y - 310",
+  "name": "Potassium-2-Ethyl Hexanoate",
+  "specs": {
+   "appearance": "yellow liq",
+   "visc": "3000 - 6000",
+   "Color": "max 9",
+   "other": "metal = 14,9 - 15,2"
+  }
+ },
+ {
+  "code": "Y - 311",
+  "name": "Cobalt Hydroxide",
+  "specs": {
+   "appearance": "powder light pink",
+   "other": "metal = 61 - 62"
+  }
+ },
+ {
+  "code": "Z - 001",
+  "name": "Urea",
+  "specs": {
+   "appearance": "white prills",
+   "pH": "(10% ) 8,- 9,5",
+   "MP": "129 - 133"
+  }
+ },
+ {
+  "code": "Z - 005",
+  "name": "NaOH",
+  "specs": {
+   "appearance": "white flake",
+   "purity": "min 98"
+  }
+ },
+ {
+  "code": "Z - 005 L",
+  "name": "Caustic Soda Liquid",
+  "specs": {
+   "appearance": "clear & clean",
+   "purity": "min 48",
+   "other": "NaCl max 0,01"
+  }
+ },
+ {
+  "code": "Z - 102",
+  "name": "Glyoxal",
+  "specs": {
+   "appearance": "yellow liq",
+   "pH": "2,00 - 3,50",
+   "Color": "max 60",
+   "acid value": "max 1,2",
+   "purity": "39,5 - 40,5"
+  }
+ },
+ {
+  "code": "Z - 103",
+  "name": "Hexamine",
+  "specs": {
+   "appearance": "white crystal",
+   "pH": "(10 %) 7,50 - 8,50",
+   "purity": "min.99"
+  }
+ },
+ {
+  "code": "Z - 301",
+  "name": "Melamine",
+  "specs": {
+   "appearance": "white powder",
+   "pH": "(10%) 8,40 - 8,90",
+   "Color": "25g sample in 51g formaldehyd",
+   "acid value": "max 20",
+   "RI": "app c/c"
+  }
+ },
+ {
+  "code": "Z - 302",
+  "name": "Triethanolamine",
+  "specs": {
+   "appearance": "clear colorless",
+   "Color": "max 60",
+   "RI": "1,480 - 1,485",
+   "SG  (20°C)": "1,120 - 1,130"
+  }
+ },
+ {
+  "code": "Z - 303",
+  "name": "Triethylamine",
+  "specs": {
+   "appearance": "colorless liq",
+   "SG  (20°C)": "0,726 - 0,728"
+  }
+ },
+ {
+  "code": "Z - 304",
+  "name": "Di methyl ethanol amine",
+  "specs": {
+   "appearance": "colorless liq",
+   "SG  (20°C)": "0,886 - 0,890"
+  }
+ },
+ {
+  "code": "Z - 305",
+  "name": "Ethylene Diamine",
+  "specs": {
+   "appearance": "clear colorless",
+   "Color": "max 10",
+   "SG  (20°C)": "0,897 - 0,899",
+   "purity": "min 99"
+  }
+ },
+ {
+  "code": "Z - 306",
+  "name": "Triethylamine Tetra Amine",
+  "specs": {
+   "appearance": "clear & clean",
+   "Color": "max 50",
+   "RI": "1,496 - 1502",
+   "SG  (20°C)": "0,979 - 0,984",
+   "other": "amine = 1150 - 1190"
+  }
+ },
+ {
+  "code": "Z - 307",
+  "name": "Tetraethylene Pentamine",
+  "specs": {
+   "appearance": "colorless liq",
+   "Color": "max 50",
+   "RI": "1.532 - 1,536",
+   "SG  (20°C)": "0,991 - 0,995",
+   "other": "amine = 1360"
+  }
+ },
+ {
+  "code": "Z - 308",
+  "name": "Diethanol Amine",
+  "specs": {
+   "appearance": "clear colorless",
+   "Color": "max 20",
+   "RI": "1,470 - 1,475",
+   "SG  (20°C)": "1,070 - 1,090"
+  }
+ },
+ {
+  "code": "Z - 309",
+  "name": "Benzoguanamine",
+  "specs": {
+   "appearance": "white crystal",
+   "MP": "224 - 228",
+   "other": "moisture max 0,1"
+  }
+ },
+ {
+  "code": "Z - 310",
+  "name": "Ancamine K 54",
+  "specs": {
+   "appearance": "yellow liq",
+   "pH": "9,00 - 10,0"
+  }
+ },
+ {
+  "code": "Z - 311",
+  "name": "Diethylenetriamine",
+  "specs": {
+   "appearance": "clear colorless",
+   "Color": "max 30",
+   "SG  (20°C)": "0,947 - 0951",
+   "purity": "min 98.5"
+  }
+ },
+ {
+  "code": "Z - 312",
+  "name": "Mono ethanolamine",
+  "specs": {
+   "appearance": "clear colorless",
+   "pH": "min 12",
+   "Color": "max 150",
+   "SG  (20°C)": "1,013 - 1,017"
+  }
+ }
+]
