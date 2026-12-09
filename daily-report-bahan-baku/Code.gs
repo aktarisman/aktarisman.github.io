@@ -183,7 +183,7 @@ function doPost(e) {
       existing.values.push('');
     }
     var out = sheetRowFromCanon_(existing.headers, canon, existing.values);
-    existing.sheet.getRange(existing.rowNumber, 1, 1, out.length).setValues([out]);
+    writeRowAsText_(existing.sheet, existing.rowNumber, out);
     if (isDateTab_(existing.sheet)) renumberDateTab_(existing.sheet);
     return jsonOut({
       ok: true, action: 'update', rowNumber: existing.rowNumber,
@@ -400,9 +400,25 @@ function sheetRowFromCanon_(headers, canon, existing) {
 
 function appendToDateTab_(sheet, canon) {
   var headers = headersOf_(sheet, DATE_HEADER_ROW);
-  sheet.appendRow(sheetRowFromCanon_(headers, canon, null));
+  var rowNumber = Math.max(sheet.getLastRow(), DATE_HEADER_ROW) + 1;
+  writeRowAsText_(sheet, rowNumber, sheetRowFromCanon_(headers, canon, null));
   renumberDateTab_(sheet);
-  return sheet.getLastRow();
+  return rowNumber;
+}
+
+/**
+ * Tulis baris laporan sebagai teks persis seperti diketik.
+ * Tanpa ini, Sheets menafsirkan koma desimal Indonesia sebagai pemisah
+ * ribuan: "0,034" tersimpan menjadi 34 dan "0,920" menjadi 920.
+ * Format teks ('@') dipasang sebelum nilai ditulis; kolom No sesudahnya
+ * tetap diisi angka oleh renumberDateTab_.
+ */
+function writeRowAsText_(sheet, rowNumber, row) {
+  var range = sheet.getRange(rowNumber, 1, 1, row.length);
+  range.setNumberFormat('@');
+  range.setValues([row.map(function (v) {
+    return v === null || v === undefined ? '' : String(v);
+  })]);
 }
 
 /** Nomor urut kolom No di tab tanggal, mulai 1 di bawah header. */
